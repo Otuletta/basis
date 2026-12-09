@@ -249,7 +249,7 @@ def _column_summary(name: str, series: Any, legend: str = "") -> str:
 
 def _csv(frame: pd.DataFrame) -> str:
     buffer = io.StringIO()
-    frame.map(cell).to_csv(buffer, index=False)
+    frame.map(cell).to_csv(buffer, index=False, lineterminator="\n")
     return buffer.getvalue().strip()
 
 

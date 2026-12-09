@@ -121,7 +121,11 @@ def discover(target: Path) -> list[Path]:
     if not target.is_dir():
         raise FileNotFoundError(t(f"No existe la carpeta {target}", f"The folder {target} does not exist"))
     top = [p for p in target.iterdir() if p.is_file() and not hidden([p.name]) and not written_by_basis(p)]
-    folders = {p: _inputs(p, target) for p in sorted(target.iterdir()) if p.is_dir() and not hidden([p.name])}
+    folders = {
+        p: _inputs(p, target)
+        for p in sorted(target.iterdir(), key=lambda p: p.name)
+        if p.is_dir() and not hidden([p.name])
+    }
     holding = [p for p, files in folders.items() if any(_reviewable(f) for f in files)]
     if any(_reviewable(p) for p in top):
         separate = [] if holding else loose_papers(top)

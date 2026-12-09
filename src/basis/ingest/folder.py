@@ -194,7 +194,9 @@ def loose_papers(files: list[Path]) -> list[Path]:
         return []
     if sum(bool(_PAPER_NAME.search(document_stem(p))) for p in papers) == 1:
         return []
-    return [] if any(supporting_name(document_stem(p)) for p in papers) else sorted(papers)
+    if any(supporting_name(document_stem(p)) for p in papers):
+        return []
+    return sorted(papers, key=lambda p: p.parts)
 
 
 def document_stem(path: Path) -> str:
@@ -584,9 +586,12 @@ def load_folder(root: Path) -> Loaded:
 
 def _load(root: Path, reader: _Reader) -> Loaded:
     files = sorted(
-        p
-        for p in root.rglob("*")
-        if p.is_file() and not hidden(p.relative_to(root).parts) and not written_by_basis(p, root)
+        (
+            p
+            for p in root.rglob("*")
+            if p.is_file() and not hidden(p.relative_to(root).parts) and not written_by_basis(p, root)
+        ),
+        key=lambda p: p.relative_to(root).parts,
     )
     readme_path = next((p for p in files if p.parent == root and p.name.lower() == "readme.md"), None)
     readme = readme_path.read_text(encoding="utf-8", errors="replace") if readme_path else ""
