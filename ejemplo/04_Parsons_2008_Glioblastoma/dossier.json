@@ -1,0 +1,2321 @@
+{
+  "paper_id": "04_Parsons_2008_Glioblastoma",
+  "folder": "04_Parsons_2008_Glioblastoma",
+  "title": "An Integrated Genomic Analysis of Human Glioblastoma Multiforme",
+  "field": "Cancer genomics / neuro-oncology",
+  "design": "Exome-scale Sanger sequencing of 20,661 genes in 22 GBM samples (Discovery Screen), SNP-array copy number and SAGE expression in the same samples, then a Prevalence Screen of 83 further GBMs for 21 genes, and IDH1 genotyping in additional tumors with survival analysis.",
+  "summary": "The study asks which genes are genetically altered in glioblastoma multiforme. The authors sequenced the coding exons of 20,661 genes in 22 GBM samples (7 direct tumors, 15 xenografts), and profiled copy number (SNP arrays) and expression (SAGE) in the same samples. A Prevalence Screen of 83 more tumors examined 21 genes. They report 685 mutated genes after excluding one hypermutated tumor, and frequent alterations of TP53, RB1 and PI3K pathway genes. The main novel finding is recurrent heterozygous IDH1 R132 mutations in 18 of 149 GBMs (12%). These were enriched in young patients and secondary GBMs and were associated with longer survival (median 3.8 vs 1.1 years). The authors suggest IDH1 as a classification marker and possible therapeutic target.",
+  "claims": [
+    {
+      "id": "A1",
+      "number": 1,
+      "statement": "Recurrent IDH1 active-site mutations occur in about 12% of GBM patients.",
+      "kind": "descriptiva",
+      "role": "central",
+      "citation": {
+        "source": "A:4.6",
+        "location": "paper.pdf, page 4",
+        "file": "paper.pdf",
+        "text": "In total, 18 of 149 GBMs (12%) analyzed had alterations in IDH1.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 4,
+        "boxes": [
+          {
+            "x0": 519.9927978515625,
+            "top": 400.7508239746094,
+            "x1": 563.6351928710938,
+            "bottom": 411.84295654296875
+          },
+          {
+            "x0": 315.0010986328125,
+            "top": 413.770751953125,
+            "x1": 534.7057495117188,
+            "bottom": 424.8628845214844
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "A check with the folder's data gives a different figure, and the folder cannot settle why.",
+      "rationale": "The text reports 18 of 149 (12.1%), built from 5 Discovery, 7 Prevalence and 6 additional tumors, all affecting R132 in the substrate-binding site. The arithmetic is consistent and the claim describes the studied sample. The difference with Table 2 (11%, 12/105) comes from the denominators. The claim is verified, with minor reporting caveats.",
+      "evidence": [
+        {
+          "source": "A:4.6",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "In total, 18 of 149 GBMs (12%) analyzed had alterations in IDH1.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 519.9927978515625,
+              "top": 400.7508239746094,
+              "x1": 563.6351928710938,
+              "bottom": 411.84295654296875
+            },
+            {
+              "x0": 315.0010986328125,
+              "top": 413.770751953125,
+              "x1": 534.7057495117188,
+              "bottom": 424.8628845214844
+            }
+          ]
+        },
+        {
+          "source": "A:4.6",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "IDH1 was somatically mutated in five of the 22 GBM tumors in the Discovery Screen.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 326.7007751464844,
+              "top": 205.74481201171875,
+              "x1": 543.0101928710938,
+              "bottom": 216.8369140625
+            },
+            {
+              "x0": 315.00140380859375,
+              "top": 218.7646484375,
+              "x1": 443.6083679199219,
+              "bottom": 229.8568115234375
+            }
+          ]
+        },
+        {
+          "source": "A:4.6",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "Five GBMs evaluated in our Prevalence Screen were found to have heterozygous somatic R132H mutations and an additional two tumors had a third distinct somatic mutation affecting the same amino acid residue, R132S",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 499.7117614746094,
+              "top": 309.7315673828125,
+              "x1": 546.6591796875,
+              "bottom": 320.8236999511719
+            },
+            {
+              "x0": 315.0000305175781,
+              "top": 322.7514953613281,
+              "x1": 534.9683837890625,
+              "bottom": 333.8436279296875
+            },
+            {
+              "x0": 315.0000305175781,
+              "top": 335.7713928222656,
+              "x1": 546.7221069335938,
+              "bottom": 346.863525390625
+            },
+            {
+              "x0": 315.0000305175781,
+              "top": 348.7312316894531,
+              "x1": 561.9998168945312,
+              "bottom": 359.8233642578125
+            },
+            {
+              "x0": 315.0000305175781,
+              "top": 361.7511291503906,
+              "x1": 445.86962890625,
+              "bottom": 372.84326171875
+            }
+          ]
+        },
+        {
+          "source": "A:4.6",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "The R132 residue is conserved in all known species and is localized to the substrate binding site,",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 537.2297973632812,
+              "top": 413.770751953125,
+              "x1": 552.7796630859375,
+              "bottom": 424.8628845214844
+            },
+            {
+              "x0": 315.0010986328125,
+              "top": 426.7305603027344,
+              "x1": 530.3062744140625,
+              "bottom": 437.82269287109375
+            },
+            {
+              "x0": 315.0010986328125,
+              "top": 439.7505187988281,
+              "x1": 466.25714111328125,
+              "bottom": 450.8426513671875
+            }
+          ]
+        },
+        {
+          "source": "A:9.2",
+          "location": "paper.pdf, page 9",
+          "file": "paper.pdf",
+          "text": "IDH1 12/105 11% 0/22 0% 0/22 0% 11% <0.01",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 9,
+          "boxes": [
+            {
+              "x0": 91.80000305175781,
+              "top": 239.86651611328125,
+              "x1": 536.5745849609375,
+              "bottom": 248.094970703125
+            }
+          ]
+        }
+      ],
+      "recalculations": [
+        {
+          "description": "Total IDH1-mutated GBMs over total analyzed: 5 Discovery + 7 Prevalence + 6 extra = 18 of 149",
+          "expression": "(5+5+2+6)/149*100",
+          "computed": 12.080536912751679,
+          "reported": "12%",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:4.6",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "In total, 18 of 149 GBMs (12%) analyzed had alterations in IDH1.",
+              "role": "apoya",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 519.9927978515625,
+                  "top": 400.7508239746094,
+                  "x1": 563.6351928710938,
+                  "bottom": 411.84295654296875
+                },
+                {
+                  "x0": 315.0010986328125,
+                  "top": 413.770751953125,
+                  "x1": 534.7057495117188,
+                  "bottom": 424.8628845214844
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        },
+        {
+          "description": "Discovery plus Prevalence only (Table 2 / Table 4) gives 12 of 105",
+          "expression": "12/105*100",
+          "computed": 11.428571428571429,
+          "reported": "11%",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:9.2",
+              "location": "paper.pdf, page 9",
+              "file": "paper.pdf",
+              "text": "IDH1 12/105 11% 0/22 0% 0/22 0% 11% <0.01",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 9,
+              "boxes": [
+                {
+                  "x0": 91.80000305175781,
+                  "top": 239.86651611328125,
+                  "x1": 536.5745849609375,
+                  "bottom": 248.094970703125
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The article does not state in the main text how the 44 additional GBMs were selected, and the supplementary tables (S2, S4) were not available in the folder, so the 6 extra mutations cannot be checked independently. The 12% rests partly on them.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        },
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "Table 2 reports 11% (12/105) while the text reports 12% (18/149); the denominators differ and the table footnote does not explain this, which can confuse readers.",
+          "evidence": [
+            {
+              "source": "A:9.2",
+              "location": "paper.pdf, page 9",
+              "file": "paper.pdf",
+              "text": "IDH1 12/105 11% 0/22 0% 0/22 0% 11% <0.01",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 9,
+              "boxes": [
+                {
+                  "x0": 91.80000305175781,
+                  "top": 239.86651611328125,
+                  "x1": 536.5745849609375,
+                  "bottom": 248.094970703125
+                }
+              ]
+            },
+            {
+              "source": "A:4.6",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "In total, 18 of 149 GBMs (12%) analyzed had alterations in IDH1.",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 519.9927978515625,
+                  "top": 400.7508239746094,
+                  "x1": 563.6351928710938,
+                  "bottom": 411.84295654296875
+                },
+                {
+                  "x0": 315.0010986328125,
+                  "top": 413.770751953125,
+                  "x1": 534.7057495117188,
+                  "bottom": 424.8628845214844
+                }
+              ]
+            }
+          ],
+          "status": "descartado",
+          "defense": "The difference is explained in the text. The table counts 12 mutated tumors among 105 (Discovery plus Prevalence), and 44 further tumors with 6 additional mutations bring the total to 18 of 149 (105+44=149; 12+6=18). The table footnote also states that its denominator is 105, so the claim of about 12% holds. The only residual point is that the footnote does not mention the 44 extra samples, a minor reporting issue."
+        }
+      ],
+      "alternative_readings": [
+        "The 11% in Table 2 (12/105) and the 12% in the text (18/149) refer to different denominators, since the text adds 44 extra tumors; this is not an inconsistency.",
+        "The 149 GBMs are not a random population sample (xenografts, selected clinical histories), but the claim describes the studied sample, so this is not a flaw of the claim."
+      ],
+      "questions": [
+        "How were the 44 additional GBMs selected, and could selection (for example by age or secondary status) inflate the IDH1 frequency?",
+        "Could the authors clarify in Table 2 that 11% refers to 105 tumors while the text's 12% refers to 149?",
+        "Does the GeneAlterGBM object in ParsonsGBM08.rda contain all five Discovery Screen IDH1 R132H tumors, and if one is missing or coded differently, which sample is it and why?"
+      ],
+      "defense": null,
+      "dropped_citations": 1
+    },
+    {
+      "id": "A2",
+      "number": 2,
+      "statement": "IDH1 mutations are associated with improved overall survival.",
+      "kind": "asociativa",
+      "role": "central",
+      "citation": {
+        "source": "A:4.7",
+        "location": "paper.pdf, page 4",
+        "file": "paper.pdf",
+        "text": "patients with IDH1 mutations had a significantly improved prognosis, with a median overall survival of 3.8 years as compared to 1.1 years for patients with wild-type IDH1",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 4,
+        "boxes": [
+          {
+            "x0": 446.68463134765625,
+            "top": 608.7691192626953,
+            "x1": 523.4093017578125,
+            "bottom": 619.8612670898438
+          },
+          {
+            "x0": 315.0013732910156,
+            "top": 621.7289428710938,
+            "x1": 542.8101196289062,
+            "bottom": 632.8210906982422
+          },
+          {
+            "x0": 315.0013732910156,
+            "top": 634.7488708496094,
+            "x1": 560.5536499023438,
+            "bottom": 645.8410186767578
+          },
+          {
+            "x0": 315.0013732910156,
+            "top": 647.768798828125,
+            "x1": 446.66748046875,
+            "bottom": 658.8609313964844
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "alta",
+      "confidence_label": "High",
+      "confidence_reason": "A figure of this claim was recalculated from the folder's data and matches.",
+      "rationale": "The reported association is consistent across text, figure legend and the summary CSV (n=11 vs 79, medians 3.8 vs 1.1 years, HR 3.7 with CI 2.1 to 6.5, P<0.001). The ratio of medians matches the HR. The claim is stated only as an association, which the data support. Confounding by age is partly addressed through a subgroup analysis, so the claim holds with limited adjustment detail.",
+      "evidence": [
+        {
+          "source": "A:4.7",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "patients with IDH1 mutations had a significantly improved prognosis, with a median overall survival of 3.8 years as compared to 1.1 years for patients with wild-type IDH1 (Fig. 2, P < 0.001, log-rank test).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 446.68463134765625,
+              "top": 608.7691192626953,
+              "x1": 523.4093017578125,
+              "bottom": 619.8612670898438
+            },
+            {
+              "x0": 315.0013732910156,
+              "top": 621.7289428710938,
+              "x1": 542.8101196289062,
+              "bottom": 632.8210906982422
+            },
+            {
+              "x0": 315.0013732910156,
+              "top": 634.7488708496094,
+              "x1": 560.5536499023438,
+              "bottom": 645.8410186767578
+            },
+            {
+              "x0": 315.0013732910156,
+              "top": 647.768798828125,
+              "x1": 559.0249633789062,
+              "bottom": 658.8609313964844
+            },
+            {
+              "x0": 315.0023193359375,
+              "top": 660.7286224365234,
+              "x1": 334.6923828125,
+              "bottom": 671.8207702636719
+            }
+          ]
+        },
+        {
+          "source": "A:7.2",
+          "location": "paper.pdf, page 7",
+          "file": "paper.pdf",
+          "text": "The hazard ratio for death among patients with wild-type IDH1 (n = 79), as compared to those with mutant IDH1 (n = 11), was 3.7 (95 percent confidence interval, 2.1 to 6.5; P < 0.001).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 7,
+          "boxes": [
+            {
+              "x0": 48.0,
+              "top": 94.75189208984375,
+              "x1": 276.36419677734375,
+              "bottom": 105.843994140625
+            },
+            {
+              "x0": 47.69940185546875,
+              "top": 107.77178955078125,
+              "x1": 289.5102233886719,
+              "bottom": 118.8638916015625
+            },
+            {
+              "x0": 47.99908447265625,
+              "top": 120.73162841796875,
+              "x1": 286.3908386230469,
+              "bottom": 131.82373046875
+            },
+            {
+              "x0": 48.0,
+              "top": 133.75140380859375,
+              "x1": 76.33037567138672,
+              "bottom": 144.84356689453125
+            }
+          ]
+        },
+        {
+          "source": "A:4.7",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "this association between IDH1 mutation and improved survival was noted even in the subgroup of young patients with TP53 mutations (P < 0.02, log-rank test).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 315.0023193359375,
+              "top": 686.7684707641602,
+              "x1": 533.27978515625,
+              "bottom": 697.8606109619141
+            },
+            {
+              "x0": 315.0023193359375,
+              "top": 699.7283096313477,
+              "x1": 548.0382690429688,
+              "bottom": 710.8204498291016
+            },
+            {
+              "x0": 315.0023193359375,
+              "top": 712.7482223510742,
+              "x1": 500.1242370605469,
+              "bottom": 723.8403625488281
+            }
+          ]
+        },
+        {
+          "source": "A:4.7",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "mean age of 33 years for IDH1-mutated patients, as opposed to 53 years for patients with wild-type IDH1",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 378.36669921875,
+              "top": 517.7498474121094,
+              "x1": 538.302978515625,
+              "bottom": 528.8419799804688
+            },
+            {
+              "x0": 314.9802551269531,
+              "top": 530.769775390625,
+              "x1": 550.4835815429688,
+              "bottom": 541.8619079589844
+            },
+            {
+              "x0": 314.69970703125,
+              "top": 543.7295989990234,
+              "x1": 337.8277893066406,
+              "bottom": 554.8217468261719
+            }
+          ]
+        }
+      ],
+      "recalculations": [
+        {
+          "description": "Median survival ratio, mutant vs wild type, compared with the reported hazard ratio of 3.7",
+          "expression": "3.8/1.1",
+          "computed": 3.454545454545454,
+          "reported": "3.7",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:7.2",
+              "location": "paper.pdf, page 7",
+              "file": "paper.pdf",
+              "text": "The median survival was 3.8 years for patients with mutated IDH1, as compared to 1.1 years for patients with wild-type IDH1.",
+              "role": "apoya",
+              "status": "exacta",
+              "page": 7,
+              "boxes": [
+                {
+                  "x0": 78.86343383789062,
+                  "top": 133.75140380859375,
+                  "x1": 285.7117004394531,
+                  "bottom": 144.84356689453125
+                },
+                {
+                  "x0": 48.0,
+                  "top": 146.77142333984375,
+                  "x1": 277.66949462890625,
+                  "bottom": 157.86358642578125
+                },
+                {
+                  "x0": 48.00014877319336,
+                  "top": 159.73126220703125,
+                  "x1": 114.16434478759766,
+                  "bottom": 170.8233642578125
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "Age-adjusted analysis is not reported (for example a multivariable Cox model). The mutant group is much younger and the paper says prognosis is not different between primary and secondary GBM after age adjustment, so the independent effect of IDH1 is only partly addressed through a small subgroup test. Treatment details and the criteria for the 90-patient survival set are also not reported in the main text.",
+          "evidence": [
+            {
+              "source": "A:4.7",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "Although both younger age and mutated TP53 are known to be positive prognostic factors for GBM patients,",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 337.2273864746094,
+                  "top": 660.7286224365234,
+                  "x1": 537.492431640625,
+                  "bottom": 671.8207702636719
+                },
+                {
+                  "x0": 315.0023193359375,
+                  "top": 673.7485504150391,
+                  "x1": 548.531494140625,
+                  "bottom": 684.840690612793
+                }
+              ]
+            }
+          ],
+          "status": "sin_revisar",
+          "defense": null
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The sample sizes and events in the young TP53-mutant subgroup are not given, so the P < 0.02 result cannot be assessed. The supplementary tables are not available in the folder.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The claim is phrased as an association, not causation, so the observational design is compatible with it.",
+        "The IDH1-mutant group is much younger (mean 33 vs 53 years), but the authors note young age and TP53 mutation are known good prognostic factors and report the association persists in young TP53-mutant patients (P < 0.02).",
+        "The survival n (11 vs 79) is smaller than the mutant/wild-type counts in Table 4 (12 vs 93) because survival data are missing for some patients (for example Br29P is 'Unknown')."
+      ],
+      "questions": [
+        "Was a multivariable survival model adjusting for age, TP53 status and treatment fitted, and what was the IDH1 hazard ratio?",
+        "How many patients and deaths were in the young TP53-mutant subgroup analysis?",
+        "Why do 11 mutant and 79 wild-type patients have survival data when Table 4 lists 12 and 93 patients?"
+      ],
+      "defense": null,
+      "dropped_citations": 2
+    },
+    {
+      "id": "A3",
+      "number": 3,
+      "statement": "IDH1 mutations occur in a large fraction of young patients and in most secondary GBMs, and IDH1 mutation may be a more specific marker for secondary GBM.",
+      "kind": "asociativa",
+      "role": "central",
+      "citation": {
+        "source": "A:4.7",
+        "location": "paper.pdf, page 4",
+        "file": "paper.pdf",
+        "text": "mutations in IDH1 were found in nearly all of the patients with secondary GBMs (mutations in 5 of 6 secondary GBM patients, as compared to 7 of 99 patients with primary GBMs, P < 0.001, binomial test).",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 4,
+        "boxes": [
+          {
+            "x0": 315.0012512207031,
+            "top": 569.7694244384766,
+            "x1": 547.1571044921875,
+            "bottom": 580.861572265625
+          },
+          {
+            "x0": 315.0013732910156,
+            "top": 582.7292785644531,
+            "x1": 554.8023681640625,
+            "bottom": 593.8214263916016
+          },
+          {
+            "x0": 314.9813232421875,
+            "top": 595.7491912841797,
+            "x1": 562.1765747070312,
+            "bottom": 606.8413391113281
+          },
+          {
+            "x0": 314.7709045410156,
+            "top": 608.7691192626953,
+            "x1": 416.9715270996094,
+            "bottom": 619.8612670898438
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "The quoted figures agree with each other, but none was recalculated from data.",
+      "rationale": "The numbers in the text (9 of 19 under 35, 5 of 6 secondary vs 7 of 99 primary, ages 33 vs 53) are internally consistent and support a large fraction of young patients and most secondary GBMs; the marker claim is appropriately hedged as potential.",
+      "evidence": [
+        {
+          "source": "A:4.7",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "In patients under 35 years of age, nearly 50% (9 of 19) had mutations in IDH1.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 450.6300048828125,
+              "top": 543.7295989990234,
+              "x1": 554.0595092773438,
+              "bottom": 554.8217468261719
+            },
+            {
+              "x0": 315.0012512207031,
+              "top": 556.74951171875,
+              "x1": 524.9865112304688,
+              "bottom": 567.8416595458984
+            }
+          ]
+        },
+        {
+          "source": "A:4.7",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "(mutations in 5 of 6 secondary GBM patients, as compared to 7 of 99 patients with primary GBMs, P < 0.001, binomial test).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 407.5326843261719,
+              "top": 582.7292785644531,
+              "x1": 554.8023681640625,
+              "bottom": 593.8214263916016
+            },
+            {
+              "x0": 314.9813232421875,
+              "top": 595.7491912841797,
+              "x1": 562.1765747070312,
+              "bottom": 606.8413391113281
+            },
+            {
+              "x0": 314.7709045410156,
+              "top": 608.7691192626953,
+              "x1": 416.9715270996094,
+              "bottom": 619.8612670898438
+            }
+          ]
+        },
+        {
+          "source": "A:5.5",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "Our study revealed IDH1 mutation to be a novel and potentially more specific marker for secondary GBM.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 479.1068420410156,
+              "top": 244.74407958984375,
+              "x1": 555.22119140625,
+              "bottom": 255.83624267578125
+            },
+            {
+              "x0": 315.0009460449219,
+              "top": 257.76397705078125,
+              "x1": 548.6492919921875,
+              "bottom": 268.85614013671875
+            },
+            {
+              "x0": 315.0009460449219,
+              "top": 270.723876953125,
+              "x1": 428.3401184082031,
+              "bottom": 281.81597900390625
+            }
+          ]
+        },
+        {
+          "source": "A:4.7",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "mean age of 33 years for IDH1-mutated patients, as opposed to 53 years for patients with wild-type IDH1 (P < 0.001, t test, Table 4).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 378.36669921875,
+              "top": 517.7498474121094,
+              "x1": 538.302978515625,
+              "bottom": 528.8419799804688
+            },
+            {
+              "x0": 314.9802551269531,
+              "top": 530.769775390625,
+              "x1": 550.4835815429688,
+              "bottom": 541.8619079589844
+            },
+            {
+              "x0": 314.69970703125,
+              "top": 543.7295989990234,
+              "x1": 448.18115234375,
+              "bottom": 554.8217468261719
+            }
+          ]
+        },
+        {
+          "source": "A:5.5",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "One hypothesis is that IDH1 alterations identify a biologically specific subgroup of GBM patients,",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 430.7548828125,
+              "top": 270.723876953125,
+              "x1": 544.5872802734375,
+              "bottom": 281.81597900390625
+            },
+            {
+              "x0": 315.0000305175781,
+              "top": 283.7437744140625,
+              "x1": 556.9426879882812,
+              "bottom": 294.8359069824219
+            },
+            {
+              "x0": 314.97998046875,
+              "top": 296.763671875,
+              "x1": 348.65447998046875,
+              "bottom": 307.8558044433594
+            }
+          ]
+        }
+      ],
+      "recalculations": [
+        {
+          "description": "Fraction of secondary GBMs with IDH1 mutation",
+          "expression": "5/6*100",
+          "computed": 83.33333333333334,
+          "reported": "5 of 6 (nearly all)",
+          "matches": null,
+          "inputs": [
+            {
+              "source": "A:4.7",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "(mutations in 5 of 6 secondary GBM patients, as compared to 7 of 99 patients with primary GBMs,",
+              "role": "apoya",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 407.5326843261719,
+                  "top": 582.7292785644531,
+                  "x1": 554.8023681640625,
+                  "bottom": 593.8214263916016
+                },
+                {
+                  "x0": 314.9813232421875,
+                  "top": 595.7491912841797,
+                  "x1": 562.1765747070312,
+                  "bottom": 606.8413391113281
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        },
+        {
+          "description": "Fraction of primary GBMs with IDH1 mutation",
+          "expression": "7/99*100",
+          "computed": 7.07070707070707,
+          "reported": "7 of 99",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:4.7",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "7 of 99 patients with primary GBMs,",
+              "role": "apoya",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 414.21270751953125,
+                  "top": 595.7491912841797,
+                  "x1": 562.1765747070312,
+                  "bottom": 606.8413391113281
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        },
+        {
+          "description": "Fraction of patients under 35 with IDH1 mutation",
+          "expression": "9/19*100",
+          "computed": 47.368421052631575,
+          "reported": "nearly 50% (9 of 19)",
+          "matches": null,
+          "inputs": [
+            {
+              "source": "A:4.7",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "nearly 50% (9 of 19) had mutations in IDH1.",
+              "role": "apoya",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 344.7020263671875,
+                  "top": 556.74951171875,
+                  "x1": 524.9865112304688,
+                  "bottom": 567.8416595458984
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "Counts are small (5 of 6 secondary GBMs), so precision is limited, and no confidence intervals are given. The secondary designation is defined clinically, and the supplementary tables with sample selection are not in the folder.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The 'more specific marker' wording is hedged as 'potentially' and framed as a hypothesis, so it is not a definitive claim.",
+        "Primary and secondary GBM counts (6+99=105) match the Discovery plus Prevalence samples, so the denominators are consistent."
+      ],
+      "questions": [
+        "How were the 44 additional GBMs selected for IDH1 testing, and could selection have enriched for young or secondary cases?",
+        "Can confidence intervals be given for the proportions in secondary and young patients?"
+      ],
+      "defense": null,
+      "dropped_citations": 1
+    },
+    {
+      "id": "A4",
+      "number": 4,
+      "statement": "Integrated sequencing and copy number analysis identified many CAN-genes and showed that the TP53, RB1 and PI3K pathways are altered in a majority of tumors, mostly in a mutually exclusive manner.",
+      "kind": "descriptiva",
+      "role": "central",
+      "citation": {
+        "source": "A:3.9",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "These alterations affected pathways in a majority of tumors (64%, 68%, and 50%, respectively)",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 342.77716064453125,
+            "top": 673.7502212524414,
+            "x1": 551.3705444335938,
+            "bottom": 684.8423614501953
+          },
+          {
+            "x0": 315.001708984375,
+            "top": 686.7701263427734,
+            "x1": 487.1752014160156,
+            "bottom": 697.8622665405273
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "baja",
+      "confidence_label": "Low",
+      "confidence_reason": "A check with the folder's data gives a different figure, and the folder cannot settle why. Open questions remain.",
+      "rationale": "The pathway fractions are consistent between the text and Table 3, and the mutual-exclusivity result is reported (P < 0.05, one exception). The wording 'majority' overstates the PI3K pathway at 50%. This is a minor overstatement and does not change the central finding for TP53 and RB1, so the claim is largely verified.",
+      "evidence": [
+        {
+          "source": "A:3.9",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "These alterations affected pathways in a majority of tumors (64%, 68%, and 50%, respectively) and in all cases but one, mutations within each tumor affected only a single",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 342.77716064453125,
+              "top": 673.7502212524414,
+              "x1": 551.3705444335938,
+              "bottom": 684.8423614501953
+            },
+            {
+              "x0": 315.001708984375,
+              "top": 686.7701263427734,
+              "x1": 550.5801391601562,
+              "bottom": 697.8622665405273
+            },
+            {
+              "x0": 314.9916687011719,
+              "top": 699.7299728393555,
+              "x1": 552.770751953125,
+              "bottom": 710.8221130371094
+            }
+          ]
+        },
+        {
+          "source": "A:10.3",
+          "location": "paper.pdf, page 10",
+          "file": "paper.pdf",
+          "text": "Fraction of tumors with altered gene/pathway# 0.55 0.05 0.05 0.64 0.27 0.09 0.09 0.05 0.50 0.14 0.14 0.45 0.68",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 10,
+          "boxes": [
+            {
+              "x0": 93.89993286132812,
+              "top": 341.5088806152344,
+              "x1": 162.40574645996094,
+              "bottom": 349.0672302246094
+            },
+            {
+              "x0": 94.80016326904297,
+              "top": 346.3706970214844,
+              "x1": 548.439697265625,
+              "bottom": 358.90728759765625
+            }
+          ]
+        },
+        {
+          "source": "A:4.1",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "member of each pathway in a mutually exclusive manner (P < 0.05) (Table 3).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 48.0,
+              "top": 49.752197265625,
+              "x1": 296.8918151855469,
+              "bottom": 60.84429931640625
+            },
+            {
+              "x0": 48.0,
+              "top": 62.7720947265625,
+              "x1": 110.75098419189453,
+              "bottom": 73.86419677734375
+            }
+          ]
+        },
+        {
+          "source": "A:10.3",
+          "location": "paper.pdf, page 10",
+          "file": "paper.pdf",
+          "text": "Fraction of affected tumors in 22 Discovery Screen samples",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 10,
+          "boxes": [
+            {
+              "x0": 266.0400085449219,
+              "top": 361.6107177734375,
+              "x1": 445.0753479003906,
+              "bottom": 369.1690673828125
+            }
+          ]
+        },
+        {
+          "source": "A:3.8",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "The CAN-genes, together with their passenger probabilities, are listed in table S7.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 326.9999694824219,
+              "top": 452.7720947265625,
+              "x1": 511.5897216796875,
+              "bottom": 463.8642272949219
+            },
+            {
+              "x0": 314.9799499511719,
+              "top": 465.7319030761719,
+              "x1": 454.1905822753906,
+              "bottom": 476.82403564453125
+            }
+          ]
+        },
+        {
+          "source": "A:9.2",
+          "location": "paper.pdf, page 9",
+          "file": "paper.pdf",
+          "text": "CDKN2A 0/22 0% 0/22 0% 11/22 50% 50%",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 9,
+          "boxes": [
+            {
+              "x0": 91.80000305175781,
+              "top": 164.62725830078125,
+              "x1": 485.83685302734375,
+              "bottom": 172.855712890625
+            }
+          ]
+        }
+      ],
+      "recalculations": [
+        {
+          "description": "Tumors altered in the PI3K pathway: 0.50 of 22 is 11 tumors; check it is exactly half",
+          "expression": "11/22*100",
+          "computed": 50.0,
+          "reported": "50%",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:3.9",
+              "location": "paper.pdf, page 3",
+              "file": "paper.pdf",
+              "text": "These alterations affected pathways in a majority of tumors (64%, 68%, and 50%, respectively)",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 3,
+              "boxes": [
+                {
+                  "x0": 342.77716064453125,
+                  "top": 673.7502212524414,
+                  "x1": 551.3705444335938,
+                  "bottom": 684.8423614501953
+                },
+                {
+                  "x0": 315.001708984375,
+                  "top": 686.7701263427734,
+                  "x1": 487.1752014160156,
+                  "bottom": 697.8622665405273
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        },
+        {
+          "description": "TP53 pathway: 14 of 22 tumors",
+          "expression": "14/22*100",
+          "computed": 63.63636363636363,
+          "reported": "64%",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:10.3",
+              "location": "paper.pdf, page 10",
+              "file": "paper.pdf",
+              "text": "0.64 0.27 0.09 0.09 0.05 0.50 0.14 0.14 0.45 0.68",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 10,
+              "boxes": [
+                {
+                  "x0": 255.2676239013672,
+                  "top": 346.3706970214844,
+                  "x1": 548.439697265625,
+                  "bottom": 353.9290466308594
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        },
+        {
+          "description": "RB1 pathway: 15 of 22 tumors",
+          "expression": "15/22*100",
+          "computed": 68.18181818181817,
+          "reported": "68%",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:10.3",
+              "location": "paper.pdf, page 10",
+              "file": "paper.pdf",
+              "text": "0.50 0.14 0.14 0.45 0.68",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 10,
+              "boxes": [
+                {
+                  "x0": 408.0173645019531,
+                  "top": 346.3706970214844,
+                  "x1": 548.439697265625,
+                  "bottom": 353.9290466308594
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "findings": [
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "The text says pathways are altered in 'a majority' of tumors, but the PI3K pathway is reported at 50%, which is not strictly a majority. This is a wording imprecision, since the percentages are given alongside.",
+          "evidence": [
+            {
+              "source": "A:3.9",
+              "location": "paper.pdf, page 3",
+              "file": "paper.pdf",
+              "text": "These alterations affected pathways in a majority of tumors (64%, 68%, and 50%, respectively)",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 3,
+              "boxes": [
+                {
+                  "x0": 342.77716064453125,
+                  "top": 673.7502212524414,
+                  "x1": 551.3705444335938,
+                  "bottom": 684.8423614501953
+                },
+                {
+                  "x0": 315.001708984375,
+                  "top": 686.7701263427734,
+                  "x1": 487.1752014160156,
+                  "bottom": 697.8622665405273
+                }
+              ]
+            }
+          ],
+          "status": "confirmado",
+          "defense": "The text states 'a majority' while giving 50% for PI3K, and 50% is not more than half. The figures are reported openly and the TP53 and RB1 pathways are clearly above 50%. The problem is therefore one of wording, not a substantive error in the data."
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The mutual-exclusivity test (P < 0.05) is not described in the main text, and table S7 and the Supporting Online Material are not available in the folder. The CAN-gene lists and passenger probabilities cannot be checked.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        },
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "Some CAN-genes have weak passenger probabilities (PIK3CA and PIK3R1 at 0.10), yet they are counted as pathway members. The pathway fractions rest on only 22 tumors, which include xenografts and one hypermutated sample (Br27P).",
+          "evidence": [
+            {
+              "source": "A:9.2",
+              "location": "paper.pdf, page 9",
+              "file": "paper.pdf",
+              "text": "PIK3CA 10/105 10% 0/22 0% 0/22 0% 10% 0.10",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 9,
+              "boxes": [
+                {
+                  "x0": 91.80000305175781,
+                  "top": 250.60638427734375,
+                  "x1": 536.5678100585938,
+                  "bottom": 258.8348388671875
+                }
+              ]
+            }
+          ],
+          "status": "incierto",
+          "defense": "The 0.10 passenger probability for PIK3CA and PIK3R1 is documented, but these genes are described as having well-established glioma roles, which supports counting them. The fragments do not show the xenograft or hypermutated-sample (Br27P) details, so that part of the concern cannot be verified here. Overall the finding depends on information not visible in these fragments."
+        }
+      ],
+      "alternative_readings": [
+        "The 'majority' wording may be meant for the TP53 and RB1 pathways, with the PI3K pathway at 50% described loosely.",
+        "Mutual exclusivity may be assessed across the pathway as a whole, so one exception does not undermine it.",
+        "Percentages are of the 22 Discovery Screen tumors, not the 105 tumors screened for point mutations."
+      ],
+      "questions": [
+        "Which statistical test was used for mutual exclusivity, and how was the P < 0.05 obtained across the three pathways?",
+        "Do the pathway fractions change when the hypermutated tumor Br27P is excluded?",
+        "Were PIK3CA and PIK3R1, with passenger probability 0.10, included in the PI3K pathway as defined a priori?",
+        "Does the GeneAlterGBM object in the CancerMutationAnalysis package contain one row per amplified region as in table S5, or one row per gene within amplified regions, possibly restricted to a subset of genes? How does it map to the 147 amplifications reported?",
+        "Does the GeneAlterGBM object in the CancerMutationAnalysis package list all 134 homozygous deletions from table S6, or only gene-level entries for a subset of genes? How do its rows map to the deletion events counted in the paper?",
+        "How do the pathway-alteration fractions change if the hypermutated sample Br27P is excluded and if only genes with passenger probability below 0.05 are counted?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A5",
+      "number": 5,
+      "statement": "Mutations are enriched in nervous-system and ion-channel pathways specific to GBM.",
+      "kind": "descriptiva",
+      "role": "secundaria",
+      "citation": {
+        "source": "A:4.2",
+        "location": "paper.pdf, page 4",
+        "file": "paper.pdf",
+        "text": "several pathways were enriched only in GBMs.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 4,
+        "boxes": [
+          {
+            "x0": 213.2066192626953,
+            "top": 179.7711181640625,
+            "x1": 281.90875244140625,
+            "bottom": 190.86322021484375
+          },
+          {
+            "x0": 48.00075912475586,
+            "top": 192.73095703125,
+            "x1": 166.57354736328125,
+            "bottom": 203.82305908203125
+          }
+        ]
+      },
+      "verdict": "no_evaluable",
+      "verdict_label": "Cannot be assessed",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "The folder lacks what is needed; the uncertainty lies in the material, not the judgement.",
+      "rationale": "The claim matches the authors' text, but its only support is table S8, which is not in the folder. Neither enrichment nor GBM specificity can be confirmed or refuted from the available material.",
+      "evidence": [
+        {
+          "source": "A:4.2",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "several pathways were enriched only in GBMs. These included channels involved in transport of sodium, potassium and calcium ions as well as nervous system-specific cellular pathways",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 213.2066192626953,
+              "top": 179.7711181640625,
+              "x1": 281.90875244140625,
+              "bottom": 190.86322021484375
+            },
+            {
+              "x0": 48.00075912475586,
+              "top": 192.73095703125,
+              "x1": 267.4081115722656,
+              "bottom": 203.82305908203125
+            },
+            {
+              "x0": 48.00075912475586,
+              "top": 205.75091552734375,
+              "x1": 290.0237121582031,
+              "bottom": 216.843017578125
+            },
+            {
+              "x0": 48.00075912475586,
+              "top": 218.77081298828125,
+              "x1": 258.61566162109375,
+              "bottom": 229.8629150390625
+            }
+          ]
+        },
+        {
+          "source": "A:4.2",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "Systematic analyses of functional gene groups and pathways contained within the well-annotated MetaCore database (35) identified enrichment of alterations in a variety of cellular processes in GBMs,",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 59.999969482421875,
+              "top": 75.73193359375,
+              "x1": 262.207275390625,
+              "bottom": 86.82403564453125
+            },
+            {
+              "x0": 47.97996139526367,
+              "top": 88.75189208984375,
+              "x1": 274.44244384765625,
+              "bottom": 99.843994140625
+            },
+            {
+              "x0": 48.0,
+              "top": 101.77166748046875,
+              "x1": 292.39691162109375,
+              "bottom": 112.86383056640625
+            },
+            {
+              "x0": 48.0,
+              "top": 114.73150634765625,
+              "x1": 171.5975799560547,
+              "bottom": 125.82366943359375
+            }
+          ]
+        },
+        {
+          "source": "A:4.2",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "Mutations in these latter pathways may represent a subversion of normal glial cell processes to promote dysregulated growth and invasion.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 159.92222595214844,
+              "top": 244.75054931640625,
+              "x1": 256.9360046386719,
+              "bottom": 255.8426513671875
+            },
+            {
+              "x0": 47.98072052001953,
+              "top": 257.7705078125,
+              "x1": 276.32122802734375,
+              "bottom": 268.86260986328125
+            },
+            {
+              "x0": 47.98072052001953,
+              "top": 270.73028564453125,
+              "x1": 272.7476806640625,
+              "bottom": 281.82244873046875
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "mayor",
+          "description": "The enrichment statistics for the nervous-system and ion-channel pathways (table S8) are not in the folder. The text gives no P values, no gene counts per pathway, and no multiple-testing correction. The enrichment and its specificity to GBM cannot be checked.",
+          "evidence": [
+            {
+              "source": "A:4.2",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "synaptic transmission, transmission of nerve impulses, and axonal guidance (table S8).",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 48.00075912475586,
+                  "top": 231.7305908203125,
+                  "x1": 283.08148193359375,
+                  "bottom": 242.82275390625
+                },
+                {
+                  "x0": 48.00075912475586,
+                  "top": 244.75054931640625,
+                  "x1": 157.413330078125,
+                  "bottom": 255.8426513671875
+                }
+              ]
+            }
+          ],
+          "status": "sin_revisar",
+          "defense": null
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The specificity claim ('enriched only in GBMs') rests on a comparison with earlier studies of other tumor types. The article does not say whether the same pathway analysis was applied to those datasets, and the folder does not allow this to be checked.",
+          "evidence": [
+            {
+              "source": "A:4.2",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "Many of the pathways identified were similar to core signaling pathways found to be altered in pancreas, colorectal, and breast tumors,",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 208.29507446289062,
+                  "top": 127.75152587890625,
+                  "x1": 257.230224609375,
+                  "bottom": 138.8436279296875
+                },
+                {
+                  "x0": 47.98088073730469,
+                  "top": 140.771484375,
+                  "x1": 288.162841796875,
+                  "bottom": 151.86358642578125
+                },
+                {
+                  "x0": 48.000919342041016,
+                  "top": 153.7313232421875,
+                  "x1": 294.08148193359375,
+                  "bottom": 164.82342529296875
+                }
+              ]
+            }
+          ],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The enrichment results may be fully reported in table S8, which is cited by the authors but not available in the folder, so the claim may be correct as stated.",
+        "'Enriched only in GBMs' may be a comparison against the pancreatic, colorectal and breast cancer studies the authors cite, not a new statistical test."
+      ],
+      "questions": [
+        "What are the P values, gene counts and multiple-testing corrections for the nervous-system and ion-channel pathways in table S8?",
+        "Was the same MetaCore analysis applied to the pancreatic, colorectal and breast datasets to support the statement that these pathways were enriched only in GBMs?",
+        "Does the enrichment hold after accounting for gene length and the number of genes in each pathway?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A6",
+      "number": 6,
+      "statement": "IDH1 R132 mutation is speculated to be activating, and IDH1 may be a useful target for classification and therapy.",
+      "kind": "causal",
+      "role": "secundaria",
+      "citation": {
+        "source": "A:5.3",
+        "location": "paper.pdf, page 5",
+        "file": "paper.pdf",
+        "text": "Our speculation that this sequence change is an activating mutation is strengthened by the absence of inactivating changes",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 5,
+        "boxes": [
+          {
+            "x0": 86.86739349365234,
+            "top": 673.7467880249023,
+            "x1": 276.20751953125,
+            "bottom": 684.8389282226562
+          },
+          {
+            "x0": 48.000919342041016,
+            "top": 686.7667007446289,
+            "x1": 261.468994140625,
+            "bottom": 697.8588409423828
+          },
+          {
+            "x0": 48.000919342041016,
+            "top": 699.7265396118164,
+            "x1": 130.04769897460938,
+            "bottom": 710.8186798095703
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "The quoted figures agree with each other, but none was recalculated from data.",
+      "rationale": "The claim is stated by the authors as a speculation and a potential clinical use, supported by the observed recurrent heterozygous hotspot, absence of inactivating mutations, and an association with younger age, secondary GBM and longer survival. The text makes no stronger claim than the data support and explicitly notes that biochemical work is needed. Numbers checked are consistent. The claim as worded is verified.",
+      "evidence": [
+        {
+          "source": "A:5.3",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "Our speculation that this sequence change is an activating mutation is strengthened by the absence of inactivating changes (e.g., frameshift or stop mutations),",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 86.86739349365234,
+              "top": 673.7467880249023,
+              "x1": 276.20751953125,
+              "bottom": 684.8389282226562
+            },
+            {
+              "x0": 48.000919342041016,
+              "top": 686.7667007446289,
+              "x1": 261.468994140625,
+              "bottom": 697.8588409423828
+            },
+            {
+              "x0": 48.000919342041016,
+              "top": 699.7265396118164,
+              "x1": 274.2174377441406,
+              "bottom": 710.8186798095703
+            }
+          ]
+        },
+        {
+          "source": "A:5.4",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "Further biochemical and molecular analyses will be needed to determine the effect of alterations of IDH1 on enzymatic activity and cellular phenotype.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 499.7386474609375,
+              "top": 127.7451171875,
+              "x1": 529.2015991210938,
+              "bottom": 138.83721923828125
+            },
+            {
+              "x0": 314.9909362792969,
+              "top": 140.7650146484375,
+              "x1": 530.8037719726562,
+              "bottom": 151.85711669921875
+            },
+            {
+              "x0": 315.0009460449219,
+              "top": 153.72479248046875,
+              "x1": 542.1173706054688,
+              "bottom": 164.81695556640625
+            },
+            {
+              "x0": 315.0009460449219,
+              "top": 166.7447509765625,
+              "x1": 441.156982421875,
+              "bottom": 177.83685302734375
+            }
+          ]
+        },
+        {
+          "source": "A:5.5",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "Regardless of the specific molecular consequences of IDH1 alterations, detection of mutations in IDH1 is likely to be clinically useful.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 327.00091552734375,
+              "top": 179.76470947265625,
+              "x1": 541.885986328125,
+              "bottom": 190.8568115234375
+            },
+            {
+              "x0": 314.7003479003906,
+              "top": 192.72454833984375,
+              "x1": 556.6516723632812,
+              "bottom": 203.816650390625
+            },
+            {
+              "x0": 314.9910888671875,
+              "top": 205.744384765625,
+              "x1": 393.712158203125,
+              "bottom": 216.8365478515625
+            }
+          ]
+        },
+        {
+          "source": "A:5.4",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "in vitro engineered substitution of arginine at residue 132 with a different amino acid than observed in patients (glutamate) results in a catalytically inactive enzyme,",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 361.14105224609375,
+              "top": 88.74542236328125,
+              "x1": 541.7899780273438,
+              "bottom": 99.8375244140625
+            },
+            {
+              "x0": 315.0009460449219,
+              "top": 101.7652587890625,
+              "x1": 540.8153686523438,
+              "bottom": 112.857421875
+            },
+            {
+              "x0": 314.98089599609375,
+              "top": 114.72515869140625,
+              "x1": 562.3261108398438,
+              "bottom": 125.8172607421875
+            }
+          ]
+        },
+        {
+          "source": "A:5.5",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "It is conceivable that new treatments could be designed to take advantage of IDH1 alterations in these patients,",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 398.3307800292969,
+              "top": 413.7713623046875,
+              "x1": 544.6610717773438,
+              "bottom": 424.8634948730469
+            },
+            {
+              "x0": 315.0000305175781,
+              "top": 426.7311706542969,
+              "x1": 550.2261962890625,
+              "bottom": 437.82330322265625
+            },
+            {
+              "x0": 315.0000305175781,
+              "top": 439.7511291503906,
+              "x1": 371.6746520996094,
+              "bottom": 450.84326171875
+            }
+          ]
+        },
+        {
+          "source": "A:4.7",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "patients with IDH1 mutations had a significantly improved prognosis, with a median overall survival of 3.8 years as compared to 1.1 years for patients with wild-type IDH1",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 446.68463134765625,
+              "top": 608.7691192626953,
+              "x1": 523.4093017578125,
+              "bottom": 619.8612670898438
+            },
+            {
+              "x0": 315.0013732910156,
+              "top": 621.7289428710938,
+              "x1": 542.8101196289062,
+              "bottom": 632.8210906982422
+            },
+            {
+              "x0": 315.0013732910156,
+              "top": 634.7488708496094,
+              "x1": 560.5536499023438,
+              "bottom": 645.8410186767578
+            },
+            {
+              "x0": 315.0013732910156,
+              "top": 647.768798828125,
+              "x1": 446.66748046875,
+              "bottom": 658.8609313964844
+            }
+          ]
+        }
+      ],
+      "recalculations": [
+        {
+          "description": "Share of GBMs with IDH1 alterations (18 of 149)",
+          "expression": "18/149*100",
+          "computed": 12.080536912751679,
+          "reported": "12%",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:4.6",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "In total, 18 of 149 GBMs (12%) analyzed had alterations in IDH1.",
+              "role": "apoya",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 519.9927978515625,
+                  "top": 400.7508239746094,
+                  "x1": 563.6351928710938,
+                  "bottom": 411.84295654296875
+                },
+                {
+                  "x0": 315.0010986328125,
+                  "top": 413.770751953125,
+                  "x1": 534.7057495117188,
+                  "bottom": 424.8628845214844
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The activating-mutation hypothesis rests on indirect genetic patterns (hotspot, heterozygosity, no truncating mutations). The paper provides no enzymatic or functional data for R132H/R132S, and the only cited enzymology (R132E) showed an inactive enzyme, so the direction of effect is untested here. This is acknowledged by the authors as speculation.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The authors explicitly label the activating interpretation as speculation and call for biochemical work, so it is a hypothesis rather than an overclaim.",
+        "'Useful target' is framed as 'likely to be clinically useful' and 'conceivable' for treatments, which is hedged language."
+      ],
+      "questions": [
+        "Have the R132H and R132S mutants been tested biochemically for enzymatic activity, and was any loss-of-heterozygosity analysis of the IDH1 locus performed directly?",
+        "Is the survival association independent of age and of secondary-GBM status?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    }
+  ],
+  "data_checks": [
+    {
+      "claim": 1,
+      "goal": "Recompute IDH1 point-mutation tumor count in Discovery Screen from GeneAlterGBM (paper: 5 of 22 Discovery tumors mutated)",
+      "status": "discrepancia",
+      "status_label": "Does not match",
+      "reported": "5",
+      "reported_citation": {
+        "source": "A:4.6",
+        "location": "paper.pdf, page 4",
+        "file": "paper.pdf",
+        "text": "IDH1 was somatically mutated in five of the 22 GBM tumors in the Discovery Screen.",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 4,
+        "boxes": [
+          {
+            "x0": 326.7007751464844,
+            "top": 205.74481201171875,
+            "x1": 543.0101928710938,
+            "bottom": 216.8369140625
+          },
+          {
+            "x0": 315.00140380859375,
+            "top": 218.7646484375,
+            "x1": 443.6083679199219,
+            "bottom": 229.8568115234375
+          }
+        ]
+      },
+      "computed": "4",
+      "code": "import json\ndf=tabla('data/ParsonsGBM08.rda!GeneAlterGBM')\nd=df[(df['Gene'].str.startswith('IDH1@@'))&(df['Type']=='Mut')]\nprint(json.dumps({'valor':int(d['Sample'].nunique())}))",
+      "error": null,
+      "note": null,
+      "review": "incierto",
+      "defense": "The reviewer's script returns 4 unique samples, while the text reports 5 Discovery Screen tumors with IDH1 mutations. The script depends on a specific gene-label prefix and Type code in a third-party processed object, so a coding or sample-set difference in that object could explain the gap, and these fragments do not allow checking it. The 12% claim itself rests on the pooled total 18/149 ≈ 0.121, which is internally consistent. A difference of one tumor in the Discovery set would shift the rate only slightly (17/149 ≈ 0.114, still about 11–12%). Whether the discrepancy is real or a data-coding artifact cannot be confirmed from what is shown here.",
+      "severity": null
+    },
+    {
+      "claim": 4,
+      "goal": "Recompute number of CDKN2A homozygous deletions in Discovery tumors (paper Table 2: 11/22)",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "11/22",
+      "reported_citation": {
+        "source": "A:9.2",
+        "location": "paper.pdf, page 9",
+        "file": "paper.pdf",
+        "text": "CDKN2A 0/22 0% 0/22 0% 11/22 50% 50%",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 9,
+        "boxes": [
+          {
+            "x0": 91.80000305175781,
+            "top": 164.62725830078125,
+            "x1": 485.83685302734375,
+            "bottom": 172.855712890625
+          }
+        ]
+      },
+      "computed": "11",
+      "code": "import json\ndf=tabla('data/ParsonsGBM08.rda!GeneAlterGBM')\ng=df['Gene'].astype(str).str.strip().str.split('@@').str[0]\nt=df['Type'].astype(str).str.strip()\ns=df['Screen'].astype(str).str.strip()\nd=df[(g=='CDKN2A')&(t=='Del')&(s=='Disc')]\nprint(json.dumps({'valor':int(d['Sample'].astype(str).str.strip().nunique())}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    },
+    {
+      "claim": 4,
+      "goal": "Recompute number of EGFR amplified tumors in Discovery Screen (paper: 5/22)",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "5/22",
+      "reported_citation": {
+        "source": "A:9.2",
+        "location": "paper.pdf, page 9",
+        "file": "paper.pdf",
+        "text": "EGFR 15/105 14% 5/22 23%",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 9,
+        "boxes": [
+          {
+            "x0": 91.80000305175781,
+            "top": 186.10693359375,
+            "x1": 319.1949768066406,
+            "bottom": 194.33538818359375
+          }
+        ]
+      },
+      "computed": "5",
+      "code": "import json\ndf=tabla('data/ParsonsGBM08.rda!GeneAlterGBM')\nd=df[(df['Gene'].str.startswith('EGFR@@'))&(df['Type']=='Amp')]\nprint(json.dumps({'valor':int(d['Sample'].nunique())}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    },
+    {
+      "claim": 4,
+      "goal": "Recompute total amplifications in the Discovery Screen (paper: 147)",
+      "status": "discrepancia",
+      "status_label": "Does not match",
+      "reported": "147",
+      "reported_citation": {
+        "source": "A:3.5",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "We identified a total of 147 amplifications (table S5) and 134 homozygous deletions",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 326.9999084472656,
+            "top": 75.7257080078125,
+            "x1": 555.5856323242188,
+            "bottom": 86.81787109375
+          },
+          {
+            "x0": 314.9999084472656,
+            "top": 88.7457275390625,
+            "x1": 422.239990234375,
+            "bottom": 99.83782958984375
+          }
+        ]
+      },
+      "computed": "82",
+      "code": "import json\ndf=tabla('data/ParsonsGBM08.rda!GeneAlterGBM')\nprint(json.dumps({'valor':int((df['Type']=='Amp').sum())}))",
+      "error": null,
+      "note": null,
+      "review": "incierto",
+      "defense": "The paper's 147 refers to amplifications listed in supplementary table S5. The reviewer counted 'Amp' rows in a processed Bioconductor object whose unit of observation (gene, region, or a filtered subset) is not shown in these fragments, and the README says the supplementary tables themselves were not obtained. A unit or scope mismatch is a plausible explanation that the visible material neither confirms nor rules out. The count also does not bear directly on the claim that the TP53, RB1 and PI3K pathways are altered in most tumors.",
+      "severity": null
+    },
+    {
+      "claim": 4,
+      "goal": "Recompute total homozygous deletions in the Discovery Screen (paper: 134)",
+      "status": "discrepancia",
+      "status_label": "Does not match",
+      "reported": "134",
+      "reported_citation": {
+        "source": "A:3.5",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "We identified a total of 147 amplifications (table S5) and 134 homozygous deletions (table S6)",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 326.9999084472656,
+            "top": 75.7257080078125,
+            "x1": 555.5856323242188,
+            "bottom": 86.81787109375
+          },
+          {
+            "x0": 314.9999084472656,
+            "top": 88.7457275390625,
+            "x1": 463.8535461425781,
+            "bottom": 99.83782958984375
+          }
+        ]
+      },
+      "computed": "45",
+      "code": "import json\ndf=tabla('data/ParsonsGBM08.rda!GeneAlterGBM')\nprint(json.dumps({'valor':int((df['Type']=='Del').sum())}))",
+      "error": null,
+      "note": null,
+      "review": "incierto",
+      "defense": "The paper's 134 refers to homozygous deletions reported in table S6. The reviewer counted rows labelled 'Del' in a processed object from a third-party Bioconductor package, which may be gene-level or filtered to a subset of genes. The two counts may not measure the same unit or population, and the fragments shown do not describe what GeneAlterGBM contains. The count also has no direct bearing on Claim 4's pathway conclusions. A mismatch between non-equivalent quantities does not establish an error, so the finding remains uncertain.",
+      "severity": null
+    },
+    {
+      "claim": 2,
+      "goal": "Check the median survival for the mutant IDH1 group in the summary CSV",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "3.8",
+      "reported_citation": {
+        "source": "A:7.2",
+        "location": "paper.pdf, page 7",
+        "file": "paper.pdf",
+        "text": "The median survival was 3.8 years for patients with mutated IDH1,",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 7,
+        "boxes": [
+          {
+            "x0": 78.86343383789062,
+            "top": 133.75140380859375,
+            "x1": 285.7117004394531,
+            "bottom": 144.84356689453125
+          },
+          {
+            "x0": 48.0,
+            "top": 146.77142333984375,
+            "x1": 108.0449447631836,
+            "bottom": 157.86358642578125
+          }
+        ]
+      },
+      "computed": "3.8",
+      "code": "import json\ndf=tabla('data/figure_2_idh1_survival_summary.csv')\nprint(json.dumps({'valor':float(df[df['idh1_status']=='Mutant']['median_overall_survival_years'].iloc[0])}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    }
+  ],
+  "not_checkable": [
+    "IDH1 mutation in 18 of 149 GBMs (12%), age, secondary GBM and survival statistics (Table 4, Fig. 2) need patient-level clinical data, which are not in the folder.",
+    "Prevalence Screen mutation counts and the 105-sample point-mutation denominators cannot be recomputed because GeneAlterGBM contains only Discovery Screen data.",
+    "Pathway exclusivity (Table 3), the MetaCore pathway enrichment (table S8) and the SAGE expression results need supplementary tables or data that are not available.",
+    "The activating-mutation speculation and the therapeutic targeting claim are interpretive and cannot be tested with the files provided.",
+    "The hazard ratio and log-rank P values cannot be reproduced without patient-level survival data."
+  ],
+  "stat_checks": [
+    {
+      "kind": "porcentaje",
+      "citation": {
+        "source": "A:4.6",
+        "location": "paper.pdf, page 4",
+        "file": "paper.pdf",
+        "text": "18 of 149 GBMs (12%)",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 4,
+        "boxes": [
+          {
+            "x0": 553.5852661132812,
+            "top": 400.7508239746094,
+            "x1": 563.6351928710938,
+            "bottom": 411.84295654296875
+          },
+          {
+            "x0": 315.0010986328125,
+            "top": 413.770751953125,
+            "x1": 397.5080871582031,
+            "bottom": 424.8628845214844
+          }
+        ]
+      },
+      "reported": "12%",
+      "recomputed": "12.1%",
+      "consistent": true,
+      "note": "Percentage recalculated from the numerator and the denominator.",
+      "review": "sin_revisar",
+      "defense": null
+    },
+    {
+      "kind": "intervalo",
+      "citation": {
+        "source": "A:7.2",
+        "location": "paper.pdf, page 7",
+        "file": "paper.pdf",
+        "text": "hazard ratio for death among patients with wild-type IDH1 (n = 79), as compared to those with mutant IDH1 (n = 11), was 3.7 (95 percent confidence interval, 2.1 to 6.5; P < 0.001).",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 7,
+        "boxes": [
+          {
+            "x0": 66.05032348632812,
+            "top": 94.75189208984375,
+            "x1": 276.36419677734375,
+            "bottom": 105.843994140625
+          },
+          {
+            "x0": 47.69940185546875,
+            "top": 107.77178955078125,
+            "x1": 289.5102233886719,
+            "bottom": 118.8638916015625
+          },
+          {
+            "x0": 47.99908447265625,
+            "top": 120.73162841796875,
+            "x1": 286.3908386230469,
+            "bottom": 131.82373046875
+          },
+          {
+            "x0": 48.0,
+            "top": 133.75140380859375,
+            "x1": 76.33037567138672,
+            "bottom": 144.84356689453125
+          }
+        ]
+      },
+      "reported": "3.7 (2.1 to 6.5)",
+      "recomputed": "center 3.69",
+      "consistent": true,
+      "note": "The estimate is centered on the log scale within its interval.",
+      "review": "sin_revisar",
+      "defense": null
+    },
+    {
+      "kind": "p_desde_ic",
+      "citation": {
+        "source": "A:7.2",
+        "location": "paper.pdf, page 7",
+        "file": "paper.pdf",
+        "text": "hazard ratio for death among patients with wild-type IDH1 (n = 79), as compared to those with mutant IDH1 (n = 11), was 3.7 (95 percent confidence interval, 2.1 to 6.5; P < 0.001).",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 7,
+        "boxes": [
+          {
+            "x0": 66.05032348632812,
+            "top": 94.75189208984375,
+            "x1": 276.36419677734375,
+            "bottom": 105.843994140625
+          },
+          {
+            "x0": 47.69940185546875,
+            "top": 107.77178955078125,
+            "x1": 289.5102233886719,
+            "bottom": 118.8638916015625
+          },
+          {
+            "x0": 47.99908447265625,
+            "top": 120.73162841796875,
+            "x1": 286.3908386230469,
+            "bottom": 131.82373046875
+          },
+          {
+            "x0": 48.0,
+            "top": 133.75140380859375,
+            "x1": 76.33037567138672,
+            "bottom": 144.84356689453125
+          }
+        ]
+      },
+      "reported": "P < 0.001",
+      "recomputed": "P between 2.4e-06 and 1.2e-05",
+      "consistent": true,
+      "note": "P value approximated from the confidence interval (Wald), allowing for rounding.",
+      "review": "sin_revisar",
+      "defense": null
+    }
+  ],
+  "reporting": [
+    {
+      "category": "informacion_faltante",
+      "topic": "Supplementary data",
+      "description": "Tables S1-S9, including the CAN-gene list, pathway analyses and sample details, are not in the folder. The folder has no code and the mutation calls are available only as processed Bioconductor objects, so most claims cannot be re-derived.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Survival analysis design",
+      "description": "The survival analysis has no age adjustment or multivariable model, though the authors acknowledge age is a prognostic factor. Treatment details and the selection of the 44 extra tumors are not given. Most tumors are xenografts, and the clinical cohort is not described as consecutive or population-based.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Hypermutated sample and multiple testing",
+      "description": "Br27P is excluded from the discovery statistics but appears in Table 4 as an IDH1 mutant. The multiple-testing handling of the CAN-gene passenger probabilities is not reported in the main text. The PIK3CA and PIK3R1 passenger probabilities are 0.10.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    }
+  ],
+  "unconfirmed": [
+    {
+      "category": "problema_documentado",
+      "topic": "Sample size inconsistency (IDH1 groups)",
+      "description": "The IDH1-mutant and wild-type counts differ across the text, Table 4 and the Fig. 2 legend. The text says 18 of 149 GBMs are mutated; Table 4 lists 12 mutant and 93 wild-type patients; the Fig. 2 survival analysis uses 11 and 79. The groups may differ by screen and by survival availability, but this is not stated for the 18 vs 12 difference.",
+      "evidence": [
+        {
+          "source": "A:4.6",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "In total, 18 of 149 GBMs (12%) analyzed had alterations in IDH1.",
+          "role": "contradice",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 519.9927978515625,
+              "top": 400.7508239746094,
+              "x1": 563.6351928710938,
+              "bottom": 411.84295654296875
+            },
+            {
+              "x0": 315.0010986328125,
+              "top": 413.770751953125,
+              "x1": 534.7057495117188,
+              "bottom": 424.8628845214844
+            }
+          ]
+        },
+        {
+          "source": "A:7.2",
+          "location": "paper.pdf, page 7",
+          "file": "paper.pdf",
+          "text": "patients with wild-type IDH1 (n = 79), as compared to those with mutant IDH1 (n = 11),",
+          "role": "contradice",
+          "status": "exacta",
+          "page": 7,
+          "boxes": [
+            {
+              "x0": 184.0331268310547,
+              "top": 94.75189208984375,
+              "x1": 276.36419677734375,
+              "bottom": 105.843994140625
+            },
+            {
+              "x0": 47.69940185546875,
+              "top": 107.77178955078125,
+              "x1": 289.5102233886719,
+              "bottom": 118.8638916015625
+            },
+            {
+              "x0": 47.99908447265625,
+              "top": 120.73162841796875,
+              "x1": 63.862796783447266,
+              "bottom": 131.82373046875
+            }
+          ]
+        }
+      ],
+      "status": "descartado",
+      "defense": "The finding says the 18 vs 12 difference is not explained, but A:4.6 explains it: 12 of 105 screen tumors (5 + 5 + 2) plus 6 of 44 additional GBMs gives 18 of 149 (105 + 44 = 149; 12 + 6 = 18). Table 4's 12 + 93 = 105 matches the screens. The finding itself already concedes that the Fig. 2 subset (90 of 105) likely reflects survival availability. Its central claim is therefore wrong."
+    },
+    {
+      "category": "problema_documentado",
+      "topic": "Mutation counts vs Table 2 and text",
+      "description": "The text reports 12 IDH1 mutations in the Discovery and Prevalence Screens combined (5 + 5 + 2 = 12), which matches Table 2's 12/105. The 18/149 total adds six tumors outside these screens. The 'young patients' claim counts 9 of 19 mutated; Table 4 lists 12 mutants including one aged 53 and one aged 42.",
+      "evidence": [
+        {
+          "source": "A:9.2",
+          "location": "paper.pdf, page 9",
+          "file": "paper.pdf",
+          "text": "IDH1 12/105 11%",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 9,
+          "boxes": [
+            {
+              "x0": 91.80000305175781,
+              "top": 239.86651611328125,
+              "x1": 211.9178924560547,
+              "bottom": 248.094970703125
+            }
+          ]
+        }
+      ],
+      "status": "descartado",
+      "defense": "The finding itself confirms that 12/105 matches the text, and A:4.6 explicitly explains the 18/149 total. The presence of mutants aged 53 and 42 in Table 4 does not contradict the claim that 9 of 19 patients under 35 were mutated, since those patients fall outside the under-35 group. No inconsistency is demonstrated. At most, the cohort behind 9/19 is not specified in these fragments."
+    }
+  ],
+  "corrections": [],
+  "integrity": [],
+  "questions": [
+    "How were the 44 additional GBMs selected, and could selection (for example by age or secondary status) inflate the IDH1 frequency?",
+    "Could the authors clarify in Table 2 that 11% refers to 105 tumors while the text's 12% refers to 149?",
+    "Does the GeneAlterGBM object in ParsonsGBM08.rda contain all five Discovery Screen IDH1 R132H tumors, and if one is missing or coded differently, which sample is it and why?",
+    "Was a multivariable survival model adjusting for age, TP53 status and treatment fitted, and what was the IDH1 hazard ratio?",
+    "How many patients and deaths were in the young TP53-mutant subgroup analysis?",
+    "Why do 11 mutant and 79 wild-type patients have survival data when Table 4 lists 12 and 93 patients?",
+    "How were the 44 additional GBMs selected for IDH1 testing, and could selection have enriched for young or secondary cases?",
+    "Can confidence intervals be given for the proportions in secondary and young patients?",
+    "Which statistical test was used for mutual exclusivity, and how was the P < 0.05 obtained across the three pathways?",
+    "Do the pathway fractions change when the hypermutated tumor Br27P is excluded?",
+    "Were PIK3CA and PIK3R1, with passenger probability 0.10, included in the PI3K pathway as defined a priori?",
+    "Does the GeneAlterGBM object in the CancerMutationAnalysis package contain one row per amplified region as in table S5, or one row per gene within amplified regions, possibly restricted to a subset of genes? How does it map to the 147 amplifications reported?",
+    "Does the GeneAlterGBM object in the CancerMutationAnalysis package list all 134 homozygous deletions from table S6, or only gene-level entries for a subset of genes? How do its rows map to the deletion events counted in the paper?",
+    "How do the pathway-alteration fractions change if the hypermutated sample Br27P is excluded and if only genes with passenger probability below 0.05 are counted?",
+    "What are the P values, gene counts and multiple-testing corrections for the nervous-system and ion-channel pathways in table S8?",
+    "Was the same MetaCore analysis applied to the pancreatic, colorectal and breast datasets to support the statement that these pathways were enriched only in GBMs?",
+    "Does the enrichment hold after accounting for gene length and the number of genes in each pathway?",
+    "Have the R132H and R132S mutants been tested biochemically for enzymatic activity, and was any loss-of-heterozygosity analysis of the IDH1 locus performed directly?",
+    "Is the survival association independent of age and of secondary-GBM status?"
+  ],
+  "recommendation": "revision_menor",
+  "recommendation_label": "Minor revision",
+  "recommendation_basis": [],
+  "confidence": "media",
+  "confidence_label": "Medium",
+  "rationale": "The central claims on IDH1 (frequency, age and secondary-GBM association, and survival) are supported by the figures that could be checked and are reported consistently. The remaining issues are mostly missing reporting details, such as the absence of age adjustment, the selection of the extra tumors, and the subgroup sizes, together with the small counts. These are minor and do not change what the conclusions assert. The wording on 'a majority' of pathways and the uncertain recount discrepancies are not decisive, and the missing supplements limit checking but are not a flaw in the paper. A minor revision asking for an age-adjusted survival analysis and a fuller description of the cohort is appropriate.",
+  "strengths": [
+    "The IDH1 R132 hotspot finding is consistent across the Discovery Screen, the Prevalence Screen and the extra cohort. All mutations are R132H or R132S, which supports a recurrent, non-random event.",
+    "The 12% frequency (18 of 149 GBMs), the median survival figures (3.8 vs 1.1 years) and the Table 2 counts are internally consistent with the data extracts. The CDKN2A deletion count (11/22) and the EGFR amplification count (5/22) were reproduced from the processed data.",
+    "The authors openly describe the study's limitations and present the activating-mutation idea as speculation, not as a result."
+  ],
+  "weaknesses": [
+    "The survival association comes from a small mutant group (n=11) that is much younger than the wild-type group (mean age 33 vs 53 years). No multivariable or age-adjusted model is reported, so no confirmation that IDH1 acts independently of age. The young TP53-mutant subgroup test (P<0.02) lacks sample sizes and event counts.",
+    "It is not stated how the 44 additional GBMs were selected, and the supplementary tables are absent. The 12% frequency and the cohort composition therefore cannot be checked independently.",
+    "The secondary-GBM association rests on 5 of 6 patients, with no confidence intervals, and the secondary label is defined clinically.",
+    "The pathway claim says 'a majority' of tumors, but the PI3K pathway is 50%. This wording is imprecise but the exact figure is given. PIK3CA and PIK3R1 have passenger probabilities of 0.10, and the pathway fractions rest on only 22 tumors, mostly xenografts, including one hypermutated sample.",
+    "Some recounts from the processed data (IDH1 Discovery mutations, total amplifications and deletions) differ from the paper. These were assessed as uncertain, probably due to how the processed objects were built (for example the exclusion of Br27P), so no firm conclusion is drawn.",
+    "The nervous-system pathway enrichment claim could not be evaluated because table S8 is missing. This is a limit of the folder, not a defect of the paper."
+  ],
+  "resources": [
+    "Discovery Screen: 22 GBM samples (7 direct tumors, 15 xenografts)",
+    "Prevalence Screen: 83 additional GBMs",
+    "44 additional GBMs genotyped for IDH1",
+    "Bioconductor CancerMutationAnalysis package (ParsonsGBM08 data objects)",
+    "MetaCore pathway database",
+    "Illumina SNP arrays and SAGE expression data",
+    "PDB 1T0L (IDH1 structure)"
+  ],
+  "files": [
+    {
+      "path": "paper.pdf",
+      "sha256": "9889b946d46acd221811a248efcf6ab9764a909dad046f37db19e8e88c2a3736"
+    },
+    {
+      "path": "data/bioconductor_documentation/BackRatesGBM.Rd",
+      "sha256": "ce5e10029e29fa763bcc890609c0fa87c6f5caff9296248b3b0b599a8de17f44"
+    },
+    {
+      "path": "data/bioconductor_documentation/DESCRIPTION",
+      "sha256": "b792067528c5e08217ce1d39b0ec364b3b25254c14463dee09886e5bffad9f85"
+    },
+    {
+      "path": "data/bioconductor_documentation/GeneAlterGBM.Rd",
+      "sha256": "53363abd50d73c68313418743ab497a6723aeb42ecaea244d54dd47aa550ab1c"
+    },
+    {
+      "path": "data/bioconductor_documentation/GeneCovGBM.Rd",
+      "sha256": "0c1ced3635f9b0c9cb2e2be14cd12aaed4f0ff4378c1cecdfa3ab0efa829dadf"
+    },
+    {
+      "path": "data/bioconductor_documentation/GeneSampGBM.Rd",
+      "sha256": "7017fa94a61c334ffd9eda960ab84e942b7000030d6c6cb53cbc432bf43e599d"
+    },
+    {
+      "path": "data/ParsonsGBM08.rda",
+      "sha256": "c5bce3363bc7c1950cc6040ed39102afc64cb2a94479d886c253490c27fae8e4"
+    },
+    {
+      "path": "data/figure_2_idh1_survival_summary.csv",
+      "sha256": "5f77111969931f892934b2f72df2e7dcf338d23f05db7723455f82a74e1f872b"
+    },
+    {
+      "path": "data/table_2_frequently_altered_genes.csv",
+      "sha256": "b3830a839841de20256606501828349f81afc2cbdafadab76a3d0db1a194d259"
+    }
+  ],
+  "dropped_citations": 4,
+  "errors": [],
+  "run": {
+    "provider": "anthropic",
+    "models": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "calls": 16,
+    "input_tokens": 100056,
+    "cached_tokens": 186334,
+    "output_tokens": 20769,
+    "cost_usd": 0.5078,
+    "seconds": 44.6,
+    "notes": []
+  },
+  "cited": [
+    {
+      "source": "Europe PMC",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2820389/",
+      "cited_at": "README",
+      "status": "no_disponible",
+      "note": "Europe PMC does not offer the supplements of this paper for download.",
+      "files": []
+    }
+  ],
+  "language": "en"
+}

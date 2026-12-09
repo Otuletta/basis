@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#fcfcfa" />
+    <title data-en="basis · Collection">basis · Colección</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='9' width='28' height='14' rx='5' fill='%23c8eaa0'/%3E%3Ctext x='16' y='21' font-family='Georgia,serif' font-style='italic' font-size='15' text-anchor='middle' fill='%231d1a16'%3Eb%3C/text%3E%3C/svg%3E"
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/stix-two-text-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/funnel-sans-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script src="/static/lang.js"></script>
+    <link rel="stylesheet" href="/static/fonts/fonts.css" />
+    <link rel="stylesheet" href="/static/shared.css" />
+    <link rel="stylesheet" href="/static/collection.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <a
+        class="back"
+        href="/"
+        aria-label="Volver a la portada"
+        data-tip="Volver a la portada"
+        data-en-label="Back to the home page"
+        data-en-tip="Back to the home page"
+        ><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" /></svg
+      ></a>
+      <a class="brand" href="/"><span class="hl v-verificada">basis</span></a>
+      <p class="run" id="run"></p>
+      <button class="q" type="button" popovertarget="pop-resumen" id="q-res"></button>
+      <button class="q" type="button" popovertarget="pop-hecho" id="q-hecho"></button>
+    </header>
+
+    <main class="coll">
+      <div class="main">
+        <div class="head">
+          <h1 data-en="Reviewed collection">Colección revisada</h1>
+          <div
+            class="counts"
+            id="counts"
+            role="group"
+            aria-label="Veredictos: toca uno para marcar solo esas afirmaciones"
+            data-en-label="Verdicts: pick one to highlight only those claims"
+          ></div>
+        </div>
+        <div class="tools"><p class="ctx" id="ctx"></p></div>
+        <div class="board">
+          <div class="rail" role="group" aria-label="Ordenar los artículos" data-en-label="Sort the papers">
+            <button
+              type="button"
+              data-o="numero"
+              aria-pressed="true"
+              aria-label="Ordenar por número"
+              data-tip="Por número"
+              data-en-label="Sort by number"
+              data-en-tip="By number"
+            >
+              <svg class="i" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M7.6 3.5 6.2 16.5M13.8 3.5l-1.4 13M4 7.6h13M3 12.4h13" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              data-o="confianza"
+              aria-pressed="false"
+              aria-label="Ordenar por confianza"
+              data-tip="Por confianza"
+              data-en-label="Sort by confidence"
+              data-en-tip="By confidence"
+            >
+              <svg class="i" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M3.6 14.2a6.4 6.4 0 1 1 12.8 0M10 14.2l3.2-4.8" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              data-o="dudas"
+              aria-pressed="false"
+              aria-label="Ordenar por observaciones"
+              data-tip="Por observaciones"
+              data-en-label="Sort by observations"
+              data-en-tip="By observations"
+            >
+              <svg class="i" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="2.2" fill="currentColor" stroke="none" />
+                <circle cx="10" cy="10" r="5" />
+                <circle cx="10" cy="10" r="7.8" />
+              </svg>
+            </button>
+          </div>
+          <div class="grid" id="grid"></div>
+        </div>
+      </div>
+
+      <aside class="side" aria-label="Al margen" data-en-label="In the margin">
+        <div class="rest" id="rest">
+          <div class="dial" style="--i: 0">
+            <div class="ring" id="ring" tabindex="0" role="group">
+              <svg id="rays" viewBox="0 0 240 240" aria-hidden="true"></svg><span class="num" id="num"></span>
+            </div>
+            <p>
+              <b data-en="verbatim quotes, each one checked in its file"
+                >citas literales, cada una comprobada en su archivo</b
+              ><span data-en="Hover over the lines to read them.">Pasa por las rayas para leerlas.</span>
+            </p>
+          </div>
+          <section class="cruces" aria-labelledby="t-cruces">
+            <h2 class="lbl" id="t-cruces" data-en="Links between papers">Cruces entre artículos</h2>
+            <ol class="notes" id="notes"></ol>
+          </section>
+        </div>
+        <section class="ficha" id="ficha" hidden aria-live="polite"></section>
+      </aside>
+    </main>
+
+    <div class="peek" id="peek" role="tooltip"></div>
+    <div popover class="drop" id="pop-resumen">
+      <h2 data-en="Collection summary">Resumen de la colección</h2>
+      <p id="resumen"></p>
+      <dl class="extra" id="faltan"></dl>
+    </div>
+    <div popover class="drop" id="pop-hecho"></div>
+
+    <script type="application/json" id="datos">
+      {{datos}}
+    </script>
+    <script src="/static/data.js"></script>
+    <script src="/static/hecho.js"></script>
+    <script src="/static/collection.js"></script>
+  </body>
+</html>

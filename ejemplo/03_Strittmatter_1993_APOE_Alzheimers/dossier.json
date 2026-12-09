@@ -1,0 +1,1861 @@
+{
+  "paper_id": "03_Strittmatter_1993_APOE_Alzheimers",
+  "folder": "03_Strittmatter_1993_APOE_Alzheimers",
+  "title": "Apolipoprotein E: high-avidity binding to beta-amyloid and increased frequency of type 4 allele in late-onset familial Alzheimer disease",
+  "field": "Medical sciences: Alzheimer disease genetics and neurobiochemistry",
+  "design": "Combined in vitro peptide-binding assays (CSF ApoE on immobilized beta-A4 peptides), immunocytochemistry of human and lemur brain, and a case-control APOE allele association study (30 familial AD patients, one per family, vs 91 unrelated controls).",
+  "summary": "The study asks whether apolipoprotein E (ApoE) is involved in late-onset familial Alzheimer disease. In vitro, ApoE from cerebrospinal fluid was tested for binding to immobilized beta-A4 peptides and fragments, and ApoE was localized by immunocytochemistry in Alzheimer and aged lemur brain. APOE alleles were typed by PCR in one randomly chosen affected person from each of 30 families (and in 83 affected people overall) and in 91 unrelated controls. ApoE bound beta-A4 with high avidity, requiring residues 12-28, and stained plaques, vascular amyloid and tangles. The APOE-e4 frequency was 0.50 in patients versus 0.16 in controls (Z = 2.44, P = 0.014). The authors suggest a functional role for the ApoE-E4 isoform in disease pathogenesis.",
+  "claims": [
+    {
+      "id": "A1",
+      "number": 1,
+      "statement": "The APOE-e4 allele frequency is much higher in late-onset familial Alzheimer disease patients (0.50) than in age-matched unrelated controls (0.16).",
+      "kind": "asociativa",
+      "role": "central",
+      "citation": {
+        "source": "A:1.5",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "The alele fre-quency of the APOE-e4 in 30 random affected patients, each from a different Azheimer disease family, was 0.50 t 0.06; the aUlele frequency of APOE-e4 in 91 age-matched unrelated controls was 0.16 ± 0.03 (Z = 2.44, P = 0.014).",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 238.07997131347656,
+            "top": 314.46417236328125,
+            "x1": 293.5195007324219,
+            "bottom": 328.72735595703125
+          },
+          {
+            "x0": 53.75996398925781,
+            "top": 325.5938720703125,
+            "x1": 293.7596435546875,
+            "bottom": 339.04833984375
+          },
+          {
+            "x0": 53.51995849609375,
+            "top": 335.3307800292969,
+            "x1": 293.7598571777344,
+            "bottom": 349.3675842285156
+          },
+          {
+            "x0": 53.63993835449219,
+            "top": 344.87774658203125,
+            "x1": 293.7569274902344,
+            "bottom": 360.0465393066406
+          },
+          {
+            "x0": 53.63993835449219,
+            "top": 355.71734619140625,
+            "x1": 242.28207397460938,
+            "bottom": 369.5277404785156
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "A check with the folder's data gives a different figure, and the folder cannot settle why.",
+      "rationale": "The reported frequencies (0.50 vs 0.16) match the abstract, text and data files, the independent one-per-family sampling is sound, Table 1 for all 83 patients gives 0.52, and the P value is coherent with Z. Minor caveats: 2 of 30 families are early-onset and the control matching is poorly described.",
+      "evidence": [
+        {
+          "source": "A:1.5",
+          "location": "paper.pdf, page 1",
+          "file": "paper.pdf",
+          "text": "The alele fre-quency of the APOE-e4 in 30 random affected patients, each from a different Azheimer disease family, was 0.50 t 0.06; the aUlele frequency of APOE-e4 in 91 age-matched unrelated controls was 0.16 ± 0.03 (Z = 2.44, P = 0.014).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 1,
+          "boxes": [
+            {
+              "x0": 238.07997131347656,
+              "top": 314.46417236328125,
+              "x1": 293.5195007324219,
+              "bottom": 328.72735595703125
+            },
+            {
+              "x0": 53.75996398925781,
+              "top": 325.5938720703125,
+              "x1": 293.7596435546875,
+              "bottom": 339.04833984375
+            },
+            {
+              "x0": 53.51995849609375,
+              "top": 335.3307800292969,
+              "x1": 293.7598571777344,
+              "bottom": 349.3675842285156
+            },
+            {
+              "x0": 53.63993835449219,
+              "top": 344.87774658203125,
+              "x1": 293.7569274902344,
+              "bottom": 360.0465393066406
+            },
+            {
+              "x0": 53.63993835449219,
+              "top": 355.71734619140625,
+              "x1": 242.28207397460938,
+              "bottom": 369.5277404785156
+            }
+          ]
+        },
+        {
+          "source": "A:3.13",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "APOE-e4 frequency was similar for all 83 tested Alzheimer disease patients in the 30 families, indicating that the random sample used in the association analysis accurately represented the e4 allele frequency in the families (Table 1).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 411.839599609375,
+              "top": 580.3805541992188,
+              "x1": 564.239013671875,
+              "bottom": 594.0777587890625
+            },
+            {
+              "x0": 323.87957763671875,
+              "top": 590.4104461669922,
+              "x1": 563.8768310546875,
+              "bottom": 603.9779663085938
+            },
+            {
+              "x0": 323.7596130371094,
+              "top": 600.1572570800781,
+              "x1": 564.2391357421875,
+              "bottom": 613.9676513671875
+            },
+            {
+              "x0": 323.75958251953125,
+              "top": 610.2838592529297,
+              "x1": 564.240478515625,
+              "bottom": 623.8979644775391
+            },
+            {
+              "x0": 323.6395263671875,
+              "top": 620.4104461669922,
+              "x1": 395.6385498046875,
+              "bottom": 633.7981567382812
+            }
+          ]
+        },
+        {
+          "source": "A:2.8",
+          "location": "paper.pdf, page 2",
+          "file": "paper.pdf",
+          "text": "In 28 of the families the disease was of the late-onset type (mean age of onset >60 years of age), and in 2 of the families, early onset (mean age of onset < 60 years of age).",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 2,
+          "boxes": [
+            {
+              "x0": 539.6399536132812,
+              "top": 118.06414794921875,
+              "x1": 547.1995239257812,
+              "bottom": 130.968994140625
+            },
+            {
+              "x0": 307.37994384765625,
+              "top": 127.93096923828125,
+              "x1": 547.500244140625,
+              "bottom": 141.378662109375
+            },
+            {
+              "x0": 307.679931640625,
+              "top": 137.64520263671875,
+              "x1": 547.3215942382812,
+              "bottom": 153.94598388671875
+            },
+            {
+              "x0": 307.679931640625,
+              "top": 147.89178466796875,
+              "x1": 487.62115478515625,
+              "bottom": 163.9661865234375
+            }
+          ]
+        },
+        {
+          "source": "A:4.4",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "(n = 166) (n = 182) (n = 2000)",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 101.70014953613281,
+              "top": 708.1002502441406,
+              "x1": 261.5417175292969,
+              "bottom": 720.4691543579102
+            }
+          ]
+        }
+      ],
+      "recalculations": [
+        {
+          "description": "Chromosomes for 91 controls (2 per person), matching Table 1 n=182",
+          "expression": "91*2",
+          "computed": 182.0,
+          "reported": "182",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:4.4",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "(n = 166) (n = 182) (n = 2000)",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 101.70014953613281,
+                  "top": 708.1002502441406,
+                  "x1": 261.5417175292969,
+                  "bottom": 720.4691543579102
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        },
+        {
+          "description": "Chromosomes for 83 patients, matching Table 1 n=166",
+          "expression": "83*2",
+          "computed": 166.0,
+          "reported": "166",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:4.3",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "Table 1. APOE alleles of 83 patients in 30 families with familial Alzheimer disease (FAD)",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 39.360137939453125,
+                  "top": 625.6369476318359,
+                  "x1": 272.4613952636719,
+                  "bottom": 638.1792449951172
+                },
+                {
+                  "x0": 39.48016357421875,
+                  "top": 635.9901428222656,
+                  "x1": 130.32077026367188,
+                  "bottom": 647.9893493652344
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        },
+        {
+          "description": "Ratio of e4 frequency in patients to controls",
+          "expression": "0.50/0.16",
+          "computed": 3.125,
+          "reported": "much higher (0.50 vs 0.16)",
+          "matches": null,
+          "inputs": [],
+          "review": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "findings": [
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "The 0.50 frequency is computed on 30 patients that include 2 early-onset families, so describing it as late-onset only is slightly imprecise; the effect is probably small but the late-onset-only figure is not reported in these fragments.",
+          "evidence": [
+            {
+              "source": "A:2.8",
+              "location": "paper.pdf, page 2",
+              "file": "paper.pdf",
+              "text": "In 28 of the families the disease was of the late-onset type (mean age of onset >60 years of age), and in 2 of the families, early onset (mean age of onset < 60 years of age).",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 2,
+              "boxes": [
+                {
+                  "x0": 539.6399536132812,
+                  "top": 118.06414794921875,
+                  "x1": 547.1995239257812,
+                  "bottom": 130.968994140625
+                },
+                {
+                  "x0": 307.37994384765625,
+                  "top": 127.93096923828125,
+                  "x1": 547.500244140625,
+                  "bottom": 141.378662109375
+                },
+                {
+                  "x0": 307.679931640625,
+                  "top": 137.64520263671875,
+                  "x1": 547.3215942382812,
+                  "bottom": 153.94598388671875
+                },
+                {
+                  "x0": 307.679931640625,
+                  "top": 147.89178466796875,
+                  "x1": 487.62115478515625,
+                  "bottom": 163.9661865234375
+                }
+              ]
+            }
+          ],
+          "status": "confirmado",
+          "defense": "The sample does include 2 early-onset families, so the 0.50 figure strictly covers all 30 patients rather than late-onset only. The authors disclose this openly in the Methods, and 28 of 30 are late-onset, so the discrepancy is a matter of wording. The fragments do not show the frequency within the late-onset subset, so the size of the effect cannot be confirmed, but the core comparison stands."
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The paper does not report whether controls and patients were matched on ancestry or how age matching was done. The controls are CEPH grandparents, and the paper does not describe their ancestry relative to the patients.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The 0.50 figure is for one randomly chosen patient per family, which avoids counting relatives as independent; the all-patient 0.52 in Table 1 is consistent.",
+        "The claim says late-onset, but 2 of 30 families are early-onset; this is a small mixture that is unlikely to change the result.",
+        "The system's P recalculation (0.014-0.015) agrees with the reported Z=2.44."
+      ],
+      "questions": [
+        "What were the ancestry and age distributions of the 30 patients and the 91 CEPH grandparents?",
+        "Is the e4 frequency similar when the 2 early-onset families are excluded?",
+        "Which statistical test and which units (chromosomes, persons, families) produced Z = 2.44, given that a standard two-proportion Z test on 60 vs 182 chromosomes yields a substantially larger value?"
+      ],
+      "defense": null,
+      "dropped_citations": 1
+    },
+    {
+      "id": "A2",
+      "number": 2,
+      "statement": "The results suggest a functional role of the ApoE-E4 isoform in the pathogenesis of late-onset familial Alzheimer disease.",
+      "kind": "causal",
+      "role": "central",
+      "citation": {
+        "source": "A:1.5",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "A functional role of the apolipoprotein E-E4 isoform in the pathogenesis of late-onset familial Alzheimer dise is suggested.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 246.05990600585938,
+            "top": 355.59735107421875,
+            "x1": 293.4591979980469,
+            "bottom": 369.4077453613281
+          },
+          {
+            "x0": 53.75993728637695,
+            "top": 365.48394775390625,
+            "x1": 294.5999755859375,
+            "bottom": 379.2481384277344
+          },
+          {
+            "x0": 53.75993347167969,
+            "top": 375.4107360839844,
+            "x1": 248.03854370117188,
+            "bottom": 389.47784423828125
+          }
+        ]
+      },
+      "verdict": "no_evaluable",
+      "verdict_label": "Cannot be assessed",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "Text and table evidence verified, with no recalculation from data.",
+      "rationale": "The association is statistically coherent (Z = 2.44, P = 0.014), and the authors hedge with 'suggested'. But the paper shows no isoform-specific binding or functional data, so the folder can neither confirm nor refute a functional role of E4. The claim is an inference the design cannot test.",
+      "evidence": [
+        {
+          "source": "A:1.5",
+          "location": "paper.pdf, page 1",
+          "file": "paper.pdf",
+          "text": "A functional role of the apolipoprotein E-E4 isoform in the pathogenesis of late-onset familial Alzheimer dise is suggested.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 1,
+          "boxes": [
+            {
+              "x0": 246.05990600585938,
+              "top": 355.59735107421875,
+              "x1": 293.4591979980469,
+              "bottom": 369.4077453613281
+            },
+            {
+              "x0": 53.75993728637695,
+              "top": 365.48394775390625,
+              "x1": 294.5999755859375,
+              "bottom": 379.2481384277344
+            },
+            {
+              "x0": 53.75993347167969,
+              "top": 375.4107360839844,
+              "x1": 248.03854370117188,
+              "bottom": 389.47784423828125
+            }
+          ]
+        },
+        {
+          "source": "A:3.13",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "the frequency of the APOE-e4 allele in the 30 patients (0.50 ± 0.06) differed significantly from the frequency found in the 91 controls (0.16 ± 0.03; Z = 2.44, P = 0.014).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 409.5596618652344,
+              "top": 530.3405456542969,
+              "x1": 564.2392578125,
+              "bottom": 544.0377502441406
+            },
+            {
+              "x0": 323.7596740722656,
+              "top": 540.54052734375,
+              "x1": 564.2396850585938,
+              "bottom": 554.2377471923828
+            },
+            {
+              "x0": 323.63970947265625,
+              "top": 550.7737579345703,
+              "x1": 564.6000366210938,
+              "bottom": 564.0781555175781
+            },
+            {
+              "x0": 324.65966796875,
+              "top": 560.6038513183594,
+              "x1": 361.5572509765625,
+              "bottom": 574.1878509521484
+            }
+          ]
+        },
+        {
+          "source": "A:4.6",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "The possi-bility of differences in the binding of .3A4 peptide to each of the ApoE isoforms may provide insight into the functional role of ApoE-E4 in Alzheimer disease (22).",
+          "role": "contradice",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 501.3601989746094,
+              "top": 606.2371673583984,
+              "x1": 543.478271484375,
+              "bottom": 619.3683624267578
+            },
+            {
+              "x0": 303.2402038574219,
+              "top": 615.7614593505859,
+              "x1": 544.560791015625,
+              "bottom": 632.1754608154297
+            },
+            {
+              "x0": 303.24017333984375,
+              "top": 626.5771636962891,
+              "x1": 543.7194213867188,
+              "bottom": 639.9182891845703
+            },
+            {
+              "x0": 303.2401123046875,
+              "top": 636.8971710205078,
+              "x1": 471.841796875,
+              "bottom": 650.0883636474609
+            }
+          ]
+        },
+        {
+          "source": "A:5.3",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "Second, there could also be another intragenic polymorphism on an APOE-e4 background that confers susceptibility to Alzheimer disease.",
+          "role": "contradice",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 51.840087890625,
+              "top": 148.9539794921875,
+              "x1": 291.5963134765625,
+              "bottom": 162.52825927734375
+            },
+            {
+              "x0": 51.72007751464844,
+              "top": 159.333984375,
+              "x1": 291.6005554199219,
+              "bottom": 172.7884521484375
+            },
+            {
+              "x0": 51.96006774902344,
+              "top": 169.79730224609375,
+              "x1": 126.71815490722656,
+              "bottom": 182.98846435546875
+            }
+          ]
+        },
+        {
+          "source": "A:3.2",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "Guanidine hydrochloride did not elute ApoE from the 3A4-(12-28) peptide but did elute virtually all the ApoE bound to the even-hydropathy control peptide",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 199.9199676513672,
+              "top": 73.857177734375,
+              "x1": 299.04150390625,
+              "bottom": 86.988525390625
+            },
+            {
+              "x0": 59.51994323730469,
+              "top": 84.27386474609375,
+              "x1": 299.16046142578125,
+              "bottom": 97.5782470703125
+            },
+            {
+              "x0": 59.75994873046875,
+              "top": 94.7138671875,
+              "x1": 299.221923828125,
+              "bottom": 107.98834228515625
+            },
+            {
+              "x0": 59.75994873046875,
+              "top": 105.15386962890625,
+              "x1": 88.80168151855469,
+              "bottom": 118.39825439453125
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "The functional role of the E4 isoform is inferred, not tested. The binding assays shown do not compare ApoE isoforms, and the authors list isoform binding differences as a future possibility. The e4 association could also reflect a linked intragenic polymorphism, which the authors themselves raise, so the 'suggested' E4-specific functional role is a speculative interpretation.",
+          "evidence": [
+            {
+              "source": "A:4.6",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "The possi-bility of differences in the binding of .3A4 peptide to each of the ApoE isoforms may provide insight into the functional role of ApoE-E4 in Alzheimer disease (22).",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 501.3601989746094,
+                  "top": 606.2371673583984,
+                  "x1": 543.478271484375,
+                  "bottom": 619.3683624267578
+                },
+                {
+                  "x0": 303.2402038574219,
+                  "top": 615.7614593505859,
+                  "x1": 544.560791015625,
+                  "bottom": 632.1754608154297
+                },
+                {
+                  "x0": 303.24017333984375,
+                  "top": 626.5771636962891,
+                  "x1": 543.7194213867188,
+                  "bottom": 639.9182891845703
+                },
+                {
+                  "x0": 303.2401123046875,
+                  "top": 636.8971710205078,
+                  "x1": 471.841796875,
+                  "bottom": 650.0883636474609
+                }
+              ]
+            },
+            {
+              "source": "A:5.3",
+              "location": "paper.pdf, page 5",
+              "file": "paper.pdf",
+              "text": "there could also be another intragenic polymorphism on an APOE-e4 background that confers susceptibility to Alzheimer disease.",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 5,
+              "boxes": [
+                {
+                  "x0": 85.80008697509766,
+                  "top": 148.9539794921875,
+                  "x1": 291.5963134765625,
+                  "bottom": 162.37835693359375
+                },
+                {
+                  "x0": 51.72007751464844,
+                  "top": 159.333984375,
+                  "x1": 291.6005554199219,
+                  "bottom": 172.7884521484375
+                },
+                {
+                  "x0": 51.96006774902344,
+                  "top": 169.79730224609375,
+                  "x1": 126.71815490722656,
+                  "bottom": 182.98846435546875
+                }
+              ]
+            }
+          ],
+          "status": "confirmado",
+          "defense": null
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The paper does not report the APOE genotype of the CSF donors or of the brain tissue used for binding and immunostaining, so these data cannot be linked to E4.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The wording is hedged (\"is suggested\"), so the authors may intend only a hypothesis-generating inference rather than a demonstrated function.",
+        "The association plus ApoE localization to plaques and binding to βA4 makes a functional role plausible."
+      ],
+      "questions": [
+        "Was the APOE genotype of the CSF donors and of the brain tissue known, and did binding or immunostaining differ by isoform?",
+        "What evidence distinguishes a functional role of E4 from linkage with another polymorphism on the e4 background?"
+      ],
+      "defense": "The core point holds. The binding experiments shown use ApoE in CSF with no isoform comparison. The authors defer isoform-specific binding to future work and offer a non-functional alternative, a linked intragenic polymorphism, so an E4-specific functional role is inferred rather than tested. However, the claim is explicitly hedged as 'suggested', which limits the overreach to framing. The finding's specifics that the CSF was 'pooled' and 'without genotyping' are not shown in these snippets.",
+      "dropped_citations": 0
+    },
+    {
+      "id": "A3",
+      "number": 3,
+      "statement": "ApoE in CSF binds with high avidity to immobilized beta-A4 peptide, and amino acids 12-28 are required.",
+      "kind": "descriptiva",
+      "role": "central",
+      "citation": {
+        "source": "A:1.5",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "In vitro, apolipoprotein E in cerebrospinal fluid binds to synthetic 13A4 peptide (the primary constituent of the senile plaque) with high avidity. Amino acids 12-28 of the flA4 peptide are required.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 185.2200469970703,
+            "top": 222.0006103515625,
+            "x1": 293.28057861328125,
+            "bottom": 235.69781494140625
+          },
+          {
+            "x0": 53.04005432128906,
+            "top": 232.0706787109375,
+            "x1": 293.2823791503906,
+            "bottom": 246.10748291015625
+          },
+          {
+            "x0": 53.280059814453125,
+            "top": 242.29400634765625,
+            "x1": 293.3983459472656,
+            "bottom": 257.17724609375
+          },
+          {
+            "x0": 53.760040283203125,
+            "top": 252.84063720703125,
+            "x1": 206.70181274414062,
+            "bottom": 266.56829833984375
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "Text and table evidence verified, with no recalculation from data.",
+      "rationale": "The blots described show ApoE retained on 1-40, 1-28, 12-28 and the hydropathic mimic after SDS, but not on the even-hydropathy control, and guanidine did not elute ApoE from 12-28. This supports high-avidity binding and the importance of the 12-28 region. 'Required' is somewhat overstated because no peptide lacking 12-28 was tested and the mimic with different residues also bound.",
+      "evidence": [
+        {
+          "source": "A:3.3",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "ApoE in CSF remained bound to immobilized (A4-(1-40), fA4-(1-28), andj'A4-(12-28) after incubation and washing with phosphate-buffer saline plus 5% SDS.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 104.63997650146484,
+              "top": 125.973876953125,
+              "x1": 299.39654541015625,
+              "bottom": 139.21826171875
+            },
+            {
+              "x0": 59.99998474121094,
+              "top": 136.2239990234375,
+              "x1": 299.4007263183594,
+              "bottom": 150.947021484375
+            },
+            {
+              "x0": 59.82000732421875,
+              "top": 146.89056396484375,
+              "x1": 281.0402526855469,
+              "bottom": 160.30816650390625
+            }
+          ]
+        },
+        {
+          "source": "A:3.3",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "ApoE did not bind to this immobilized peptide (Fig. 2 Lower).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 145.9200439453125,
+              "top": 178.33056640625,
+              "x1": 299.39874267578125,
+              "bottom": 191.80816650390625
+            },
+            {
+              "x0": 59.58003234863281,
+              "top": 188.77056884765625,
+              "x1": 149.21824645996094,
+              "bottom": 202.128173828125
+            }
+          ]
+        },
+        {
+          "source": "A:3.2",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "Guanidine hydrochloride did not elute ApoE from the 3A4-(12-28) peptide but did elute virtually all the ApoE bound to the even-hydropathy control peptide",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 199.9199676513672,
+              "top": 73.857177734375,
+              "x1": 299.04150390625,
+              "bottom": 86.988525390625
+            },
+            {
+              "x0": 59.51994323730469,
+              "top": 84.27386474609375,
+              "x1": 299.16046142578125,
+              "bottom": 97.5782470703125
+            },
+            {
+              "x0": 59.75994873046875,
+              "top": 94.7138671875,
+              "x1": 299.221923828125,
+              "bottom": 107.98834228515625
+            },
+            {
+              "x0": 59.75994873046875,
+              "top": 105.15386962890625,
+              "x1": 88.80168151855469,
+              "bottom": 118.39825439453125
+            }
+          ]
+        },
+        {
+          "source": "A:3.3",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "This peptide also bound ApoE after washing with phosphate-buffered saline plus 5% SDS (Fig. 2).",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 282.1200256347656,
+              "top": 209.63720703125,
+              "x1": 299.28057861328125,
+              "bottom": 222.76837158203125
+            },
+            {
+              "x0": 59.580020904541016,
+              "top": 219.92401123046875,
+              "x1": 299.1033630371094,
+              "bottom": 233.50799560546875
+            },
+            {
+              "x0": 59.4000244140625,
+              "top": 230.077392578125,
+              "x1": 210.1206512451172,
+              "bottom": 243.8878173828125
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "The claim that amino acids 12-28 are 'required' is worded more strongly than the data. The tested peptides all contain 12-28 or a hydropathic mimic of it, and none lacks the region. The mimic, which has different residues, also bound ApoE, so the specific residues are not shown to be necessary.",
+          "evidence": [
+            {
+              "source": "A:3.3",
+              "location": "paper.pdf, page 3",
+              "file": "paper.pdf",
+              "text": "The 12-28 hydropathic mimic peptide contains different amino acids than ,BA4-(12-28) but has a hydropathy profile very similar to /A4-(12-28) (Fig. 3).",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 3,
+              "boxes": [
+                {
+                  "x0": 151.92002868652344,
+                  "top": 188.91387939453125,
+                  "x1": 299.22003173828125,
+                  "bottom": 202.15826416015625
+                },
+                {
+                  "x0": 59.76002883911133,
+                  "top": 199.16400146484375,
+                  "x1": 299.64013671875,
+                  "bottom": 212.8079833984375
+                },
+                {
+                  "x0": 59.58001708984375,
+                  "top": 209.0540771484375,
+                  "x1": 278.99957275390625,
+                  "bottom": 222.9776611328125
+                }
+              ]
+            }
+          ],
+          "status": "confirmado",
+          "defense": "The fragments show binding to 1-40, 1-28 and 12-28 and to the mimic, but no peptide lacking 12-28 is described, so 'required' is stronger than the data. The mimic shows that the exact residues are not essential, so the claim about the specific amino acids is overstated. However, the finding's speculation that hydropathy matters is largely what the authors' own controls indicate, so the real defect is the wording of 'amino acids 12-28 are required'."
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The article gives no replicate numbers, quantification or number of CSF samples/donors for the binding blots, which are qualitative. No peptide deletion lacking 12-28 is reported.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "\"Required\" may be shorthand for 'sufficient to retain ApoE under these conditions' rather than strict necessity, since the hydropathic profile appears to matter more than the exact sequence.",
+        "The control peptide is a scrambled sequence with the same amino acids, which is a reasonable control for composition."
+      ],
+      "questions": [
+        "Was a βA4 peptide lacking residues 12-28 tested for ApoE binding?",
+        "How many CSF samples and replicate experiments underlie Figs. 1 and 2?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A4",
+      "number": 4,
+      "statement": "ApoE is immunolocalized to senile plaques, vascular amyloid and neurofibrillary tangles in Alzheimer disease.",
+      "kind": "descriptiva",
+      "role": "secundaria",
+      "citation": {
+        "source": "A:1.5",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "Apolipoprotein E is immunochemically local-ized to the senile plaques, vascular amyloid, and neuroflbril-lary tangles of Alzheimer diwase.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 120.36000061035156,
+            "top": 201.6239013671875,
+            "x1": 292.9182434082031,
+            "bottom": 215.2078857421875
+          },
+          {
+            "x0": 53.1600227355957,
+            "top": 211.68060302734375,
+            "x1": 292.5581970214844,
+            "bottom": 225.497802734375
+          },
+          {
+            "x0": 53.100032806396484,
+            "top": 221.9539794921875,
+            "x1": 182.4617462158203,
+            "bottom": 235.8775634765625
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "Text and table evidence verified, with no recalculation from data.",
+      "rationale": "Plaque staining is clearly shown with a normal goat serum control and adjacent βA4 staining. Vascular staining is described, though illustrated in the lemur. The tangle localization is only suggested by neuronal staining and prior literature. The core claim is supported, with some overstatement for tangles.",
+      "evidence": [
+        {
+          "source": "A:3.4",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "Antiserum to ApoE stained amyloid plaques in tissues from Alzheimer disease patients and an aged lemur (Fig. 4 B and E).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 68.58001708984375,
+              "top": 241.0172119140625,
+              "x1": 299.3409118652344,
+              "bottom": 254.3582763671875
+            },
+            {
+              "x0": 59.70002746582031,
+              "top": 251.31390380859375,
+              "x1": 299.4007263183594,
+              "bottom": 264.6182861328125
+            },
+            {
+              "x0": 59.4000129699707,
+              "top": 261.8739013671875,
+              "x1": 71.57901000976562,
+              "bottom": 275.1182861328125
+            }
+          ]
+        },
+        {
+          "source": "A:3.4",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "intraneuronal staining was observed, which may represent staining of neurofibrillary tangles (8) or early degeneration of neurons (Fig. 4 D-F).",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 59.99995422363281,
+              "top": 355.6673278808594,
+              "x1": 299.6391906738281,
+              "bottom": 369.1383056640625
+            },
+            {
+              "x0": 60.179931640625,
+              "top": 365.9774169921875,
+              "x1": 300.479736328125,
+              "bottom": 379.7878112792969
+            },
+            {
+              "x0": 60.059906005859375,
+              "top": 376.7873229980469,
+              "x1": 144.35858154296875,
+              "bottom": 390.25811767578125
+            }
+          ]
+        },
+        {
+          "source": "A:4.2",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "(A) Control section from section of hippocampus from brain of patient with Alzheimer disease stained with normal goat serum (1:10,000 dilution).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 242.3400115966797,
+              "top": 434.7833251953125,
+              "x1": 544.0787963867188,
+              "bottom": 446.3598327636719
+            },
+            {
+              "x0": 39.0,
+              "top": 443.6767272949219,
+              "x1": 245.58045959472656,
+              "bottom": 455.509521484375
+            }
+          ]
+        },
+        {
+          "source": "A:4.2",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "(F) Another region of the lemur's neocortex showing very intense apoE immunoreactivity around cerebral vessel (arrow).",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 205.92010498046875,
+              "top": 488.23345947265625,
+              "x1": 544.0813598632812,
+              "bottom": 500.38934326171875
+            },
+            {
+              "x0": 39.2401123046875,
+              "top": 497.45013427734375,
+              "x1": 121.49848175048828,
+              "bottom": 509.4493408203125
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "The claim that ApoE localizes to neurofibrillary tangles is stated more firmly than the data support: the text says the neuronal staining only 'may represent' tangles, and no tangle-specific staining is shown. Vascular ApoE in human AD is described only as similar to βA4 staining, while the vascular panel shown is from the lemur.",
+          "evidence": [
+            {
+              "source": "A:3.4",
+              "location": "paper.pdf, page 3",
+              "file": "paper.pdf",
+              "text": "intraneuronal staining was observed, which may represent staining of neurofibrillary tangles (8) or early degeneration of neurons (Fig. 4 D-F).",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 3,
+              "boxes": [
+                {
+                  "x0": 59.99995422363281,
+                  "top": 355.6673278808594,
+                  "x1": 299.6391906738281,
+                  "bottom": 369.1383056640625
+                },
+                {
+                  "x0": 60.179931640625,
+                  "top": 365.9774169921875,
+                  "x1": 300.479736328125,
+                  "bottom": 379.7878112792969
+                },
+                {
+                  "x0": 60.059906005859375,
+                  "top": 376.7873229980469,
+                  "x1": 144.35858154296875,
+                  "bottom": 390.25811767578125
+                }
+              ]
+            },
+            {
+              "source": "A:4.2",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "(F) Another region of the lemur's neocortex showing very intense apoE immunoreactivity around cerebral vessel (arrow).",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 205.92010498046875,
+                  "top": 488.23345947265625,
+                  "x1": 544.0813598632812,
+                  "bottom": 500.38934326171875
+                },
+                {
+                  "x0": 39.2401123046875,
+                  "top": 497.45013427734375,
+                  "x1": 121.49848175048828,
+                  "bottom": 509.4493408203125
+                }
+              ]
+            }
+          ],
+          "status": "confirmado",
+          "defense": "The reviewer's core point holds: the tangle link is tentative and no tangle-specific stain or co-labelling appears in these fragments, so a claim that ApoE is localized to tangles is stronger than the evidence. However, the legend says staining was strongest in neurons with tangles, which partly supports the association, and the plaque localization is well supported. Vascular ApoE in human tissue is described only as similar to βA4, and the vascular panel shown is from the lemur, so the vascular part is supported only indirectly in human AD."
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The article does not report how many AD cases were stained, nor whether non-AD human controls were compared quantitatively. The figure shows one case, so the extent of the findings is unclear.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The abstract may summarise the authors' own staining together with the cited literature (Namba et al.), which reported ApoE in tangles and vascular amyloid.",
+        "The tangle claim may rest on the cited prior work as well as on Fig. 4D, where staining is described as strongest in neurons with tangles."
+      ],
+      "questions": [
+        "How many human AD and control brains were stained, and were the findings consistent across cases?",
+        "Was ApoE co-localised with a tangle-specific marker to confirm neurofibrillary tangle staining?",
+        "Is vascular ApoE staining shown in human AD tissue, or only in the lemur?"
+      ],
+      "defense": null,
+      "dropped_citations": 1
+    },
+    {
+      "id": "A5",
+      "number": 5,
+      "statement": "The APOE gene lies within the chromosome 19q13.2 region previously linked to late-onset familial AD, and the e4 association is consistent with that linkage.",
+      "kind": "asociativa",
+      "role": "secundaria",
+      "citation": {
+        "source": "A:5.2",
+        "location": "paper.pdf, page 5",
+        "file": "paper.pdf",
+        "text": "The association of the APOE-e4 allele with familial Alzheimer disease was significantly increased compared to the population controls and is consistent with prior analyses.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 5,
+        "boxes": [
+          {
+            "x0": 140.760009765625,
+            "top": 66.897216796875,
+            "x1": 290.999755859375,
+            "bottom": 80.268310546875
+          },
+          {
+            "x0": 51.24003601074219,
+            "top": 77.21722412109375,
+            "x1": 291.1181335449219,
+            "bottom": 90.64837646484375
+          },
+          {
+            "x0": 51.1800537109375,
+            "top": 87.6572265625,
+            "x1": 291.36004638671875,
+            "bottom": 101.14837646484375
+          },
+          {
+            "x0": 51.360050201416016,
+            "top": 98.09722900390625,
+            "x1": 109.98189544677734,
+            "bottom": 111.28839111328125
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "Text and table evidence verified, with no recalculation from data.",
+      "rationale": "The paper states that APOE maps to 19q13.2 within the region previously linked to late-onset familial AD (ref. 15), and reports a significant e4 excess in patients (P = 0.014, consistent with the checked Z). The claim is only one of consistency and no new linkage data are offered. The authors acknowledge that the prior signal could reflect association rather than linkage, which limits but does not contradict the claim as worded. The chromosomal location itself relies on a cited reference (ref. 1) that is not in the folder.",
+      "evidence": [
+        {
+          "source": "A:1.5",
+          "location": "paper.pdf, page 1",
+          "file": "paper.pdf",
+          "text": "The gene for apolipo-protein E is located on chromosome 19q13.2, within the region previously associated with linkage of late-onset familial Alz-heimer diseas.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 1,
+          "boxes": [
+            {
+              "x0": 210.18002319335938,
+              "top": 252.803955078125,
+              "x1": 293.04241943359375,
+              "bottom": 266.387939453125
+            },
+            {
+              "x0": 53.34001159667969,
+              "top": 263.2806396484375,
+              "x1": 293.4000549316406,
+              "bottom": 277.0382080078125
+            },
+            {
+              "x0": 53.52000427246094,
+              "top": 273.0775146484375,
+              "x1": 293.0411376953125,
+              "bottom": 287.567138671875
+            },
+            {
+              "x0": 53.51998519897461,
+              "top": 283.600830078125,
+              "x1": 112.73966217041016,
+              "bottom": 297.97723388671875
+            }
+          ]
+        },
+        {
+          "source": "A:4.7",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "genetic markers from chromosome 19q13.1-q13.3 had previously suggested linkage to late-onset familial Alzheimer disease.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 324.5401916503906,
+              "top": 718.4138565063477,
+              "x1": 543.9598388671875,
+              "bottom": 731.688362121582
+            },
+            {
+              "x0": 303.48016357421875,
+              "top": 728.6604537963867,
+              "x1": 544.3202514648438,
+              "bottom": 741.9782638549805
+            },
+            {
+              "x0": 303.6001892089844,
+              "top": 739.1569595336914,
+              "x1": 334.49871826171875,
+              "bottom": 751.6089630126953
+            }
+          ]
+        },
+        {
+          "source": "A:5.2",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "The association of the APOE-e4 allele with familial Alzheimer disease was significantly increased compared to the population controls and is consistent with prior analyses.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 140.760009765625,
+              "top": 66.897216796875,
+              "x1": 290.999755859375,
+              "bottom": 80.268310546875
+            },
+            {
+              "x0": 51.24003601074219,
+              "top": 77.21722412109375,
+              "x1": 291.1181335449219,
+              "bottom": 90.64837646484375
+            },
+            {
+              "x0": 51.1800537109375,
+              "top": 87.6572265625,
+              "x1": 291.36004638671875,
+              "bottom": 101.14837646484375
+            },
+            {
+              "x0": 51.360050201416016,
+              "top": 98.09722900390625,
+              "x1": 109.98189544677734,
+              "bottom": 111.28839111328125
+            }
+          ]
+        },
+        {
+          "source": "A:3.13",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "the frequency of the APOE-e4 allele in the 30 patients (0.50 ± 0.06) differed significantly from the frequency found in the 91 controls (0.16 ± 0.03; Z = 2.44, P = 0.014).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 409.5596618652344,
+              "top": 530.3405456542969,
+              "x1": 564.2392578125,
+              "bottom": 544.0377502441406
+            },
+            {
+              "x0": 323.7596740722656,
+              "top": 540.54052734375,
+              "x1": 564.2396850585938,
+              "bottom": 554.2377471923828
+            },
+            {
+              "x0": 323.63970947265625,
+              "top": 550.7737579345703,
+              "x1": 564.6000366210938,
+              "bottom": 564.0781555175781
+            },
+            {
+              "x0": 324.65966796875,
+              "top": 560.6038513183594,
+              "x1": 361.5572509765625,
+              "bottom": 574.1878509521484
+            }
+          ]
+        },
+        {
+          "source": "A:4.7",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "it could not be determined at that time",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 382.440185546875,
+              "top": 738.990364074707,
+              "x1": 543.8413696289062,
+              "bottom": 751.818660736084
+            }
+          ]
+        },
+        {
+          "source": "A:5.2",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "whether the significant results indicated association rather than true linkage (15).",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 51.119991302490234,
+              "top": 56.41058349609375,
+              "x1": 291.3611755371094,
+              "bottom": 70.03826904296875
+            },
+            {
+              "x0": 51.06001281738281,
+              "top": 67.1138916015625,
+              "x1": 137.58071899414062,
+              "bottom": 80.41827392578125
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [],
+      "alternative_readings": [
+        "The claim may only say that the APOE location and the e4 association are compatible with the earlier linkage signal, not that they confirm it.",
+        "The authors themselves state that the earlier work could not distinguish association from true linkage, so 'consistent' is a modest word."
+      ],
+      "questions": [
+        "Was linkage disequilibrium or a formal linkage test between APOE and disease performed within the families, beyond the allele-frequency comparison?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A6",
+      "number": 6,
+      "statement": "Binding of ApoE to beta-A4 may be a step in targeting these peptides for metabolism, suggesting a role for ApoE in beta-A4 metabolism.",
+      "kind": "causal",
+      "role": "secundaria",
+      "citation": {
+        "source": "A:4.2",
+        "location": "paper.pdf, page 4",
+        "file": "paper.pdf",
+        "text": "Our combined peptide binding data, immunochemistry, and allele association analyses suggest a more integrated role of ApoE in (3A4 metabolism and target-ing in Alzheimer disease.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 4,
+        "boxes": [
+          {
+            "x0": 138.9601593017578,
+            "top": 554.8206481933594,
+            "x1": 278.64111328125,
+            "bottom": 568.5178527832031
+          },
+          {
+            "x0": 39.48014831542969,
+            "top": 565.1639404296875,
+            "x1": 279.3605041503906,
+            "bottom": 578.7479400634766
+          },
+          {
+            "x0": 39.480133056640625,
+            "top": 575.4839477539062,
+            "x1": 278.8817443847656,
+            "bottom": 589.3079528808594
+          },
+          {
+            "x0": 39.480133056640625,
+            "top": 586.1639404296875,
+            "x1": 140.58193969726562,
+            "bottom": 599.7479400634766
+          }
+        ]
+      },
+      "verdict": "no_evaluable",
+      "verdict_label": "Cannot be assessed",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "The folder lacks what is needed; the uncertainty lies in the material, not the judgement.",
+      "rationale": "The paper shows in vitro binding of CSF ApoE to beta-A4 and ApoE immunostaining of plaques, which are compatible with the hypothesis. The metabolic-targeting role itself is untested and is presented with hedged wording. The claim cannot be confirmed or refuted from the folder.",
+      "evidence": [
+        {
+          "source": "A:4.6",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "Binding of ApoE to .3A4 peptide, or to other hydrophobic peptides, may be a requisite step in targeting these peptides for their final intra-or extracellular metabolism.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 303.3601379394531,
+              "top": 585.1713714599609,
+              "x1": 543.42333984375,
+              "bottom": 601.2457733154297
+            },
+            {
+              "x0": 303.12017822265625,
+              "top": 596.0371704101562,
+              "x1": 543.4774780273438,
+              "bottom": 609.3182678222656
+            },
+            {
+              "x0": 303.12017822265625,
+              "top": 606.1538696289062,
+              "x1": 497.45733642578125,
+              "bottom": 619.3982696533203
+            }
+          ]
+        },
+        {
+          "source": "A:4.2",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "Our combined peptide binding data, immunochemistry, and allele association analyses suggest a more integrated role of ApoE in (3A4 metabolism and target-ing in Alzheimer disease.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 138.9601593017578,
+              "top": 554.8206481933594,
+              "x1": 278.64111328125,
+              "bottom": 568.5178527832031
+            },
+            {
+              "x0": 39.48014831542969,
+              "top": 565.1639404296875,
+              "x1": 279.3605041503906,
+              "bottom": 578.7479400634766
+            },
+            {
+              "x0": 39.480133056640625,
+              "top": 575.4839477539062,
+              "x1": 278.8817443847656,
+              "bottom": 589.3079528808594
+            },
+            {
+              "x0": 39.480133056640625,
+              "top": 586.1639404296875,
+              "x1": 140.58193969726562,
+              "bottom": 599.7479400634766
+            }
+          ]
+        },
+        {
+          "source": "A:3.18",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "Using this technique, we have demonstrated high-avidity binding of ApoE in CSF to ,BA4 peptide.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 461.9995422363281,
+              "top": 679.8739700317383,
+              "x1": 564.3596801757812,
+              "bottom": 693.7975769042969
+            },
+            {
+              "x0": 323.99951171875,
+              "top": 689.8904800415039,
+              "x1": 564.3597412109375,
+              "bottom": 703.5478668212891
+            },
+            {
+              "x0": 324.179443359375,
+              "top": 699.9209594726562,
+              "x1": 375.84197998046875,
+              "bottom": 714.9765625
+            }
+          ]
+        },
+        {
+          "source": "A:4.6",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "The possi-bility of differences in the binding of .3A4 peptide to each of the ApoE isoforms may provide insight into the functional role of ApoE-E4 in Alzheimer disease (22).",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 501.3601989746094,
+              "top": 606.2371673583984,
+              "x1": 543.478271484375,
+              "bottom": 619.3683624267578
+            },
+            {
+              "x0": 303.2402038574219,
+              "top": 615.7614593505859,
+              "x1": 544.560791015625,
+              "bottom": 632.1754608154297
+            },
+            {
+              "x0": 303.24017333984375,
+              "top": 626.5771636962891,
+              "x1": 543.7194213867188,
+              "bottom": 639.9182891845703
+            },
+            {
+              "x0": 303.2401123046875,
+              "top": 636.8971710205078,
+              "x1": 471.841796875,
+              "bottom": 650.0883636474609
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "No experiment in the paper measures targeting or metabolism (uptake, clearance, degradation) of beta-A4 by ApoE, so the 'step in targeting for metabolism' part is purely speculative. The in vitro binding was tested only on CSF ApoE, and the isoform-specific binding that would link to e4 was not tested.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The claim is hedged ('may be', 'suggest'), so it can be read as a hypothesis rather than a demonstrated finding.",
+        "Binding and plaque colocalization are consistent with a role in metabolism, which is all the claim asserts."
+      ],
+      "questions": [
+        "Did the authors test whether ApoE binding alters beta-A4 uptake, clearance or degradation in any system?",
+        "Was binding compared across ApoE isoforms (E2, E3, E4)?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    }
+  ],
+  "data_checks": [
+    {
+      "claim": 1,
+      "goal": "Recompute the Z statistic comparing e4 frequency in 30 one-per-family patients (60 chromosomes) vs 91 controls (182 chromosomes), using a standard two-proportion Z test.",
+      "status": "discrepancia",
+      "status_label": "Does not match",
+      "reported": "Z = 2.44",
+      "reported_citation": {
+        "source": "A:1.5",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "(Z = 2.44, P = 0.014).",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 153.95993041992188,
+            "top": 355.71734619140625,
+            "x1": 242.28207397460938,
+            "bottom": 369.5277404785156
+          }
+        ]
+      },
+      "computed": "5.32",
+      "code": "import json, math\nd = tabla('data/reported_e4_frequency_one_patient_per_family.csv')\np1 = float(d.iloc[0]['reported_e4_allele_frequency']); n1 = 2*int(d.iloc[0]['people'])\np2 = float(d.iloc[1]['reported_e4_allele_frequency']); n2 = 2*int(d.iloc[1]['people'])\np = (p1*n1+p2*n2)/(n1+n2)\nz = (p1-p2)/math.sqrt(p*(1-p)*(1/n1+1/n2))\nprint(json.dumps({'valor': round(z,2)}))",
+      "error": null,
+      "note": null,
+      "review": "incierto",
+      "defense": "The reported frequencies (0.50 vs 0.16) are not in dispute. A standard pooled two-proportion test on 60 vs 182 chromosomes gives a much larger Z than reported, so the claim of a higher e4 frequency is strengthened, not weakened. The reported Z is internally consistent with its P value. It may come from a different, unstated test that the visible fragments cannot confirm or rule out. The mismatch is therefore a reporting question about the statistical method, not evidence against the claim.",
+      "severity": null
+    },
+    {
+      "claim": 1,
+      "goal": "Recompute the standard error of the e4 frequency in controls (p=0.16, n=182 chromosomes).",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "0.16 ± 0.03",
+      "reported_citation": {
+        "source": "A:1.5",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "0.16 ± 0.03",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 104.87994384765625,
+            "top": 356.2637634277344,
+            "x1": 150.96095275878906,
+            "bottom": 369.3184509277344
+          }
+        ]
+      },
+      "computed": "0.027",
+      "code": "import json, math\nd = tabla('data/reported_e4_frequency_one_patient_per_family.csv')\np = float(d.iloc[1]['reported_e4_allele_frequency']); n = 2*int(d.iloc[1]['people'])\nprint(json.dumps({'valor': round(math.sqrt(p*(1-p)/n),3)}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    },
+    {
+      "claim": 1,
+      "goal": "Recompute the standard error of the e4 frequency in the 30 one-per-family patients (p=0.50, n=60 chromosomes).",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "0.50 ± 0.06",
+      "reported_citation": {
+        "source": "A:1.5",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "0.50 t 0.06;",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 233.09994506835938,
+            "top": 335.73388671875,
+            "x1": 279.7209777832031,
+            "bottom": 349.0382995605469
+          }
+        ]
+      },
+      "computed": "0.065",
+      "code": "import json, math\nd = tabla('data/reported_e4_frequency_one_patient_per_family.csv')\np = float(d.iloc[0]['reported_e4_allele_frequency']); n = 2*int(d.iloc[0]['people'])\nprint(json.dumps({'valor': round(math.sqrt(p*(1-p)/n),3)}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    },
+    {
+      "claim": 1,
+      "goal": "Check that the Table 1 chromosome count for the controls equals twice 91 people.",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "n = 182",
+      "reported_citation": {
+        "source": "A:4.4",
+        "location": "paper.pdf, page 4",
+        "file": "paper.pdf",
+        "text": "(n = 166) (n = 182) (n = 2000)",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 4,
+        "boxes": [
+          {
+            "x0": 101.70014953613281,
+            "top": 708.1002502441406,
+            "x1": 261.5417175292969,
+            "bottom": 720.4691543579102
+          }
+        ]
+      },
+      "computed": "182",
+      "code": "import json\nd = tabla('data/table_1_allele_frequencies.csv')\nprint(json.dumps({'valor': int(d['study_controls_chromosomes'].iloc[0])}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    }
+  ],
+  "not_checkable": [
+    "Claims 3, 4 and 6 (ApoE binding to beta-A4, immunolocalization, metabolic role) rest on gels and photomicrographs; no raw data are provided.",
+    "Claims 2 and 5 are interpretive (functional role, linkage to 19q13.2) and cannot be tested with the provided files.",
+    "The late-onset subset (28 of 30 families) cannot be separated: the data give no age of onset per person.",
+    "Individual genotypes are not available, so the Z procedure of Schellenberg et al. cannot be reproduced exactly and the pooled two-proportion Z is only an approximation."
+  ],
+  "stat_checks": [
+    {
+      "kind": "z",
+      "citation": {
+        "source": "A:1.5",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "(Z = 2.44, P = 0.014).",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 153.95993041992188,
+            "top": 355.71734619140625,
+            "x1": 242.28207397460938,
+            "bottom": 369.5277404785156
+          }
+        ]
+      },
+      "reported": "P = 0.014",
+      "recomputed": "P between 0.014 and 0.015",
+      "consistent": true,
+      "note": "P value recalculated from the z statistic, allowing for its rounding (two-tailed).",
+      "review": "sin_revisar",
+      "defense": null
+    },
+    {
+      "kind": "z",
+      "citation": {
+        "source": "A:3.13",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "Z = 2.44, P = 0.014).",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 517.3197021484375,
+            "top": 550.9170379638672,
+            "x1": 564.6000366210938,
+            "bottom": 564.0482330322266
+          },
+          {
+            "x0": 324.65966796875,
+            "top": 560.6038513183594,
+            "x1": 361.5572509765625,
+            "bottom": 574.1878509521484
+          }
+        ]
+      },
+      "reported": "P = 0.014",
+      "recomputed": "P between 0.014 and 0.015",
+      "consistent": true,
+      "note": "P value recalculated from the z statistic, allowing for its rounding (two-tailed).",
+      "review": "sin_revisar",
+      "defense": null
+    }
+  ],
+  "reporting": [
+    {
+      "category": "informacion_faltante",
+      "topic": "Control selection and matching",
+      "description": "Controls are CEPH grandparents described as age-matched, but age distributions, ancestry and dementia status are not given. Population stratification cannot be assessed.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Sample size and replication",
+      "description": "Only 30 patients (60 chromosomes) are in the main test. The text gives no sample sizes for CSF binding experiments, the number of replicates or the number of brains examined.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Statistical details",
+      "description": "The Z test is only cited (Schellenberg et al.). The handling of multiple alleles and the meaning of the plus-minus values are not stated, and no odds ratio or confidence interval is given.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Blinding",
+      "description": "No information is given on whether genotyping or immunostaining assessment was blinded to diagnosis.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Data, code and preregistration",
+      "description": "No data deposit, supplement, code or preregistration is listed. Individual genotypes are not available. Conflicts of interest are not stated.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Isoform specificity",
+      "description": "Binding assays were done with CSF ApoE of unspecified genotype, so the E4 isoform claim is not tested directly. Table 1 uses 166 chromosomes (83 patients), while the headline test uses 30 patients, a design difference that the text explains.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    }
+  ],
+  "unconfirmed": [],
+  "corrections": [],
+  "integrity": [],
+  "questions": [
+    "What were the ancestry and age distributions of the 30 patients and the 91 CEPH grandparents?",
+    "Is the e4 frequency similar when the 2 early-onset families are excluded?",
+    "Which statistical test and which units (chromosomes, persons, families) produced Z = 2.44, given that a standard two-proportion Z test on 60 vs 182 chromosomes yields a substantially larger value?",
+    "Was the APOE genotype of the CSF donors and of the brain tissue known, and did binding or immunostaining differ by isoform?",
+    "What evidence distinguishes a functional role of E4 from linkage with another polymorphism on the e4 background?",
+    "Was a βA4 peptide lacking residues 12-28 tested for ApoE binding?",
+    "How many CSF samples and replicate experiments underlie Figs. 1 and 2?",
+    "How many human AD and control brains were stained, and were the findings consistent across cases?",
+    "Was ApoE co-localised with a tangle-specific marker to confirm neurofibrillary tangle staining?",
+    "Is vascular ApoE staining shown in human AD tissue, or only in the lemur?",
+    "Was linkage disequilibrium or a formal linkage test between APOE and disease performed within the families, beyond the allele-frequency comparison?",
+    "Did the authors test whether ApoE binding alters beta-A4 uptake, clearance or degradation in any system?",
+    "Was binding compared across ApoE isoforms (E2, E3, E4)?"
+  ],
+  "recommendation": "revision_menor",
+  "recommendation_label": "Minor revision",
+  "recommendation_basis": [
+    "A1"
+  ],
+  "confidence": "media",
+  "confidence_label": "Medium",
+  "rationale": "The central genetic finding, a much higher e4 frequency in familial AD patients than in controls, is supported by the reported frequencies, the standard errors and the replicate in 83 patients. The gap in the recomputed Z statistic is uncertain and probably reflects the unstated method; it does not overturn the large difference. The remaining issues are mostly reporting gaps (control matching, blinding, replicates) and overstated interpretations in secondary or suggestive claims, which the authors partly hedge with 'suggested' and 'may'. These call for a minor revision rather than a major one.",
+  "strengths": [
+    "The headline allele frequencies (0.50 ± 0.06 in 30 patients, 0.16 ± 0.03 in 91 controls) match the transcribed data files, and the standard errors recompute correctly.",
+    "Table 1 chromosome counts are internally consistent: 182 for 91 controls, and 166 for 83 patients.",
+    "The paper reports a replicate analysis across all 83 affected patients (e4 0.52), which supports the single-patient-per-family sample being representative.",
+    "The binding and immunostaining findings (ApoE binds βA4 and localizes to plaques) are described consistently with the figures and text."
+  ],
+  "weaknesses": [
+    "The recomputed two-proportion Z statistic differs from the reported Z = 2.44 (review status uncertain). The Z test is only cited, not described, so the discrepancy may reflect a different method, and it does not change the direction or the size of the difference.",
+    "The headline frequency of 0.50 includes 2 early-onset families, although it is described as late-onset; the effect is probably small.",
+    "The CEPH grandparent controls are called age-matched, but no age distribution, ancestry or dementia status is given, so population stratification cannot be assessed. The sample is small (60 chromosomes).",
+    "No blinding, odds ratio or confidence interval is reported, and individual genotypes are not available.",
+    "The E4 functional-role claim is inferred. The binding assays used CSF ApoE of unknown genotype and did not compare isoforms. The authors themselves raise a linked intragenic polymorphism as an alternative.",
+    "The binding experiments are qualitative, with no replicate numbers or donor counts. The wording that residues 12-28 are 'required' is stronger than the data, since no peptide lacking 12-28 was tested.",
+    "The tangle localization is stated more firmly than the data support, and ApoE targeting for βA4 metabolism is speculative."
+  ],
+  "resources": [
+    "Duke Joseph and Kathleen Bryan Alzheimer's Disease Research Center Brain Bank and Rapid Autopsy Program",
+    "Familial Alzheimer disease families (30 families, 83 affected patients)",
+    "Centre d'Etude du Polymorphisme Humain (CEPH) unrelated grandparent controls (n=91)",
+    "Reference 20 population control data (Menzel et al., n=2000 chromosomes)"
+  ],
+  "files": [
+    {
+      "path": "paper.pdf",
+      "sha256": "eae0ad00edd03674819b133cbd682a1e19913a32ae679582e13b30db8505ad2b"
+    },
+    {
+      "path": "data/reported_e4_frequency_one_patient_per_family.csv",
+      "sha256": "b4be98eb6ea8829ea839e0a282a31c11f257116e3edc6357465f3217323c99e9"
+    },
+    {
+      "path": "data/table_1_allele_frequencies.csv",
+      "sha256": "1bea710231bb06b1d58c57fbd11550d30e64136af25e0319a2c51a2def4a8b1d"
+    }
+  ],
+  "dropped_citations": 5,
+  "errors": [],
+  "run": {
+    "provider": "anthropic",
+    "models": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "calls": 14,
+    "input_tokens": 73460,
+    "cached_tokens": 127966,
+    "output_tokens": 15970,
+    "cost_usd": 0.3813,
+    "seconds": 54.1,
+    "notes": []
+  },
+  "cited": [
+    {
+      "source": "Europe PMC",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC46003/",
+      "cited_at": "README",
+      "status": "no_disponible",
+      "note": "Europe PMC does not offer the supplements of this paper for download.",
+      "files": []
+    }
+  ],
+  "language": "en"
+}

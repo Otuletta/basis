@@ -1,0 +1,2556 @@
+{
+  "paper_id": "02_Cohen_2018_CancerSEEK",
+  "folder": "02_Cohen_2018_CancerSEEK",
+  "title": "Detection and localization of surgically resectable cancers with a multi-analyte blood test (CancerSEEK)",
+  "field": "Oncology / cancer diagnostics (liquid biopsy)",
+  "design": "Case-control diagnostic accuracy study: 1005 stage I-III cancer patients (8 types) vs 812 healthy controls; logistic regression on ctDNA mutations and 8 proteins, evaluated by 10x 10-fold cross-validation; random forest for tissue localization.",
+  "summary": "The study asks whether a blood test combining circulating-tumor DNA mutations (61 amplicons, 16 genes) and eight protein biomarkers can detect and localize common cancers before metastasis. CancerSEEK was applied to 1005 patients with nonmetastatic stage I-III cancers of eight types and 812 healthy controls. A logistic regression classifier was evaluated by repeated 10-fold cross-validation, and a random forest predicted tissue of origin. Median sensitivity was 70% (33% breast to 98% ovary) at >99% specificity (7/812 false positives); stage I sensitivity was 43%. Cancer site was localized to two sites in a median 83% of positives. The authors note limitations: symptomatic cases, healthy controls only, no independent validation set, and non-representative cancer mix; prospective studies are needed.",
+  "claims": [
+    {
+      "id": "A1",
+      "number": 1,
+      "statement": "CancerSEEK detects eight common cancer types with a median sensitivity of 70% at >99% specificity.",
+      "kind": "predictiva",
+      "role": "central",
+      "citation": {
+        "source": "A:3.2",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70% (P < 10−96 one-sided binomial test) and ranged from 98% in ovarian cancers to 33% in breast cancers (Fig. 2C).",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 44.84429931640625,
+            "top": 229.69305419921875,
+            "x1": 200.9923553466797,
+            "bottom": 236.8436279296875
+          },
+          {
+            "x0": 36.85040283203125,
+            "top": 239.62255859375,
+            "x1": 200.97596740722656,
+            "bottom": 246.82247924804688
+          },
+          {
+            "x0": 36.85040283203125,
+            "top": 246.12835693359375,
+            "x1": 200.9661102294922,
+            "bottom": 256.7347106933594
+          },
+          {
+            "x0": 36.85036087036133,
+            "top": 259.5860595703125,
+            "x1": 200.92929077148438,
+            "bottom": 266.7120361328125
+          },
+          {
+            "x0": 36.85036087036133,
+            "top": 269.4991149902344,
+            "x1": 67.97296905517578,
+            "bottom": 276.63330078125
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "alta",
+      "confidence_label": "High",
+      "confidence_reason": "A figure of this claim was recalculated from the folder's data and matches.",
+      "rationale": "The text, figure legend and the authors' code outputs are consistent with a cross-validated median sensitivity of about 70% across eight cancer types and specificity above 99% (7/812 false positives, about 99.1%). The claim is stated for the studied cohort, and the main limits (known cancers, healthy controls, no independent test set) are acknowledged by the authors.",
+      "evidence": [
+        {
+          "source": "A:3.2",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70% (P < 10−96 one-sided binomial test) and ranged from 98% in ovarian cancers to 33% in breast cancers (Fig. 2C).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 44.84429931640625,
+              "top": 229.69305419921875,
+              "x1": 200.9923553466797,
+              "bottom": 236.8436279296875
+            },
+            {
+              "x0": 36.85040283203125,
+              "top": 239.62255859375,
+              "x1": 200.97596740722656,
+              "bottom": 246.82247924804688
+            },
+            {
+              "x0": 36.85040283203125,
+              "top": 246.12835693359375,
+              "x1": 200.9661102294922,
+              "bottom": 256.7347106933594
+            },
+            {
+              "x0": 36.85036087036133,
+              "top": 259.5860595703125,
+              "x1": 200.92929077148438,
+              "bottom": 266.7120361328125
+            },
+            {
+              "x0": 36.85036087036133,
+              "top": 269.4991149902344,
+              "x1": 67.97296905517578,
+              "bottom": 276.63330078125
+            }
+          ]
+        },
+        {
+          "source": "A:3.3",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": ">99%; only 7 of the 812 individuals without known cancers scored positive.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 214.92373657226562,
+              "top": 50.31463623046875,
+              "x1": 379.0609130859375,
+              "bottom": 57.4652099609375
+            },
+            {
+              "x0": 214.92373657226562,
+              "top": 60.30908203125,
+              "x1": 299.64129638671875,
+              "bottom": 67.43505859375
+            }
+          ]
+        },
+        {
+          "source": "A:3.1",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "The mean sensitivities and specificities were determined by 10 iterations of 10-fold cross-validations.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 73.4351806640625,
+              "top": 169.8818359375,
+              "x1": 200.9500274658203,
+              "bottom": 177.024169921875
+            },
+            {
+              "x0": 36.825740814208984,
+              "top": 179.85986328125,
+              "x1": 201.0255889892578,
+              "bottom": 187.01043701171875
+            },
+            {
+              "x0": 36.79286575317383,
+              "top": 189.854248046875,
+              "x1": 75.68803405761719,
+              "bottom": 196.980224609375
+            }
+          ]
+        },
+        {
+          "source": "A:3.11",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "The red point on the curve indicates the test’s average performance (62%) at >99% specificity.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 281.6507263183594,
+              "top": 648.4239349365234,
+              "x1": 373.8512878417969,
+              "bottom": 655.4399566650391
+            },
+            {
+              "x0": 36.85057830810547,
+              "top": 658.0954360961914,
+              "x1": 273.3338623046875,
+              "bottom": 665.4551620483398
+            }
+          ]
+        },
+        {
+          "source": "A:4.4",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "we were not able to use a completely independent set of cases for testing, which would have been optimal.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 318.7055358886719,
+              "top": 558.5355072021484,
+              "x1": 379.0477294921875,
+              "bottom": 565.6532440185547
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 568.4888305664062,
+              "x1": 379.09295654296875,
+              "bottom": 575.6394500732422
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 578.4832611083984,
+              "x1": 359.470703125,
+              "bottom": 585.6092224121094
+            }
+          ]
+        },
+        {
+          "source": "S2:1.1",
+          "location": "descargas/github-cristomasetti-CancerSEEKv1/Results/ResultSummary.txt, page 1",
+          "file": "descargas/github-cristomasetti-CancerSEEKv1/Results/ResultSummary.txt",
+          "text": "Sensitivity: 0.6287562",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 1,
+          "boxes": [
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            }
+          ]
+        }
+      ],
+      "recalculations": [
+        {
+          "description": "Specificity from 7 false positives among 812 controls",
+          "expression": "(812-7)/812*100",
+          "computed": 99.13793103448276,
+          "reported": ">99%",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:3.3",
+              "location": "paper.pdf, page 3",
+              "file": "paper.pdf",
+              "text": ">99%; only 7 of the 812 individuals without known cancers scored positive.",
+              "role": "apoya",
+              "status": "exacta",
+              "page": 3,
+              "boxes": [
+                {
+                  "x0": 214.92373657226562,
+                  "top": 50.31463623046875,
+                  "x1": 379.0609130859375,
+                  "bottom": 57.4652099609375
+                },
+                {
+                  "x0": 214.92373657226562,
+                  "top": 60.30908203125,
+                  "x1": 299.64129638671875,
+                  "bottom": 67.43505859375
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "No fully independent validation set was used. The authors acknowledge this, and the cross-validated estimates may be optimistic; the claim describes the studied sample and is stated as such.",
+          "evidence": [
+            {
+              "source": "A:4.4",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "we were not able to use a completely independent set of cases for testing, which would have been optimal.",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 318.7055358886719,
+                  "top": 558.5355072021484,
+                  "x1": 379.0477294921875,
+                  "bottom": 565.6532440185547
+                },
+                {
+                  "x0": 214.92462158203125,
+                  "top": 568.4888305664062,
+                  "x1": 379.09295654296875,
+                  "bottom": 575.6394500732422
+                },
+                {
+                  "x0": 214.92462158203125,
+                  "top": 578.4832611083984,
+                  "x1": 359.470703125,
+                  "bottom": 585.6092224121094
+                }
+              ]
+            }
+          ],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The 70% figure is a median across cancer types, while the 62% overall figure in Fig. 2A is pooled over all patients; these are different summaries, not a contradiction.",
+        "Cross-validation gives an out-of-sample estimate, so the sensitivity is not simply fitted to the training data."
+      ],
+      "questions": [
+        "Were thresholds and features selected within each cross-validation fold, or using the full dataset?",
+        "Can the 7 false positives be followed up for later cancer diagnoses?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A2",
+      "number": 2,
+      "statement": "Sensitivity is 69 to 98% for five cancer types without average-risk screening tests (ovary, liver, stomach, pancreas, esophagus).",
+      "kind": "predictiva",
+      "role": "central",
+      "citation": {
+        "source": "A:1.4",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "The sensitivities ranged from 69 to 98% for the detection of five cancer types (ovary, liver, stomach, pancreas, and esophagus) for which there are no screening tests available for average-risk individuals.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 156.97750854492188,
+            "top": 328.0013427734375,
+            "x1": 379.0576171875,
+            "bottom": 335.6686706542969
+          },
+          {
+            "x0": 36.84903335571289,
+            "top": 337.9154968261719,
+            "x1": 363.82269287109375,
+            "bottom": 345.6465759277344
+          },
+          {
+            "x0": 36.84903335571289,
+            "top": 348.0687255859375,
+            "x1": 247.2878875732422,
+            "bottom": 355.62445068359375
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "alta",
+      "confidence_label": "High",
+      "confidence_reason": "A figure of this claim was recalculated from the folder's data and matches.",
+      "rationale": "The text consistently reports 98% for ovary as the maximum and 69 to 98% for the five cancer types in both the abstract and the discussion. The ovary maximum is confirmed in A:3.2. The lower bound of 69% could not be confirmed directly from the per-type table or figure available. Nothing in the folder contradicts the claim, and the claim is limited to the studied sample. I lean toward verified, with the unconfirmed lower bound noted as a minor gap.",
+      "evidence": [
+        {
+          "source": "A:1.4",
+          "location": "paper.pdf, page 1",
+          "file": "paper.pdf",
+          "text": "The sensitivities ranged from 69 to 98% for the detection of five cancer types (ovary, liver, stomach, pancreas, and esophagus)",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 1,
+          "boxes": [
+            {
+              "x0": 156.97750854492188,
+              "top": 328.0013427734375,
+              "x1": 379.0576171875,
+              "bottom": 335.6686706542969
+            },
+            {
+              "x0": 36.84903335571289,
+              "top": 337.9154968261719,
+              "x1": 291.2656555175781,
+              "bottom": 345.6465759277344
+            }
+          ]
+        },
+        {
+          "source": "A:3.2",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "ranged from 98% in ovarian cancers to 33% in breast cancers (Fig. 2C).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 158.06399536132812,
+              "top": 249.59164428710938,
+              "x1": 200.9661102294922,
+              "bottom": 256.7340393066406
+            },
+            {
+              "x0": 36.85036087036133,
+              "top": 259.5860595703125,
+              "x1": 200.92929077148438,
+              "bottom": 266.7120361328125
+            },
+            {
+              "x0": 36.85036087036133,
+              "top": 269.4991149902344,
+              "x1": 67.97296905517578,
+              "bottom": 276.63330078125
+            }
+          ]
+        },
+        {
+          "source": "A:4.4",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "This weighting would not affect the high sensitivities of CancerSEEK (69 to 98%) to detect five cancer types",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 236.9514617919922,
+              "top": 668.0986022949219,
+              "x1": 379.0279541015625,
+              "bottom": 675.2410049438477
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 678.0765991210938,
+              "x1": 379.05096435546875,
+              "bottom": 685.2190017700195
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 688.0545959472656,
+              "x1": 270.1939697265625,
+              "bottom": 695.2052154541016
+            }
+          ]
+        },
+        {
+          "source": "A:3.4",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "The features of the test that were most im-portant to the algorithm were the presence of a ctDNA mutation",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 222.91680908203125,
+              "top": 130.025146484375,
+              "x1": 379.05999755859375,
+              "bottom": 137.16754150390625
+            },
+            {
+              "x0": 214.92291259765625,
+              "top": 140.00311279296875,
+              "x1": 379.66009521484375,
+              "bottom": 147.14556884765625
+            },
+            {
+              "x0": 214.92291259765625,
+              "top": 149.99755859375,
+              "x1": 283.0534973144531,
+              "bottom": 157.12353515625
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "Fig. 2C and the per-type sensitivities were not available in the text provided, so the 69% lower bound and the individual values for liver, stomach, pancreas and esophagus could not be confirmed against a table or figure within the pages given. The 98% for ovary is confirmed in the text.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The paper states that no fully independent test set was used, so the per-type sensitivities are cross-validated estimates only, and the 95% confidence intervals for each type are not reported in the text.",
+          "evidence": [
+            {
+              "source": "A:4.4",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "we were not able to use a completely independent set of cases for testing, which would have been optimal.",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 318.7055358886719,
+                  "top": 558.5355072021484,
+                  "x1": 379.0477294921875,
+                  "bottom": 565.6532440185547
+                },
+                {
+                  "x0": 214.92462158203125,
+                  "top": 568.4888305664062,
+                  "x1": 379.09295654296875,
+                  "bottom": 575.6394500732422
+                },
+                {
+                  "x0": 214.92462158203125,
+                  "top": 578.4832611083984,
+                  "x1": 359.470703125,
+                  "bottom": 585.6092224121094
+                }
+              ]
+            }
+          ],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The 69 to 98% range may be a restricted summary of the per-type sensitivities in Fig. 2C, which are in a figure not shown in the pages provided.",
+        "The statement describes sensitivities in the studied sample, so it does not claim generalization to average-risk screening populations.",
+        "The sensitivities come from 10 iterations of 10-fold cross-validation, which is a reasonable internal validation."
+      ],
+      "questions": [
+        "Could the authors confirm the per-type sensitivities and 95% confidence intervals for liver, stomach, pancreas and esophagus, with the lowest being 69%?",
+        "Are the reported sensitivities averaged over the 10 cross-validation iterations, or taken from one representative iteration?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A3",
+      "number": 3,
+      "statement": "Specificity is greater than 99%, with only 7 of 812 healthy controls testing positive.",
+      "kind": "descriptiva",
+      "role": "central",
+      "citation": {
+        "source": "A:3.3",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": ">99%; only 7 of the 812 individuals without known cancers scored positive.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 214.92373657226562,
+            "top": 50.31463623046875,
+            "x1": 379.0609130859375,
+            "bottom": 57.4652099609375
+          },
+          {
+            "x0": 214.92373657226562,
+            "top": 60.30908203125,
+            "x1": 299.64129638671875,
+            "bottom": 67.43505859375
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "alta",
+      "confidence_label": "High",
+      "confidence_reason": "A figure of this claim was recalculated from the folder's data and matches.",
+      "rationale": "The arithmetic is consistent: 7 false positives of 812 controls gives about 99.1% specificity, in line with the stated >99%. The estimate comes from cross-validation within one cohort, which the authors acknowledge, but the claim describes the observed result in this sample and does not generalize it. The claim is supported as stated.",
+      "evidence": [
+        {
+          "source": "A:3.3",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": ">99%; only 7 of the 812 individuals without known cancers scored positive.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 214.92373657226562,
+              "top": 50.31463623046875,
+              "x1": 379.0609130859375,
+              "bottom": 57.4652099609375
+            },
+            {
+              "x0": 214.92373657226562,
+              "top": 60.30908203125,
+              "x1": 299.64129638671875,
+              "bottom": 67.43505859375
+            }
+          ]
+        },
+        {
+          "source": "A:3.1",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "The mean sensitivities and specificities were determined by 10 iterations of 10-fold cross-validations.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 73.4351806640625,
+              "top": 169.8818359375,
+              "x1": 200.9500274658203,
+              "bottom": 177.024169921875
+            },
+            {
+              "x0": 36.825740814208984,
+              "top": 179.85986328125,
+              "x1": 201.0255889892578,
+              "bottom": 187.01043701171875
+            },
+            {
+              "x0": 36.79286575317383,
+              "top": 189.854248046875,
+              "x1": 75.68803405761719,
+              "bottom": 196.980224609375
+            }
+          ]
+        },
+        {
+          "source": "A:4.4",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "we were not able to use a completely independent set of cases for testing, which would have been optimal.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 318.7055358886719,
+              "top": 558.5355072021484,
+              "x1": 379.0477294921875,
+              "bottom": 565.6532440185547
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 568.4888305664062,
+              "x1": 379.09295654296875,
+              "bottom": 575.6394500732422
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 578.4832611083984,
+              "x1": 359.470703125,
+              "bottom": 585.6092224121094
+            }
+          ]
+        },
+        {
+          "source": "A:3.3",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "We could not be cer-tain that the few false positive–testing individ-uals identified among the healthy cohort did not actually have an as-yet undetected cancer,",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 302.5903015136719,
+              "top": 60.31732177734375,
+              "x1": 379.071533203125,
+              "bottom": 67.43505859375
+            },
+            {
+              "x0": 214.92373657226562,
+              "top": 69.09527587890625,
+              "x1": 379.09283447265625,
+              "bottom": 77.73358154296875
+            },
+            {
+              "x0": 214.92291259765625,
+              "top": 80.24859619140625,
+              "x1": 379.0625,
+              "bottom": 87.399169921875
+            },
+            {
+              "x0": 214.92291259765625,
+              "top": 90.19451904296875,
+              "x1": 379.06658935546875,
+              "bottom": 97.3204345703125
+            }
+          ]
+        }
+      ],
+      "recalculations": [
+        {
+          "description": "Specificity from 7 false positives among 812 healthy controls",
+          "expression": "(812-7)/812*100",
+          "computed": 99.13793103448276,
+          "reported": ">99%",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:3.3",
+              "location": "paper.pdf, page 3",
+              "file": "paper.pdf",
+              "text": "only 7 of the 812 individuals without known cancers scored positive.",
+              "role": "apoya",
+              "status": "exacta",
+              "page": 3,
+              "boxes": [
+                {
+                  "x0": 237.56324768066406,
+                  "top": 50.31463623046875,
+                  "x1": 379.0609130859375,
+                  "bottom": 57.4652099609375
+                },
+                {
+                  "x0": 214.92373657226562,
+                  "top": 60.30908203125,
+                  "x1": 299.64129638671875,
+                  "bottom": 67.43505859375
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The article does not state how the operating threshold giving >99% specificity was chosen, and whether it was fixed within the cross-validation folds or selected using the full data. The controls' ages also differ from the cases' (median 55 vs 64), but the folder does not show whether this affects specificity.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "Specificity is reported as a cross-validated estimate, so it is an out-of-sample estimate within this cohort rather than a result on an independent test set.",
+        "The 7 of 812 count may refer to one specific iteration or threshold, while the mean over 10 iterations may differ slightly; this does not change the >99% figure."
+      ],
+      "questions": [
+        "How was the score threshold for >99% specificity set, and was it determined independently of the held-out folds?",
+        "Were the 7 false positives counted in a single representative iteration or averaged across the 10 iterations?",
+        "Were any of the 7 false-positive controls later followed up for cancer?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A4",
+      "number": 4,
+      "statement": "CancerSEEK localizes the cancer to a small number of anatomic sites (two sites in a median 83%; one organ in 63%) of test-positive patients.",
+      "kind": "predictiva",
+      "role": "central",
+      "citation": {
+        "source": "A:3.8",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "we were able to localize the source of the cancer to two anatomic sites in a median of 83% of these patients (P < 10−77 one-sided binomial test) (Fig. 3 and table S8).",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 502.10321044921875,
+            "top": 598.3338775634766,
+            "x1": 557.1284790039062,
+            "bottom": 605.4516143798828
+          },
+          {
+            "x0": 393.052978515625,
+            "top": 608.2305145263672,
+            "x1": 557.2764892578125,
+            "bottom": 615.3729095458984
+          },
+          {
+            "x0": 393.052978515625,
+            "top": 618.2085113525391,
+            "x1": 557.177734375,
+            "bottom": 625.4166717529297
+          },
+          {
+            "x0": 393.05218505859375,
+            "top": 624.6668243408203,
+            "x1": 557.1591186523438,
+            "bottom": 635.329231262207
+          },
+          {
+            "x0": 393.052001953125,
+            "top": 638.1163330078125,
+            "x1": 405.8187255859375,
+            "bottom": 645.2505035400391
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "A figure of this claim was recalculated from the folder's data and matches. Open questions remain.",
+      "rationale": "The reported figures are internally consistent with the text, the method is described in the repository, and the authors acknowledge the absence of independent validation. I could not independently recompute the medians from the tables, but nothing in the folder contradicts them. Verdict leans on consistency with the stated evidence.",
+      "evidence": [
+        {
+          "source": "A:3.8",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "we were able to localize the source of the cancer to two anatomic sites in a median of 83% of these patients (P < 10−77 one-sided binomial test)",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 502.10321044921875,
+              "top": 598.3338775634766,
+              "x1": 557.1284790039062,
+              "bottom": 605.4516143798828
+            },
+            {
+              "x0": 393.052978515625,
+              "top": 608.2305145263672,
+              "x1": 557.2764892578125,
+              "bottom": 615.3729095458984
+            },
+            {
+              "x0": 393.052978515625,
+              "top": 618.2085113525391,
+              "x1": 557.177734375,
+              "bottom": 625.4166717529297
+            },
+            {
+              "x0": 393.05218505859375,
+              "top": 624.6668243408203,
+              "x1": 495.33203125,
+              "bottom": 635.329231262207
+            }
+          ]
+        },
+        {
+          "source": "A:3.8",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "we were able to localize the source of the positive test to a single organ in a median of 63% of these patients",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 457.2037353515625,
+              "top": 638.1245498657227,
+              "x1": 557.149658203125,
+              "bottom": 645.2505035400391
+            },
+            {
+              "x0": 393.052001953125,
+              "top": 648.0860900878906,
+              "x1": 557.1661376953125,
+              "bottom": 655.2284927368164
+            },
+            {
+              "x0": 393.052001953125,
+              "top": 658.064079284668,
+              "x1": 518.7725219726562,
+              "bottom": 665.2064819335938
+            }
+          ]
+        },
+        {
+          "source": "S1:1.7",
+          "location": "descargas/github-cristomasetti-CancerSEEKv1/ReadMe.txt, page 1",
+          "file": "descargas/github-cristomasetti-CancerSEEKv1/ReadMe.txt",
+          "text": "Random Forest is applied to protein data, gender, and maximum omega score per sample,",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 1,
+          "boxes": [
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            },
+            {
+              "x0": 0.0,
+              "top": 0.0,
+              "x1": 0.0,
+              "bottom": 0.0
+            }
+          ]
+        },
+        {
+          "source": "A:4.1",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "it was highest for colorectal cancers and lowest for lung cancers (Fig. 3 and table S10).",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 100.57389831542969,
+              "top": 439.0026550292969,
+              "x1": 201.01962280273438,
+              "bottom": 446.1450500488281
+            },
+            {
+              "x0": 36.85040283203125,
+              "top": 448.9239196777344,
+              "x1": 201.0056610107422,
+              "bottom": 456.0662841796875
+            },
+            {
+              "x0": 36.85040283203125,
+              "top": 458.9101257324219,
+              "x1": 73.03170013427734,
+              "bottom": 466.0443115234375
+            }
+          ]
+        },
+        {
+          "source": "A:4.4",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "we were not able to use a completely independent set of cases for testing, which would have been optimal.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 318.7055358886719,
+              "top": 558.5355072021484,
+              "x1": 379.0477294921875,
+              "bottom": 565.6532440185547
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 568.4888305664062,
+              "x1": 379.09295654296875,
+              "bottom": 575.6394500732422
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 578.4832611083984,
+              "x1": 359.470703125,
+              "bottom": 585.6092224121094
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "I could not verify the 83% and 63% medians against Table S8/S10 or the random forest outputs. The paper does not state whether the localization predictions were produced with cross-validation independent of the training data. The figure bars are not described numerically in the text.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        },
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "Localization applies only to cancer patients already flagged positive (626 of 1005), and the median is over cancer types with unequal sizes. The headline medians therefore do not reflect per-patient accuracy across all cancers, and the paper's own limitations note the lack of an independent test set.",
+          "evidence": [
+            {
+              "source": "A:3.8",
+              "location": "paper.pdf, page 3",
+              "file": "paper.pdf",
+              "text": "We then used this algorithm (supplementary materials) to study the 626 cancer patients with positive CancerSEEK tests.",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 3,
+              "boxes": [
+                {
+                  "x0": 392.954345703125,
+                  "top": 568.3834838867188,
+                  "x1": 557.3487548828125,
+                  "bottom": 575.52587890625
+                },
+                {
+                  "x0": 393.052978515625,
+                  "top": 578.3614807128906,
+                  "x1": 557.1719360351562,
+                  "bottom": 585.5038757324219
+                },
+                {
+                  "x0": 393.052978515625,
+                  "top": 588.3476867675781,
+                  "x1": 484.69598388671875,
+                  "bottom": 595.4736480712891
+                }
+              ]
+            }
+          ],
+          "status": "incierto",
+          "defense": "The restriction to test-positive patients is explicit in both the claim and the paper, so it is not a hidden flaw. That the median is over cancer types and not over patients is plausible but not confirmed in these fragments. The limitation about an independent test set does not appear in these fragments, so it cannot be verified here. Only a wording point stands: the headline medians should be read as per-type medians among positives."
+        }
+      ],
+      "alternative_readings": [
+        "The medians are across cancer types, not pooled patients, so they need not equal the overall proportion.",
+        "The authors state the localization is only among test-positive cancer patients, and the claim does not generalize to screening."
+      ],
+      "questions": [
+        "Were the localization predictions from the random forest produced out-of-sample (cross-validated), and were the 83% and 63% medians computed across the cancer types in Table S8?",
+        "How does localization accuracy compare when a patient is positive only by protein markers versus ctDNA?",
+        "Are the 83% and 63% medians computed across cancer types, and what are the pooled per-patient localization rates among the 626 positives, with or without cross-validation?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A5",
+      "number": 5,
+      "statement": "Sensitivity is lower for stage I (43%) than stage II (73%) and III (78%) cancers.",
+      "kind": "descriptiva",
+      "role": "secundaria",
+      "citation": {
+        "source": "A:3.6",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "The median sensitivity of CancerSEEK was 73% for the most common stage evaluated (stage II), similar (78%) for stage III cancers, and lower (43%) for stage I cancers (Fig. 2B).",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 479.3017578125,
+            "top": 169.89599609375,
+            "x1": 557.3026733398438,
+            "bottom": 177.0301513671875
+          },
+          {
+            "x0": 393.0530090332031,
+            "top": 179.8575439453125,
+            "x1": 557.1144409179688,
+            "bottom": 186.99993896484375
+          },
+          {
+            "x0": 393.0530090332031,
+            "top": 189.83551025390625,
+            "x1": 557.1586303710938,
+            "bottom": 196.9779052734375
+          },
+          {
+            "x0": 393.0530090332031,
+            "top": 199.75677490234375,
+            "x1": 557.17529296875,
+            "bottom": 206.899169921875
+          },
+          {
+            "x0": 393.0530090332031,
+            "top": 209.74298095703125,
+            "x1": 425.5628662109375,
+            "bottom": 216.877197265625
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "alta",
+      "confidence_label": "High",
+      "confidence_reason": "A figure of this claim was recalculated from the folder's data and matches.",
+      "rationale": "The text consistently states 43% for stage I versus 73% and 78% for stages II and III, and the claim is only a descriptive comparison of medians that matches the authors' own text. The figure and table S11 could not be inspected, but nothing in the folder contradicts the numbers, and the direction of the difference is also coherent with the reported per-type values.",
+      "evidence": [
+        {
+          "source": "A:3.6",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "The median sensitivity of CancerSEEK was 73% for the most common stage evaluated (stage II), similar (78%) for stage III cancers, and lower (43%) for stage I cancers (Fig. 2B).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 479.3017578125,
+              "top": 169.89599609375,
+              "x1": 557.3026733398438,
+              "bottom": 177.0301513671875
+            },
+            {
+              "x0": 393.0530090332031,
+              "top": 179.8575439453125,
+              "x1": 557.1144409179688,
+              "bottom": 186.99993896484375
+            },
+            {
+              "x0": 393.0530090332031,
+              "top": 189.83551025390625,
+              "x1": 557.1586303710938,
+              "bottom": 196.9779052734375
+            },
+            {
+              "x0": 393.0530090332031,
+              "top": 199.75677490234375,
+              "x1": 557.17529296875,
+              "bottom": 206.899169921875
+            },
+            {
+              "x0": 393.0530090332031,
+              "top": 209.74298095703125,
+              "x1": 425.5628662109375,
+              "bottom": 216.877197265625
+            }
+          ]
+        },
+        {
+          "source": "A:3.11",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "(B) Sensitivity of CancerSEEK by stage. Bars represent the median sensitivity of the eight cancer types, and error bars represent standard errors of the median.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 212.71359252929688,
+              "top": 678.1960754394531,
+              "x1": 367.9462890625,
+              "bottom": 685.3540573120117
+            },
+            {
+              "x0": 36.84983825683594,
+              "top": 688.2710494995117,
+              "x1": 358.2044677734375,
+              "bottom": 695.3094825744629
+            },
+            {
+              "x0": 36.84983825683594,
+              "top": 698.248893737793,
+              "x1": 110.98504638671875,
+              "bottom": 705.257438659668
+            }
+          ]
+        },
+        {
+          "source": "A:2.7",
+          "location": "paper.pdf, page 2",
+          "file": "paper.pdf",
+          "text": "The number of samples per stage for each of the eight tumor types is summarized in table S11.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 2,
+          "boxes": [
+            {
+              "x0": 393.0547180175781,
+              "top": 199.75653076171875,
+              "x1": 557.179443359375,
+              "bottom": 206.89892578125
+            },
+            {
+              "x0": 393.0547180175781,
+              "top": 209.7509765625,
+              "x1": 542.4571533203125,
+              "bottom": 216.8851318359375
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "Fig. 2B is not available as an image in the reviewed material, and table S11 contents were not shown in the text, so the 43%, 73% and 78% values and the per-stage sample sizes cannot be checked directly here. The authors do not state a formal test of the stage differences; the error bars are standard errors of a median, and stage I numbers per cancer type may be small.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The figures are medians across the eight cancer types, not pooled sensitivities, so they need not match overall stage-level sensitivity.",
+        "The stage I vs II/III difference is descriptive; no formal test is claimed, and the claim only states 'lower'."
+      ],
+      "questions": [
+        "How many stage I samples were there for each cancer type (table S11), and what are the confidence intervals around the stage I median?",
+        "Were the stage-wise sensitivities computed from cross-validated scores at the same >99% specificity threshold?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A6",
+      "number": 6,
+      "statement": "Plasma mutations match the primary tumor mutation in 90% of 153 cases with significant ctDNA.",
+      "kind": "descriptiva",
+      "role": "secundaria",
+      "citation": {
+        "source": "A:3.7",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "We found that the mutation in the plasma was identical to a mutation found in the primary tumor of the same individual in 138 (90%) of these 153 cases (table S7).",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 505.834716796875,
+            "top": 319.322509765625,
+            "x1": 557.1441650390625,
+            "bottom": 326.46490478515625
+          },
+          {
+            "x0": 393.0530090332031,
+            "top": 329.31689453125,
+            "x1": 557.2928466796875,
+            "bottom": 336.44287109375
+          },
+          {
+            "x0": 393.0530090332031,
+            "top": 339.2784729003906,
+            "x1": 557.1556396484375,
+            "bottom": 346.4290771484375
+          },
+          {
+            "x0": 393.0530090332031,
+            "top": 349.19976806640625,
+            "x1": 557.1696166992188,
+            "bottom": 356.3421630859375
+          },
+          {
+            "x0": 393.0530090332031,
+            "top": 359.1859436035156,
+            "x1": 429.00994873046875,
+            "bottom": 366.32012939453125
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "alta",
+      "confidence_label": "High",
+      "confidence_reason": "A figure of this claim was recalculated from the folder's data and matches.",
+      "rationale": "The reported 138/153 equals about 90.2%, consistent with the text. The claim is worded as a result for the 153 cases with significant ctDNA and primary tumor available, and does not generalize beyond them. Table S7 has a row count compatible with 153 cases. I did not re-derive the per-case matches from the table contents.",
+      "evidence": [
+        {
+          "source": "A:3.7",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "We found that the mutation in the plasma was identical to a mutation found in the primary tumor of the same individual in 138 (90%) of these 153 cases (table S7).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 505.834716796875,
+              "top": 319.322509765625,
+              "x1": 557.1441650390625,
+              "bottom": 326.46490478515625
+            },
+            {
+              "x0": 393.0530090332031,
+              "top": 329.31689453125,
+              "x1": 557.2928466796875,
+              "bottom": 336.44287109375
+            },
+            {
+              "x0": 393.0530090332031,
+              "top": 339.2784729003906,
+              "x1": 557.1556396484375,
+              "bottom": 346.4290771484375
+            },
+            {
+              "x0": 393.0530090332031,
+              "top": 349.19976806640625,
+              "x1": 557.1696166992188,
+              "bottom": 356.3421630859375
+            },
+            {
+              "x0": 393.0530090332031,
+              "top": 359.1859436035156,
+              "x1": 429.00994873046875,
+              "bottom": 366.32012939453125
+            }
+          ]
+        },
+        {
+          "source": "A:3.7",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "This concordance between plasma and primary tumor was evident in all eight can-cer types, and ranged from 100% in ovarian and pancreatic cancers to 82% in stomach cancers.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 432.28607177734375,
+              "top": 359.19415283203125,
+              "x1": 557.2550659179688,
+              "bottom": 366.32012939453125
+            },
+            {
+              "x0": 393.0530090332031,
+              "top": 369.1721496582031,
+              "x1": 557.1687622070312,
+              "bottom": 376.30633544921875
+            },
+            {
+              "x0": 393.0530090332031,
+              "top": 379.0769958496094,
+              "x1": 557.1293334960938,
+              "bottom": 386.22760009765625
+            },
+            {
+              "x0": 393.0530090332031,
+              "top": 389.0714111328125,
+              "x1": 553.9049072265625,
+              "bottom": 396.1973876953125
+            }
+          ]
+        }
+      ],
+      "recalculations": [
+        {
+          "description": "Proportion of plasma mutations matching the primary tumor",
+          "expression": "138/153*100",
+          "computed": 90.19607843137256,
+          "reported": "90%",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:3.7",
+              "location": "paper.pdf, page 3",
+              "file": "paper.pdf",
+              "text": "in 138 (90%) of these 153 cases (table S7).",
+              "role": "apoya",
+              "status": "exacta",
+              "page": 3,
+              "boxes": [
+                {
+                  "x0": 450.4248352050781,
+                  "top": 349.19976806640625,
+                  "x1": 557.1696166992188,
+                  "bottom": 356.3421630859375
+                },
+                {
+                  "x0": 393.0530090332031,
+                  "top": 359.1859436035156,
+                  "x1": 429.00994873046875,
+                  "bottom": 366.32012939453125
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "findings": [],
+      "alternative_readings": [
+        "The 153 cases are a subset in which ctDNA was statistically significant and a primary tumor was available, so 90% describes concordance in this subset, not in all patients.",
+        "Table S7 has 154 rows x 11 columns, consistent with 153 cases plus a header row."
+      ],
+      "questions": [
+        "How many patients with significant ctDNA lacked an available primary tumor, and were they excluded from the 153?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A7",
+      "number": 7,
+      "statement": "Sensitivity weighted to US incidence would be 55% overall, and screening-setting sensitivity is likely lower than reported.",
+      "kind": "predictiva",
+      "role": "secundaria",
+      "citation": {
+        "source": "A:4.4",
+        "location": "paper.pdf, page 4",
+        "file": "paper.pdf",
+        "text": "When weighted for actual incidence in the United States, we estimate the sensitivity of CancerSEEK to be 55% among all eight cancer types.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 4,
+        "boxes": [
+          {
+            "x0": 238.9210968017578,
+            "top": 638.2213439941406,
+            "x1": 379.08233642578125,
+            "bottom": 645.3637466430664
+          },
+          {
+            "x0": 214.92462158203125,
+            "top": 648.1993408203125,
+            "x1": 379.650146484375,
+            "bottom": 655.3499603271484
+          },
+          {
+            "x0": 214.92462158203125,
+            "top": 658.1937789916992,
+            "x1": 379.11395263671875,
+            "bottom": 665.3197402954102
+          },
+          {
+            "x0": 214.92462158203125,
+            "top": 668.1232604980469,
+            "x1": 234.41168212890625,
+            "bottom": 675.2492218017578
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "Text and table evidence verified, with no recalculation from data.",
+      "rationale": "The text reports the 55% incidence-weighted estimate and the expectation of lower screening sensitivity, and both are stated consistently with the other reported figures (62% overall, 70% median). The weighting inputs are not shown, so the number cannot be reproduced from the folder. The claim as phrased is an estimate plus a stated expectation, and the text supports it as such. I rate it verified with caveats.",
+      "evidence": [
+        {
+          "source": "A:4.4",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "When weighted for actual incidence in the United States, we estimate the sensitivity of CancerSEEK to be 55% among all eight cancer types.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 238.9210968017578,
+              "top": 638.2213439941406,
+              "x1": 379.08233642578125,
+              "bottom": 645.3637466430664
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 648.1993408203125,
+              "x1": 379.650146484375,
+              "bottom": 655.3499603271484
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 658.1937789916992,
+              "x1": 379.11395263671875,
+              "bottom": 665.3197402954102
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 668.1232604980469,
+              "x1": 234.41168212890625,
+              "bottom": 675.2492218017578
+            }
+          ]
+        },
+        {
+          "source": "A:4.4",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "most individuals in a true screening setting would have less advanced dis-ease, and the sensitivity of detection is likely to be less than reported here.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 287.3984375,
+              "top": 439.0182800292969,
+              "x1": 379.114501953125,
+              "bottom": 446.1442565917969
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 448.9395751953125,
+              "x1": 379.0765686035156,
+              "bottom": 456.0655517578125
+            },
+            {
+              "x0": 214.92462158203125,
+              "top": 458.901123046875,
+              "x1": 379.0830383300781,
+              "bottom": 466.0517272949219
+            },
+            {
+              "x0": 214.8752899169922,
+              "top": 468.9037780761719,
+              "x1": 306.6111145019531,
+              "bottom": 476.0215148925781
+            }
+          ]
+        },
+        {
+          "source": "A:3.2",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70%",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 44.84429931640625,
+              "top": 229.69305419921875,
+              "x1": 200.9923553466797,
+              "bottom": 236.8436279296875
+            },
+            {
+              "x0": 36.85040283203125,
+              "top": 239.63079833984375,
+              "x1": 182.959716796875,
+              "bottom": 246.76498413085938
+            }
+          ]
+        },
+        {
+          "source": "A:3.11",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "The red point on the curve indicates the test’s average performance (62%) at >99% specificity.",
+          "role": "contexto",
+          "status": "reubicada",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 281.6507263183594,
+              "top": 648.4239349365234,
+              "x1": 373.8512878417969,
+              "bottom": 655.4399566650391
+            },
+            {
+              "x0": 36.85057830810547,
+              "top": 658.0954360961914,
+              "x1": 273.3338623046875,
+              "bottom": 665.4551620483398
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The weighting calculation is not shown in the main text. The incidence figures and per-type sensitivities used to obtain 55% are not reported there, and no table in the folder was identified as containing them, so the number cannot be reproduced.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The claim that screening-setting sensitivity would be lower is a reasoned expectation. The study enrolled patients with known cancers, mostly symptomatic, and the folder contains no data from a screening population to test it.",
+          "evidence": [
+            {
+              "source": "A:4.3",
+              "location": "paper.pdf, page 4",
+              "file": "paper.pdf",
+              "text": "the patient cohort in our study was composed of individuals with known cancers, most diagnosed on the basis of symp-toms of disease.",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 4,
+              "boxes": [
+                {
+                  "x0": 112.42584228515625,
+                  "top": 668.115837097168,
+                  "x1": 201.01466369628906,
+                  "bottom": 675.2418060302734
+                },
+                {
+                  "x0": 36.85122299194336,
+                  "top": 678.077392578125,
+                  "x1": 200.98263549804688,
+                  "bottom": 685.2280120849609
+                },
+                {
+                  "x0": 36.85122299194336,
+                  "top": 688.0553741455078,
+                  "x1": 201.01129150390625,
+                  "bottom": 695.2059936523438
+                },
+                {
+                  "x0": 36.85122299194336,
+                  "top": 698.0333709716797,
+                  "x1": 92.39892578125,
+                  "bottom": 705.1757659912109
+                }
+              ]
+            }
+          ],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The 55% figure is an incidence-weighted average, so it can legitimately differ from the 70% median and the 62% unweighted overall sensitivity.",
+        "The statement that screening sensitivity is likely lower is presented by the authors as a stated limitation or expectation, not as a measured result."
+      ],
+      "questions": [
+        "Which US incidence figures and per-type sensitivities were used to compute the 55% estimate, and what is the uncertainty around it?",
+        "Can the authors provide the weighting calculation as a table?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    }
+  ],
+  "data_checks": [
+    {
+      "claim": 3,
+      "goal": "Count healthy controls with a positive CancerSEEK test in Table S4 (reported: 7 of 812).",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "7",
+      "reported_citation": {
+        "source": "A:3.3",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "only 7 of the 812 individuals without known cancers scored positive.",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 237.56324768066406,
+            "top": 50.31463623046875,
+            "x1": 379.0609130859375,
+            "bottom": 57.4652099609375
+          },
+          {
+            "x0": 214.92373657226562,
+            "top": 60.30908203125,
+            "x1": 299.64129638671875,
+            "bottom": 67.43505859375
+          }
+        ]
+      },
+      "computed": "7",
+      "code": "import json\ndf=tabla('data/supplementary_tables_S1_to_S11.xlsx!Table S4')\nn=df[df['Tumor type'].astype(str).str.contains('Normal',case=False)]\nv=int((n['CancerSEEK Test Result']=='Positive').sum())\nprint(json.dumps({'valor':v}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    },
+    {
+      "claim": 1,
+      "goal": "Compute the median sensitivity across the eight cancer types from Table S4 (reported: 70%).",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "70%",
+      "reported_citation": {
+        "source": "A:3.2",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70%",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 44.84429931640625,
+            "top": 229.69305419921875,
+            "x1": 200.9923553466797,
+            "bottom": 236.8436279296875
+          },
+          {
+            "x0": 36.85040283203125,
+            "top": 239.63079833984375,
+            "x1": 182.959716796875,
+            "bottom": 246.76498413085938
+          }
+        ]
+      },
+      "computed": "70.4659",
+      "code": "import json\ndf=tabla('data/supplementary_tables_S1_to_S11.xlsx!Table S4')\nc=df[~df['Tumor type'].astype(str).str.contains('Normal',case=False)&df['Tumor type'].notna()]\ns=c.groupby('Tumor type')['CancerSEEK Test Result'].apply(lambda x:(x=='Positive').mean()*100)\nprint(json.dumps({'valor':float(s.median())}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    },
+    {
+      "claim": 2,
+      "goal": "Compute ovarian cancer sensitivity (reported: 98%, top of range).",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "98%",
+      "reported_citation": {
+        "source": "A:3.2",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "ranged from 98% in ovarian cancers to 33% in breast cancers",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 158.06399536132812,
+            "top": 249.59164428710938,
+            "x1": 200.9661102294922,
+            "bottom": 256.7340393066406
+          },
+          {
+            "x0": 36.85036087036133,
+            "top": 259.5860595703125,
+            "x1": 200.92929077148438,
+            "bottom": 266.7120361328125
+          }
+        ]
+      },
+      "computed": "98.1481",
+      "code": "import json\ndf=tabla('data/supplementary_tables_S1_to_S11.xlsx!Table S4')\no=df[df['Tumor type'].astype(str).str.contains('Ovar',case=False)]\nprint(json.dumps({'valor':float((o['CancerSEEK Test Result']=='Positive').mean()*100)}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    },
+    {
+      "claim": 5,
+      "goal": "Compute stage I median sensitivity across cancer types (reported: 43%).",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "43%",
+      "reported_citation": {
+        "source": "A:3.6",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "lower (43%) for stage I cancers",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 449.8026123046875,
+            "top": 199.75677490234375,
+            "x1": 557.17529296875,
+            "bottom": 206.899169921875
+          }
+        ]
+      },
+      "computed": "43.1677",
+      "code": "import json\ndf=tabla('data/supplementary_tables_S1_to_S11.xlsx!Table S4')\nc=df[~df['Tumor type'].astype(str).str.contains('Normal',case=False)&(df['AJCC Stage']=='I')]\ns=c.groupby('Tumor type')['CancerSEEK Test Result'].apply(lambda x:(x=='Positive').mean()*100)\nprint(json.dumps({'valor':float(s.median())}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    },
+    {
+      "claim": 6,
+      "goal": "Compute the percentage of plasma-tumor concordance in Table S7 (reported: 90%).",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "90%",
+      "reported_citation": {
+        "source": "A:3.7",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "138 (90%) of these 153 cases",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 459.9490966796875,
+            "top": 349.19976806640625,
+            "x1": 557.1696166992188,
+            "bottom": 356.3421630859375
+          }
+        ]
+      },
+      "computed": "90.1961",
+      "code": "import json\ndf=tabla('data/supplementary_tables_S1_to_S11.xlsx!Table S7')\nd=df[df['Mutation identified in tumor tissue'].notna()]\nprint(json.dumps({'valor':float((d['Mutation identified in tumor tissue']=='Present').mean()*100)}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    },
+    {
+      "claim": 4,
+      "goal": "Compute the percentage of patients whose true type is among the top-2 predictions (median across types; reported: 83%).",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "83%",
+      "reported_citation": {
+        "source": "A:3.8",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "two anatomic sites in a median of 83% of these patients",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 511.51904296875,
+            "top": 608.2469482421875,
+            "x1": 557.2764892578125,
+            "bottom": 615.3729095458984
+          },
+          {
+            "x0": 393.052978515625,
+            "top": 618.2085113525391,
+            "x1": 539.7754516601562,
+            "bottom": 625.3509063720703
+          }
+        ]
+      },
+      "computed": "82.8571",
+      "code": "import json\ndf=tabla('data/supplementary_tables_S1_to_S11.xlsx!Table S8')\ndf['t']=df['Tumor type'].replace({'Esophagus':'Upper GI','Stomach':'Upper GI'})\nok=(df['t']==df['Most likely prediction'])|(df['t']==df['Second most likely prediction'])\nprint(json.dumps({'valor':float(ok.groupby(df['t']).mean().median()*100)}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    }
+  ],
+  "not_checkable": [
+    "The weighted-to-US-incidence 55% sensitivity cannot be rechecked without incidence weights.",
+    "Cross-validation results cannot be rerun: the allResults .rda files are too large to load and the input workbooks are partly missing.",
+    "The P values need the binomial test, which depends on the null specificity and is not given in the files."
+  ],
+  "stat_checks": [
+    {
+      "kind": "porcentaje",
+      "citation": {
+        "source": "A:3.7",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "138 (90%) of these 153",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 459.9490966796875,
+            "top": 349.19976806640625,
+            "x1": 537.3245849609375,
+            "bottom": 356.3421630859375
+          }
+        ]
+      },
+      "reported": "90%",
+      "recomputed": "90.2%",
+      "consistent": true,
+      "note": "Percentage recalculated from the numerator and the denominator.",
+      "review": "sin_revisar",
+      "defense": null
+    }
+  ],
+  "reporting": [
+    {
+      "category": "informacion_faltante",
+      "topic": "External validation",
+      "description": "No independent test cohort; performance rests on cross-validation within the same cases and controls, so generalization is unknown (acknowledged by authors).",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Control and case comparability",
+      "description": "Controls (median age 55) are younger than patients (median 64); no adjustment or age-matched analysis is described in the main text. Controls were healthy only, so false-positive rates in people with inflammatory disease are unknown.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Blinding and sample handling",
+      "description": "Blinding of assay operators and whether cases and controls were processed in the same batches are not described in the main text.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Data and code",
+      "description": "Supplementary methods PDF could not be retrieved; data tables and R code are in the repository, but some intermediate .rda files could not be read.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Preregistration and exclusions",
+      "description": "No preregistration or participant exclusion criteria are described in the main text; feature and threshold selection details are in the supplement.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Conflicts of interest",
+      "description": "Authors hold equity, patents and advisory roles with diagnostics companies; this is disclosed in the acknowledgments but is relevant to interpretation.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    }
+  ],
+  "unconfirmed": [],
+  "corrections": [],
+  "integrity": [],
+  "questions": [
+    "Were thresholds and features selected within each cross-validation fold, or using the full dataset?",
+    "Can the 7 false positives be followed up for later cancer diagnoses?",
+    "Could the authors confirm the per-type sensitivities and 95% confidence intervals for liver, stomach, pancreas and esophagus, with the lowest being 69%?",
+    "Are the reported sensitivities averaged over the 10 cross-validation iterations, or taken from one representative iteration?",
+    "How was the score threshold for >99% specificity set, and was it determined independently of the held-out folds?",
+    "Were the 7 false positives counted in a single representative iteration or averaged across the 10 iterations?",
+    "Were any of the 7 false-positive controls later followed up for cancer?",
+    "Were the localization predictions from the random forest produced out-of-sample (cross-validated), and were the 83% and 63% medians computed across the cancer types in Table S8?",
+    "How does localization accuracy compare when a patient is positive only by protein markers versus ctDNA?",
+    "Are the 83% and 63% medians computed across cancer types, and what are the pooled per-patient localization rates among the 626 positives, with or without cross-validation?",
+    "How many stage I samples were there for each cancer type (table S11), and what are the confidence intervals around the stage I median?",
+    "Were the stage-wise sensitivities computed from cross-validated scores at the same >99% specificity threshold?",
+    "How many patients with significant ctDNA lacked an available primary tumor, and were they excluded from the 153?",
+    "Which US incidence figures and per-type sensitivities were used to compute the 55% estimate, and what is the uncertainty around it?",
+    "Can the authors provide the weighting calculation as a table?"
+  ],
+  "recommendation": "revision_menor",
+  "recommendation_label": "Minor revision",
+  "recommendation_basis": [
+    "A1",
+    "A3",
+    "A4"
+  ],
+  "confidence": "alta",
+  "confidence_label": "High",
+  "rationale": "The central numbers are reproduced from the authors' data, so no confirmed major error invalidates a conclusion. The remaining concerns are missing information (no independent validation, the threshold-selection procedure, case-control age imbalance, blinding) and are mostly acknowledged limitations, with some details possibly in the unretrieved supplement. The conclusions are framed as findings in a cohort of known cancers with cross-validated estimates, and the authors state that screening performance is likely lower. These are reporting and design caveats that do not change what the claims can assert, so a minor revision is appropriate.",
+  "strengths": [
+    "All central figures were recomputed from the authors' tables and agree with the reported values: 7 of 812 controls positive, median sensitivity 70%, ovarian sensitivity 98%, stage I median 43%, localization 83%, and 90% plasma-tumor concordance.",
+    "The authors disclose their main limitations: no independent test set, healthy-only controls, symptomatic cases, and non-representative case mix.",
+    "Data tables and R code are public, and the authors give an incidence-weighted sensitivity (55%) alongside the headline 70%."
+  ],
+  "weaknesses": [
+    "Performance rests on 10x10-fold cross-validation within the same cases and controls. There is no independent validation, so generalization is unknown. The authors acknowledge this, but the headline claims of detection at >99% specificity are still stated without that qualifier.",
+    "Controls are younger (median age 55) than patients (median 64), and no age adjustment is described. It is not clear whether this affects specificity.",
+    "It is not stated whether the operating threshold giving >99% specificity was fixed within the cross-validation folds or chosen using all the data.",
+    "It is not stated whether the localization predictions were obtained independently of the training data. Localization covers only patients already flagged positive.",
+    "Blinding, batch handling of cases versus controls, and exclusion criteria are not described in the main text. The supplementary methods PDF could not be retrieved.",
+    "The authors have financial interests in the technology (equity, patents, advisory roles), which is disclosed and relevant to interpretation."
+  ],
+  "resources": [
+    "Johns Hopkins patient and healthy control plasma cohort (1005 cancer, 812 controls)",
+    "COSMIC database (amplicon design)",
+    "Supplementary tables S1-S11 (data/supplementary_tables_S1_to_S11.xlsx)",
+    "CancerSEEKv1 GitHub repository (R code, RF/LR datasets, results)"
+  ],
+  "files": [
+    {
+      "path": "paper.pdf",
+      "sha256": "b8d1d049bd12f2ae2fe63966a07ae32b07a994157961f39904c03c14c7a4b477"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/ReadMe.txt",
+      "sha256": "5e4bb56c8416dcd339ac6e7523c2f14e51af84c9ff3ecdb746f7be77c5e37a72"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/ResultSummary.txt",
+      "sha256": "53ba56eefc4381ae64fb6313d9af173570de0880dc6bd8e6affb4c06383d106b"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/README.md",
+      "sha256": "65a00fd2b40bd8c5ab9b826b60280eac73a510076e27f593e69735d21b42c0e6"
+    },
+    {
+      "path": "data/supplementary_tables_S1_to_S11.xlsx",
+      "sha256": "0b1c8bfa268fb7e8439080ff6357be0c35c19a2b9e7fe1349b2dbcc2a077dda5"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/tissueRecog_results_ 2018-01-13 .csv",
+      "sha256": "b3c3c88b98993a00ae6a3ea1e010ac0c70ea1f513c25f27d264acee6ad3e0550"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/tissueRecog_results_ 2018-01-13 .xlsx",
+      "sha256": "d9b24dc92f7913a803ba7bfab2f56f09b372740ec66a4ad47329df7d81724803"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutHGF.csv",
+      "sha256": "1fe427d08cda25e0c81a137b53007789fabe8195d01892adf5753ff04dd6a03b"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutOPN.csv",
+      "sha256": "35a5d10b4ad7baf08ccc5a38682fe0148e2442b99932601ae1dfa31c4aff27d8"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutMyeloperoxidase.csv",
+      "sha256": "61bce2996400f86278cb418f01c566791fbb1a0608f0fd8745c122bbdccf9e78"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutTIMP1.csv",
+      "sha256": "527e025f85950b8d59e70f9878e1c1aa5dc31d57d1825421e45e733046520a6f"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteins.csv",
+      "sha256": "8dce5e49127c2c4110c0297411b7e8c580d8b4a3560e5b4cfe8a5c347e640ffc"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutProlactin.csv",
+      "sha256": "4a31d9281ad0b8ab725e8adafdeb80733e9640f03d557a8ad5896acc1dc69eb9"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutCEA.csv",
+      "sha256": "af12c6327d75399845b27346848bdf9a9ffe22e11c80af86cda5fb8aea19c192"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutCA199.csv",
+      "sha256": "d3829544b8678da353c3bb9b68ed5b1575439dee1098fd4eb71c13ee3c4d1e12"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutCA125.csv",
+      "sha256": "5d4b8fc3e09334d9ca980072d9f1f49b810a43ee6dabb61d63597608c9900310"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutCtdna.csv",
+      "sha256": "7f4f7e84cbba6e56dc84ed4f2ef7a3e17ed5c112c567244668b685a8a637e069"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 6.csv",
+      "sha256": "acd760d8ee71c34bc023fc877f48ee004cfbc71a590f9fb3e6764bb4314a3e69"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 10.csv",
+      "sha256": "6720ac4d3b9723140883783f82c663412144f9bfcad04a0d6de9f1e7f31e3a33"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 7.csv",
+      "sha256": "98cf7f051a98a28f0811e1a4165d9be94ba896a5a54fdba138f192722fc5bea2"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 5.csv",
+      "sha256": "ca317cb1bbbfb57037a24c9461747e0ce9cd8e599269fe41800feb2e9016110f"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 4.csv",
+      "sha256": "8cb25749973feea75402898bb25bffbc336286163097b6ddfdc687eb01df4aeb"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 8.csv",
+      "sha256": "137c1dbacc13d953c1f8ed04ae8822e7a8404849da5855b8d4e923160dbfd7fe"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 1.csv",
+      "sha256": "e63c9291e3ed6fdfbe73568c5f80b19c32f7f9fe8c287ed614262ded56e6c173"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 2.csv",
+      "sha256": "06b628f7963755783c01eaa108ff791927b582e18150c72a9f4cf1a433bb6a8a"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 3.csv",
+      "sha256": "005a72a1a84ffa0742f3dd4f250b3dc4cfe4c8d7c72eee5f86cac4ffdffc74f0"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 9.csv",
+      "sha256": "6c2aa3730df1567acce2950d74623bfafd71597eba7346cdb5e17205dcc10760"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 6.csv",
+      "sha256": "579da84c5bb1fa83e58efe18c2620cd68a964a35ed088b2ba1c018748c7b6cab"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 8.csv",
+      "sha256": "d61438c94274926f01e7ba92c2a7bc191d2e1775c43ba3b9813c3011d9571681"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 10.csv",
+      "sha256": "592f1c4870656a58c18573ba4611491ba5b764fd45b88da05eb49b07dc976c86"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 7.csv",
+      "sha256": "df0967195d273546a1d36ace7985175c0ba6927edd0ea68677e1f8c37d8ce694"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 4.csv",
+      "sha256": "64da67487f975d6aa7f3d581bda0b5e1c384f22e85d396c3f834006c1877f12c"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 9.csv",
+      "sha256": "a96e3f7a96bac46e3595aca1648e455a52f0c64f5ba5099612e0cfb141930428"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 1.csv",
+      "sha256": "921f0a8440c9e68697cb43bc145329e4a487a784bb87ba66de3445ec16f771ed"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 2.csv",
+      "sha256": "41fa4101f1223f5c5b503cef0a3e2065f402e95fd9786bce3771c18ea1f2e624"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 3.csv",
+      "sha256": "ec29d75ae2cdff2226ff02ec9c4fcd1876160ea6544c96dda09a49264d44a778"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 5.csv",
+      "sha256": "d62e7b866c5a7b6b44bd6ca28dc735b9da9edeac6b43530a28226fa9fb1a0157"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/MEGA Protein Dataset for Random Forest, December 9, 2017.xlsx",
+      "sha256": "e597bd527dc8eb52051fd5fae5ff5d1ee7e2ec400e54e8ece797fdc3e4e5c3ad"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/MEGA Protein Dataset for Logistic Regression, December 9, 2017.xlsx",
+      "sha256": "bc1340ac3f70c4a94c988ae7a38523727a5b33d9203aae42e8784e6f990e5aae"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/maxValuesPerSample_20171209_FORJosh.rda",
+      "sha256": "a352a0a6a100e88d330e61395a1d4ec5d0a509d593e23fd85fcbf8634ea904fb"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/ForLuda8proteins.rda",
+      "sha256": "4b5f17f23159820c75beae209bbbaa32683be3de2714e4fdc93deed995276ebb"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_9_20171209.rda",
+      "sha256": "fc2d426e978d72fbe2a89895815a18e11967086de591c51a32b3bce487e648e7"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_6_20171209.rda",
+      "sha256": "cf4920ce8db6e866aa7fa95956e03e800dc099f9d788f9077b288d8632a629ac"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_3_20171209.rda",
+      "sha256": "6b257b044edaa103b32d497bca0721f37c57370a984bfe51820740a8409e12b4"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_1_20171209.rda",
+      "sha256": "2c2ae4e5ddbe09d7fd66ff7a580c48300349d05cab1c6dd563810a157b5e9e30"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_2_20171209.rda",
+      "sha256": "e53fb9b2cb1ce5b3f9b4724a41fab93d50288a744e1e45529103fabefa952dfd"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_10_20171209.rda",
+      "sha256": "501303d92702d0a419a0c785e64f76a241fedc80f9359d06de42735c07ab2671"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_5_20171209.rda",
+      "sha256": "05e2564e0e5709cd6be5a69989c80bf0cd688da6e93ab0d8082bab16c0d644a3"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Analysis_1.sh",
+      "sha256": "60dc56b059de1172a5f3ec72c6831e75671bed7fbdd3f5e949ea7eb4477c0ff8"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Analysis_2.R",
+      "sha256": "735b57f9a39e59a8337f309d73e9ff08e125cc74f62c66205f58066852e35874"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Analysis_4.r",
+      "sha256": "d87aa008e995f90855a59fe7cc1072e27ca01dce5188626e1f95fed8b6210b2d"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Analysis_3.R",
+      "sha256": "50e75f874691ba1b735ba19186383da5a367b759e59568e21668bcaf11af799f"
+    },
+    {
+      "path": "descargas/github-cristomasetti-CancerSEEKv1/Analysis_1.R",
+      "sha256": "3204cec0e8582cbe8ebee4721fa479748508dd67ae2135dfd3386183e8e26dc1"
+    }
+  ],
+  "dropped_citations": 0,
+  "errors": [],
+  "run": {
+    "provider": "anthropic",
+    "models": [
+      "claude-sonnet-5-5"
+    ],
+    "calls": 11,
+    "input_tokens": 124393,
+    "cached_tokens": 180478,
+    "output_tokens": 10835,
+    "cost_usd": 0.397,
+    "seconds": 32.6,
+    "notes": []
+  },
+  "cited": [
+    {
+      "source": "Europe PMC",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6080308/",
+      "cited_at": "README",
+      "status": "no_disponible",
+      "note": "Europe PMC does not offer the supplements of this paper for download.",
+      "files": []
+    },
+    {
+      "source": "GitHub",
+      "reference": "https://github.com/cristomasetti/CancerSEEKv1",
+      "cited_at": "README",
+      "status": "obtenido",
+      "note": "51 files, 139.3 MB; 1 was already in the folder; 3 did not fit within the 150 MB limit.",
+      "files": [
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Analysis_1.sh",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Analysis_1.sh",
+          "sha256": "60dc56b059de1172a5f3ec72c6831e75671bed7fbdd3f5e949ea7eb4477c0ff8",
+          "size": 53
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Analysis_2.R",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Analysis_2.R",
+          "sha256": "735b57f9a39e59a8337f309d73e9ff08e125cc74f62c66205f58066852e35874",
+          "size": 5339
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Analysis_4.r",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Analysis_4.r",
+          "sha256": "d87aa008e995f90855a59fe7cc1072e27ca01dce5188626e1f95fed8b6210b2d",
+          "size": 7236
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Analysis_3.R",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Analysis_3.R",
+          "sha256": "50e75f874691ba1b735ba19186383da5a367b759e59568e21668bcaf11af799f",
+          "size": 29197
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Analysis_1.R",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Analysis_1.R",
+          "sha256": "3204cec0e8582cbe8ebee4721fa479748508dd67ae2135dfd3386183e8e26dc1",
+          "size": 39233
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/tissueRecog_results_ 2018-01-13 .csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/tissueRecog_results_%202018-01-13%20.csv",
+          "sha256": "b3c3c88b98993a00ae6a3ea1e010ac0c70ea1f513c25f27d264acee6ad3e0550",
+          "size": 753
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/ReadMe.txt",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/ReadMe.txt",
+          "sha256": "5e4bb56c8416dcd339ac6e7523c2f14e51af84c9ff3ecdb746f7be77c5e37a72",
+          "size": 1458
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/ResultSummary.txt",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/ResultSummary.txt",
+          "sha256": "53ba56eefc4381ae64fb6313d9af173570de0880dc6bd8e6affb4c06383d106b",
+          "size": 2544
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/tissueRecog_results_ 2018-01-13 .xlsx",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/tissueRecog_results_%202018-01-13%20.xlsx",
+          "sha256": "d9b24dc92f7913a803ba7bfab2f56f09b372740ec66a4ad47329df7d81724803",
+          "size": 35389
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutHGF.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RFDatawithCtdna8proteinswithoutHGF.csv",
+          "sha256": "1fe427d08cda25e0c81a137b53007789fabe8195d01892adf5753ff04dd6a03b",
+          "size": 345831
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutOPN.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RFDatawithCtdna8proteinswithoutOPN.csv",
+          "sha256": "35a5d10b4ad7baf08ccc5a38682fe0148e2442b99932601ae1dfa31c4aff27d8",
+          "size": 346117
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutMyeloperoxidase.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RFDatawithCtdna8proteinswithoutMyeloperoxidase.csv",
+          "sha256": "61bce2996400f86278cb418f01c566791fbb1a0608f0fd8745c122bbdccf9e78",
+          "size": 346273
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutTIMP1.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RFDatawithCtdna8proteinswithoutTIMP1.csv",
+          "sha256": "527e025f85950b8d59e70f9878e1c1aa5dc31d57d1825421e45e733046520a6f",
+          "size": 346297
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteins.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RFDatawithCtdna8proteins.csv",
+          "sha256": "8dce5e49127c2c4110c0297411b7e8c580d8b4a3560e5b4cfe8a5c347e640ffc",
+          "size": 346326
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutProlactin.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RFDatawithCtdna8proteinswithoutProlactin.csv",
+          "sha256": "4a31d9281ad0b8ab725e8adafdeb80733e9640f03d557a8ad5896acc1dc69eb9",
+          "size": 346577
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutCEA.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RFDatawithCtdna8proteinswithoutCEA.csv",
+          "sha256": "af12c6327d75399845b27346848bdf9a9ffe22e11c80af86cda5fb8aea19c192",
+          "size": 346764
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutCA199.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RFDatawithCtdna8proteinswithoutCA199.csv",
+          "sha256": "d3829544b8678da353c3bb9b68ed5b1575439dee1098fd4eb71c13ee3c4d1e12",
+          "size": 346901
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutCA125.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RFDatawithCtdna8proteinswithoutCA125.csv",
+          "sha256": "5d4b8fc3e09334d9ca980072d9f1f49b810a43ee6dabb61d63597608c9900310",
+          "size": 347793
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RFDatawithCtdna8proteinswithoutCtdna.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RFDatawithCtdna8proteinswithoutCtdna.csv",
+          "sha256": "7f4f7e84cbba6e56dc84ed4f2ef7a3e17ed5c112c567244668b685a8a637e069",
+          "size": 353730
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 6.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RemoveThisPrtoein/_Round%206.csv",
+          "sha256": "acd760d8ee71c34bc023fc877f48ee004cfbc71a590f9fb3e6764bb4314a3e69",
+          "size": 359233
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 10.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RemoveThisPrtoein/_Round%2010.csv",
+          "sha256": "6720ac4d3b9723140883783f82c663412144f9bfcad04a0d6de9f1e7f31e3a33",
+          "size": 359695
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 7.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RemoveThisPrtoein/_Round%207.csv",
+          "sha256": "98cf7f051a98a28f0811e1a4165d9be94ba896a5a54fdba138f192722fc5bea2",
+          "size": 360983
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 5.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RemoveThisPrtoein/_Round%205.csv",
+          "sha256": "ca317cb1bbbfb57037a24c9461747e0ce9cd8e599269fe41800feb2e9016110f",
+          "size": 361009
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 4.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RemoveThisPrtoein/_Round%204.csv",
+          "sha256": "8cb25749973feea75402898bb25bffbc336286163097b6ddfdc687eb01df4aeb",
+          "size": 361147
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 8.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RemoveThisPrtoein/_Round%208.csv",
+          "sha256": "137c1dbacc13d953c1f8ed04ae8822e7a8404849da5855b8d4e923160dbfd7fe",
+          "size": 361217
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 1.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RemoveThisPrtoein/_Round%201.csv",
+          "sha256": "e63c9291e3ed6fdfbe73568c5f80b19c32f7f9fe8c287ed614262ded56e6c173",
+          "size": 361343
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 2.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RemoveThisPrtoein/_Round%202.csv",
+          "sha256": "06b628f7963755783c01eaa108ff791927b582e18150c72a9f4cf1a433bb6a8a",
+          "size": 361383
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 3.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RemoveThisPrtoein/_Round%203.csv",
+          "sha256": "005a72a1a84ffa0742f3dd4f250b3dc4cfe4c8d7c72eee5f86cac4ffdffc74f0",
+          "size": 361485
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/RemoveThisPrtoein/_Round 9.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/RemoveThisPrtoein/_Round%209.csv",
+          "sha256": "6c2aa3730df1567acce2950d74623bfafd71597eba7346cdb5e17205dcc10760",
+          "size": 361806
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 6.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/OnlyThisProtein/_Round%206.csv",
+          "sha256": "579da84c5bb1fa83e58efe18c2620cd68a964a35ed088b2ba1c018748c7b6cab",
+          "size": 379090
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 8.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/OnlyThisProtein/_Round%208.csv",
+          "sha256": "d61438c94274926f01e7ba92c2a7bc191d2e1775c43ba3b9813c3011d9571681",
+          "size": 379690
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 10.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/OnlyThisProtein/_Round%2010.csv",
+          "sha256": "592f1c4870656a58c18573ba4611491ba5b764fd45b88da05eb49b07dc976c86",
+          "size": 380325
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 7.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/OnlyThisProtein/_Round%207.csv",
+          "sha256": "df0967195d273546a1d36ace7985175c0ba6927edd0ea68677e1f8c37d8ce694",
+          "size": 380838
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 4.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/OnlyThisProtein/_Round%204.csv",
+          "sha256": "64da67487f975d6aa7f3d581bda0b5e1c384f22e85d396c3f834006c1877f12c",
+          "size": 380897
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 9.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/OnlyThisProtein/_Round%209.csv",
+          "sha256": "a96e3f7a96bac46e3595aca1648e455a52f0c64f5ba5099612e0cfb141930428",
+          "size": 380931
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 1.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/OnlyThisProtein/_Round%201.csv",
+          "sha256": "921f0a8440c9e68697cb43bc145329e4a487a784bb87ba66de3445ec16f771ed",
+          "size": 380941
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 2.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/OnlyThisProtein/_Round%202.csv",
+          "sha256": "41fa4101f1223f5c5b503cef0a3e2065f402e95fd9786bce3771c18ea1f2e624",
+          "size": 380949
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 3.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/OnlyThisProtein/_Round%203.csv",
+          "sha256": "ec29d75ae2cdff2226ff02ec9c4fcd1876160ea6544c96dda09a49264d44a778",
+          "size": 380970
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/OnlyThisProtein/_Round 5.csv",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/OnlyThisProtein/_Round%205.csv",
+          "sha256": "d62e7b866c5a7b6b44bd6ca28dc735b9da9edeac6b43530a28226fa9fb1a0157",
+          "size": 382066
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/MEGA Protein Dataset for Random Forest, December 9, 2017.xlsx",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/MEGA%20Protein%20Dataset%20for%20Random%20Forest%2C%20December%209%2C%202017.xlsx",
+          "sha256": "e597bd527dc8eb52051fd5fae5ff5d1ee7e2ec400e54e8ece797fdc3e4e5c3ad",
+          "size": 566050
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/MEGA Protein Dataset for Logistic Regression, December 9, 2017.xlsx",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/MEGA%20Protein%20Dataset%20for%20Logistic%20Regression%2C%20December%209%2C%202017.xlsx",
+          "sha256": "bc1340ac3f70c4a94c988ae7a38523727a5b33d9203aae42e8784e6f990e5aae",
+          "size": 585299
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/maxValuesPerSample_20171209_FORJosh.rda",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/maxValuesPerSample_20171209_FORJosh.rda",
+          "sha256": "a352a0a6a100e88d330e61395a1d4ec5d0a509d593e23fd85fcbf8634ea904fb",
+          "size": 1730965
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/Results/ForLuda8proteins.rda",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/Results/ForLuda8proteins.rda",
+          "sha256": "4b5f17f23159820c75beae209bbbaa32683be3de2714e4fdc93deed995276ebb",
+          "size": 3802082
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_9_20171209.rda",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/allResults_fromLuMethod_9_20171209.rda",
+          "sha256": "fc2d426e978d72fbe2a89895815a18e11967086de591c51a32b3bce487e648e7",
+          "size": 17367845
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_6_20171209.rda",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/allResults_fromLuMethod_6_20171209.rda",
+          "sha256": "cf4920ce8db6e866aa7fa95956e03e800dc099f9d788f9077b288d8632a629ac",
+          "size": 17369596
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_3_20171209.rda",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/allResults_fromLuMethod_3_20171209.rda",
+          "sha256": "6b257b044edaa103b32d497bca0721f37c57370a984bfe51820740a8409e12b4",
+          "size": 17370134
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_1_20171209.rda",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/allResults_fromLuMethod_1_20171209.rda",
+          "sha256": "2c2ae4e5ddbe09d7fd66ff7a580c48300349d05cab1c6dd563810a157b5e9e30",
+          "size": 17371606
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_2_20171209.rda",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/allResults_fromLuMethod_2_20171209.rda",
+          "sha256": "e53fb9b2cb1ce5b3f9b4724a41fab93d50288a744e1e45529103fabefa952dfd",
+          "size": 17371651
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_10_20171209.rda",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/allResults_fromLuMethod_10_20171209.rda",
+          "sha256": "501303d92702d0a419a0c785e64f76a241fedc80f9359d06de42735c07ab2671",
+          "size": 17371824
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/allResults_fromLuMethod_5_20171209.rda",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/allResults_fromLuMethod_5_20171209.rda",
+          "sha256": "05e2564e0e5709cd6be5a69989c80bf0cd688da6e93ab0d8082bab16c0d644a3",
+          "size": 17372121
+        },
+        {
+          "path": "descargas/github-cristomasetti-CancerSEEKv1/README.md",
+          "url": "https://raw.githubusercontent.com/cristomasetti/CancerSEEKv1/4c788e17d5691ac9a98417d23e4a8b8536778ac6/README.md",
+          "sha256": "65a00fd2b40bd8c5ab9b826b60280eac73a510076e27f593e69735d21b42c0e6",
+          "size": 1453
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

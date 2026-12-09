@@ -1,0 +1,2596 @@
+{
+  "paper_id": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "folder": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "title": "Single-cell transcriptomic analysis of Alzheimer's disease",
+  "field": "Neuroscience / single-cell genomics of Alzheimer's disease",
+  "design": "Case-control snRNA-seq of prefrontal cortex (BA10) from 48 ROSMAP participants (24 AD-pathology, 24 no-pathology, balanced by sex), with differential expression, trait correlation, sub-clustering and sex-stratified analyses, plus orthogonal validation (RT-qPCR, RNAscope, IHC, bulk RNA-seq, MRI WMH).",
+  "summary": "The study asks how Alzheimer's disease (AD) pathology alters gene expression in individual brain cell types. The authors generated 80,660 droplet-based single-nucleus RNA-seq profiles from prefrontal cortex (BA10) of 48 ROSMAP participants, 24 with AD pathology and 24 with none, balanced by sex. They compared differential expression by cell type and pathology stage, correlated expression with clinico-pathological traits, sub-clustered cell types, and compared sexes. Validation used RT-qPCR, RNAscope, immunohistochemistry and bulk RNA-seq. Reported results: 1,031 cell-type-specific DEGs; early changes that are cell-type specific, and late shared stress-response upregulation; pathology-associated subpopulations; recurrent perturbation of myelination-related genes; and female overrepresentation in disease-associated subpopulations with sex-different transcriptional responses.",
+  "claims": [
+    {
+      "id": "A1",
+      "number": 1,
+      "statement": "Myelination-related processes are recurrently perturbed across multiple cell types, suggesting a key role in AD pathophysiology.",
+      "kind": "asociativa",
+      "role": "central",
+      "citation": {
+        "source": "A:1.5",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "Overall, myelination-related processes were recurrently perturbed in multiple cell types, suggesting that myelination has a key role in Alzheimer’s disease pathophysiology.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 45.35430145263672,
+            "top": 319.3333435058594,
+            "x1": 544.3497924804688,
+            "bottom": 331.85113525390625
+          },
+          {
+            "x0": 45.35430145263672,
+            "top": 329.8333435058594,
+            "x1": 273.7901611328125,
+            "bottom": 342.35113525390625
+          }
+        ]
+      },
+      "verdict": "no_evaluable",
+      "verdict_label": "Cannot be assessed",
+      "confidence": "baja",
+      "confidence_label": "Low",
+      "confidence_reason": "Text and table evidence verified, with no recalculation from data. Open questions remain.",
+      "rationale": "The folder supports that some myelination-related genes (e.g. LINGO1) and an oligodendrocyte module (M9) are altered in AD pathology. However, 'recurrent across multiple cell types' is supported only by a few selected genes, while 95% of DEGs are cell-type specific. 'Key role' is not tested and the authors acknowledge the mechanism is unknown. The folder gives no formal enrichment or functional data that would confirm or refute the claim, so it is not evaluable as stated.",
+      "evidence": [
+        {
+          "source": "A:2.7",
+          "location": "paper.pdf, page 2",
+          "file": "paper.pdf",
+          "text": "Top DEGs included LINGO1, which was upregulated in excitatory neurons and oligodendrocytes and is a negative regulator of neuronal survival, axonal integrity, and oligodendrocyte differentiation and mye-lination26,27;",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 2,
+          "boxes": [
+            {
+              "x0": 306.14208984375,
+              "top": 485.5390319824219,
+              "x1": 558.5607299804688,
+              "bottom": 498.20562744140625
+            },
+            {
+              "x0": 306.14208984375,
+              "top": 496.1605224609375,
+              "x1": 558.4317626953125,
+              "bottom": 508.7062072753906
+            },
+            {
+              "x0": 306.14208984375,
+              "top": 506.6605224609375,
+              "x1": 558.425537109375,
+              "bottom": 519.2062377929688
+            },
+            {
+              "x0": 306.1420593261719,
+              "top": 516.4788513183594,
+              "x1": 351.763916015625,
+              "bottom": 529.7062377929688
+            }
+          ]
+        },
+        {
+          "source": "A:3.7",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "M9 was positively correlated with pathology in oligodendrocytes and was enriched in oligodendrocyte differentiation and myelination pathways—possibly reflecting an oligodendrocytic response to myelin loss.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 489.1750793457031,
+              "top": 475.1605224609375,
+              "x1": 552.952880859375,
+              "bottom": 487.7062072753906
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 485.6605224609375,
+              "x1": 552.7241821289062,
+              "bottom": 498.20623779296875
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 496.1604919433594,
+              "x1": 552.9542236328125,
+              "bottom": 508.7062072753906
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 506.6605224609375,
+              "x1": 498.62677001953125,
+              "bottom": 519.2062377929688
+            }
+          ]
+        },
+        {
+          "source": "A:5.7",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "Myelination-related genes were recurrently per-turbed not only in oligodendrocytes and oligodendrocyte precursor cells, but also in cells of most major cell types—possibly",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 367.3308410644531,
+              "top": 369.48406982421875,
+              "x1": 552.7557983398438,
+              "bottom": 382.030029296875
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 379.98431396484375,
+              "x1": 552.7655639648438,
+              "bottom": 392.5299987792969
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 390.4843444824219,
+              "x1": 512.305419921875,
+              "bottom": 403.030029296875
+            }
+          ]
+        },
+        {
+          "source": "A:6.3",
+          "location": "paper.pdf, page 6",
+          "file": "paper.pdf",
+          "text": "The mecha-nistic basis of the observed changes during the course of AD progres-sion remains unknown.",
+          "role": "contradice",
+          "status": "exacta",
+          "page": 6,
+          "boxes": [
+            {
+              "x0": 251.0965576171875,
+              "top": 191.66046142578125,
+              "x1": 294.8031921386719,
+              "bottom": 204.2061767578125
+            },
+            {
+              "x0": 42.52000045776367,
+              "top": 202.16046142578125,
+              "x1": 294.8031921386719,
+              "bottom": 214.7061767578125
+            },
+            {
+              "x0": 42.52000045776367,
+              "top": 212.66046142578125,
+              "x1": 128.76724243164062,
+              "bottom": 225.2061767578125
+            }
+          ]
+        },
+        {
+          "source": "A:2.7",
+          "location": "paper.pdf, page 2",
+          "file": "paper.pdf",
+          "text": "The vast majority of DEGs (95%) were perturbed only in neurons or in a single glial cell type, which indicates that these perturbations are strongly cell-type specific",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 2,
+          "boxes": [
+            {
+              "x0": 314.6460876464844,
+              "top": 433.1605224609375,
+              "x1": 558.4317016601562,
+              "bottom": 445.7062072753906
+            },
+            {
+              "x0": 306.1420593261719,
+              "top": 443.6605529785156,
+              "x1": 558.4328002929688,
+              "bottom": 456.20623779296875
+            },
+            {
+              "x0": 306.14208984375,
+              "top": 454.1605224609375,
+              "x1": 415.5602111816406,
+              "bottom": 466.7062072753906
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "problema_documentado",
+          "severity": "mayor",
+          "description": "The support for 'recurrently perturbed in multiple cell types' rests on a hand-picked set of six top DEGs, each annotated with myelination or axon-regeneration function from the literature. Only LINGO1 is described as shared across two cell types (excitatory neurons and oligodendrocytes), while the authors state that 95% of DEGs are cell-type specific. The text does not report a formal enrichment test of myelination terms across the DEG sets of each cell type. The claim of recurrence across most cell types is therefore stronger than the evidence shown.",
+          "evidence": [
+            {
+              "source": "A:2.7",
+              "location": "paper.pdf, page 2",
+              "file": "paper.pdf",
+              "text": "The vast majority of DEGs (95%) were perturbed only in neurons or in a single glial cell type,",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 2,
+              "boxes": [
+                {
+                  "x0": 314.6460876464844,
+                  "top": 433.1605224609375,
+                  "x1": 558.4317016601562,
+                  "bottom": 445.7062072753906
+                },
+                {
+                  "x0": 306.1420593261719,
+                  "top": 443.6605529785156,
+                  "x1": 406.8900146484375,
+                  "bottom": 456.20623779296875
+                }
+              ]
+            },
+            {
+              "source": "A:5.7",
+              "location": "paper.pdf, page 5",
+              "file": "paper.pdf",
+              "text": "Myelination-related genes were recurrently per-turbed not only in oligodendrocytes and oligodendrocyte precursor cells, but also in cells of most major cell types—possibly",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 5,
+              "boxes": [
+                {
+                  "x0": 367.3308410644531,
+                  "top": 369.48406982421875,
+                  "x1": 552.7557983398438,
+                  "bottom": 382.030029296875
+                },
+                {
+                  "x0": 300.4725036621094,
+                  "top": 379.98431396484375,
+                  "x1": 552.7655639648438,
+                  "bottom": 392.5299987792969
+                },
+                {
+                  "x0": 300.4725036621094,
+                  "top": 390.4843444824219,
+                  "x1": 512.305419921875,
+                  "bottom": 403.030029296875
+                }
+              ]
+            }
+          ],
+          "status": "incierto",
+          "defense": null
+        },
+        {
+          "category": "problema_documentado",
+          "severity": "mayor",
+          "description": "The inference of a 'key role' of myelination in pathophysiology is not tested functionally. The data are post-mortem transcriptomic associations, and the authors say the direction (responsive vs driving) and the mechanism are unknown. The M9 module is interpreted as a possible response to myelin loss, which is not measured. The conclusion goes beyond association.",
+          "evidence": [
+            {
+              "source": "A:6.3",
+              "location": "paper.pdf, page 6",
+              "file": "paper.pdf",
+              "text": "the responsive versus the driving nature of the transcriptional alterations observed. The mecha-nistic basis of the observed changes during the course of AD progres-sion remains unknown.",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 6,
+              "boxes": [
+                {
+                  "x0": 201.83570861816406,
+                  "top": 181.1605224609375,
+                  "x1": 294.8069152832031,
+                  "bottom": 193.70623779296875
+                },
+                {
+                  "x0": 42.52000045776367,
+                  "top": 191.66046142578125,
+                  "x1": 294.8031921386719,
+                  "bottom": 204.2061767578125
+                },
+                {
+                  "x0": 42.52000045776367,
+                  "top": 202.16046142578125,
+                  "x1": 294.8031921386719,
+                  "bottom": 214.7061767578125
+                },
+                {
+                  "x0": 42.52000045776367,
+                  "top": 212.66046142578125,
+                  "x1": 128.76724243164062,
+                  "bottom": 225.2061767578125
+                }
+              ]
+            },
+            {
+              "source": "A:3.7",
+              "location": "paper.pdf, page 3",
+              "file": "paper.pdf",
+              "text": "pathways—possibly reflecting an oligodendrocytic response to myelin loss.",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 3,
+              "boxes": [
+                {
+                  "x0": 479.92803955078125,
+                  "top": 496.1604919433594,
+                  "x1": 552.9542236328125,
+                  "bottom": 508.7062072753906
+                },
+                {
+                  "x0": 300.4725036621094,
+                  "top": 506.6605224609375,
+                  "x1": 498.62677001953125,
+                  "bottom": 519.2062377929688
+                }
+              ]
+            }
+          ],
+          "status": "incierto",
+          "defense": null
+        },
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "Validation is thin. The NTNG1 RNAscope result is borderline (P = 0.047) with n = 4 vs 4 individuals, and the CRYAB/QDPR immunohistochemistry was performed once, with no quantification reported. Mixed-model DEG calls were used, but cell-level Wilcoxon tests treat cells as independent.",
+          "evidence": [
+            {
+              "source": "A:13.3",
+              "location": "paper.pdf, page 13",
+              "file": "paper.pdf",
+              "text": "*P = 0.047 (Student’s two-tailed t-test). n = 4 no-pathology and n = 4 AD-pathology individuals; n = 5 or 6 images per individual.",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 13,
+              "boxes": [
+                {
+                  "x0": 414.12689208984375,
+                  "top": 643.3872375488281,
+                  "x1": 546.8521118164062,
+                  "bottom": 655.9202423095703
+                },
+                {
+                  "x0": 300.8069763183594,
+                  "top": 653.3306274414062,
+                  "x1": 529.8563232421875,
+                  "bottom": 664.6352233886719
+                },
+                {
+                  "x0": 300.79864501953125,
+                  "top": 662.9420318603516,
+                  "x1": 375.6646728515625,
+                  "bottom": 674.1387329101562
+                }
+              ]
+            }
+          ],
+          "status": "incierto",
+          "defense": "The legend confirms P = 0.047 with n = 4 vs 4, so the borderline, small-sample validation is documented. However, the finding claims the CRYAB/QDPR immunohistochemistry was done once with no quantification, and that cell-level Wilcoxon tests were used. None of these appear in the fragments shown. The inference that the myelination claim is weakly validated is also an overreach, since NTNG1 is an excitatory neuron gene and is not itself evidence for or against myelination. Only the small-n, borderline P value is supported."
+        }
+      ],
+      "alternative_readings": [
+        "The claim may be read as descriptive: myelination-related genes appear among top DEGs in several cell types, and 'suggesting' is hedged, not a causal claim.",
+        "The 'recurrent' perturbation may refer to a shared functional theme across different genes, not to the same genes changing in several cell types."
+      ],
+      "questions": [
+        "Was a formal enrichment of myelination-related GO terms tested in the DEG lists of each cell type, and with what FDR?",
+        "How many of the myelination-related DEGs are shared across cell types, beyond LINGO1?",
+        "Does the M9 enrichment survive adjustment for sex, age and post-mortem interval at the individual level?",
+        "What functional or orthogonal evidence supports a causal role of myelination, as opposed to a secondary response?",
+        "Did you test myelination-related GO terms for enrichment among the DEGs of each cell type (including astrocytes, microglia and OPCs), and how were the six highlighted top DEGs selected?",
+        "Was the CRYAB/QDPR immunohistochemistry replicated and quantified across individuals, and which test supports the multi-cell-type myelination claim, the mixed model or the cell-level Wilcoxon test?"
+      ],
+      "defense": "The 95% cell-type-specificity figure does not contradict the claim. The authors argue that different myelination-related genes are perturbed in different cell types, not that the same genes are shared. The M9 module is a formal pathway enrichment for myelination, but it is limited to oligodendrocytes. In these fragments, the 'most major cell types' statement rests on a curated list of top DEGs, and no cross-cell-type enrichment test appears. Such a test could still be in Fig. 1h, the supplementary tables or the Extended Data, which these fragments do not show. The 'key role' wording is hedged with 'suggesting', yet it still reaches beyond post-mortem associations whose direction the authors call unknown, so that part remains a modest framing issue.",
+      "dropped_citations": 0
+    },
+    {
+      "id": "A2",
+      "number": 2,
+      "statement": "The strongest disease-associated changes arise early in pathology and are cell-type specific, whereas late-stage upregulated genes are shared across cell types and reflect a global stress response.",
+      "kind": "descriptiva",
+      "role": "central",
+      "citation": {
+        "source": "A:1.5",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "The strongest disease-associated changes appeared early in pathological progression and were highly cell-type specific, whereas genes upregulated at late stages were common across cell types and primarily involved in the global stress response.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 132.115966796875,
+            "top": 277.33331298828125,
+            "x1": 544.0736694335938,
+            "bottom": 289.85113525390625
+          },
+          {
+            "x0": 45.35430145263672,
+            "top": 287.83331298828125,
+            "x1": 544.2926025390625,
+            "bottom": 300.3511047363281
+          },
+          {
+            "x0": 45.35430145263672,
+            "top": 298.3333435058594,
+            "x1": 136.33755493164062,
+            "bottom": 310.85113525390625
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "A figure of this claim was recalculated from the folder's data and matches. Open questions remain.",
+      "rationale": "The text states and illustrates (Fig. 2) that early-versus-no-pathology changes are large and cell-type specific (96% in neurons or a single glial type), while late-versus-early upregulated genes are shared across cell types and enriched for protein folding and stress terms. The correction only swaps column labels in Supplementary Table 2. The claim is supported as stated, with caveats: it rests on a small shared gene set, and the interpretation is hedged by the authors themselves.",
+      "evidence": [
+        {
+          "source": "A:3.3",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "Comparison of the early-pathology and no-pathology subgroups revealed that large-scale transcriptional changes occur before indi-viduals develop severe pathological features (Fig. 2b, c).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 45.35440444946289,
+              "top": 643.1605224609375,
+              "x1": 289.109375,
+              "bottom": 655.7062377929688
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 653.6605224609375,
+              "x1": 289.1340026855469,
+              "bottom": 666.2062301635742
+            },
+            {
+              "x0": 36.84111404418945,
+              "top": 664.160530090332,
+              "x1": 238.8993682861328,
+              "bottom": 676.7062301635742
+            }
+          ]
+        },
+        {
+          "source": "A:3.3",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "with nearly all genes (96%) perturbed either in neurons (excitatory and inhibitory) or in a single glial cell type.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 235.00860595703125,
+              "top": 674.660530090332,
+              "x1": 289.04962158203125,
+              "bottom": 687.2062301635742
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 685.160530090332,
+              "x1": 289.0295104980469,
+              "bottom": 697.7062301635742
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 695.660530090332,
+              "x1": 133.98484802246094,
+              "bottom": 708.2062301635742
+            }
+          ]
+        },
+        {
+          "source": "A:3.3",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "Comparison of the late-pathology and early-pathology groups revealed common upregulated genes that were shared across cell types (Fig. 2d),",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 144.4655303955078,
+              "top": 727.1605262756348,
+              "x1": 289.1256103515625,
+              "bottom": 739.706226348877
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 737.6605262756348,
+              "x1": 289.0545654296875,
+              "bottom": 750.206226348877
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 748.1605262756348,
+              "x1": 179.62014770507812,
+              "bottom": 760.706226348877
+            }
+          ]
+        },
+        {
+          "source": "A:3.4",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "Shared upreg-ulated genes are involved in protein folding (for example, HSP90AA1 and HSPA1A), including molecular chaperones (for example, HSPB1 and CRYAB),",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 502.8617248535156,
+              "top": 55.1605224609375,
+              "x1": 552.7560424804688,
+              "bottom": 67.70623779296875
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 65.53961181640625,
+              "x1": 552.7825317382812,
+              "bottom": 78.20623779296875
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 76.039306640625,
+              "x1": 552.7525634765625,
+              "bottom": 88.7059326171875
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 86.53961181640625,
+              "x1": 349.4300537109375,
+              "bottom": 99.20623779296875
+            }
+          ]
+        },
+        {
+          "source": "A:3.35",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "Gene Ontology terms associated with genes upregulated in the late-pathology group that are common to ≥5 cell types (n = 11 genes, hypergeometric test, FDR correction).",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 70.43181610107422,
+              "top": 553.4900360107422,
+              "x1": 280.52154541015625,
+              "bottom": 564.6867370605469
+            },
+            {
+              "x0": 36.85000991821289,
+              "top": 562.8856048583984,
+              "x1": 271.0287170410156,
+              "bottom": 574.1902160644531
+            },
+            {
+              "x0": 36.85002899169922,
+              "top": 572.4970092773438,
+              "x1": 165.30838012695312,
+              "bottom": 583.6937103271484
+            }
+          ]
+        },
+        {
+          "source": "C1:1.6",
+          "location": "supplements/author_correction.pdf, page 1",
+          "file": "supplements/author_correction.pdf",
+          "text": "the column labels ‘early.pathology.mean’ and ‘late. pathology.mean’ were inadvertently reversed under the ‘early-pathology vs late-pathology differential expression’ heading",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 1,
+          "boxes": [
+            {
+              "x0": 116.22836303710938,
+              "top": 307.6221618652344,
+              "x1": 294.8717346191406,
+              "bottom": 320.1678466796875
+            },
+            {
+              "x0": 42.52000045776367,
+              "top": 318.1221008300781,
+              "x1": 294.8871154785156,
+              "bottom": 330.66778564453125
+            },
+            {
+              "x0": 42.51051330566406,
+              "top": 328.62213134765625,
+              "x1": 229.0602264404297,
+              "bottom": 341.1678161621094
+            }
+          ]
+        },
+        {
+          "source": "A:5.8",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "Alternatively, it might reflect a disruption of the base-level func-tioning of the proteostasis network—a",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 317.3888244628906,
+              "top": 600.4843139648438,
+              "x1": 552.755859375,
+              "bottom": 613.030029296875
+            },
+            {
+              "x0": 300.4725341796875,
+              "top": 610.9843139648438,
+              "x1": 441.8740539550781,
+              "bottom": 623.530029296875
+            }
+          ]
+        },
+        {
+          "source": "data/supplementary_table_02.xlsx!Summary_table#fila=1",
+          "location": "data/supplementary_table_02.xlsx!Summary_table, row 1",
+          "file": "data/supplementary_table_02.xlsx",
+          "text": "Table tabs: Ex | Explanation: differential expression analysis for excitatory neurons. | Sample info: Ex cells pooled from 48 individuals (24 no pathology, 15 early, 9 late) (cells total n=34976, pathology n=17878, no-pathology n=17098, early-pathology n=11920, late-pathology n=5958)",
+          "role": "apoya",
+          "status": "exacta",
+          "page": null,
+          "boxes": []
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "The 'global stress response' conclusion rests on only 11 genes shared by at least 5 cell types. The authors themselves give two competing interpretations (adaptive response or proteostasis disruption). Late-pathology groups are small subsets of 24 AD individuals, and the late-versus-early comparison is cross-sectional.",
+          "evidence": [
+            {
+              "source": "A:3.35",
+              "location": "paper.pdf, page 3",
+              "file": "paper.pdf",
+              "text": "common to ≥5 cell types (n = 11 genes, hypergeometric test, FDR correction).",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 3,
+              "boxes": [
+                {
+                  "x0": 136.71484375,
+                  "top": 562.8856048583984,
+                  "x1": 271.0287170410156,
+                  "bottom": 574.1902160644531
+                },
+                {
+                  "x0": 36.85002899169922,
+                  "top": 572.4970092773438,
+                  "x1": 165.30838012695312,
+                  "bottom": 583.6937103271484
+                }
+              ]
+            }
+          ],
+          "status": "incierto",
+          "defense": "The n = 11 is confirmed in the legend, but it refers to the GO enrichment subset; Fig. 2d separately shows how upregulated genes are distributed across cell types, and its values do not appear in these excerpts. The reviewer's claims about the two competing interpretations and the small late-pathology groups are not visible in these excerpts, so they cannot be checked. Whether the 'global stress response' wording overreaches depends on this unseen material, so it remains uncertain."
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The sizes of the early- and late-pathology groups, and the DEG counts per comparison, are shown only in figure panels that are not readable in the text. 'Strongest' is not defined quantitatively (effect size versus number of DEGs).",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "'Strongest' may mean the largest number of DEGs and the cell-type specificity seen in early vs no-pathology, which Fig. 2b and the text support.",
+        "The correction only swaps column labels in Supplementary Table 2 and does not change the reported DEG counts or conclusions.",
+        "'Reflect a global stress response' can be read as a descriptive GO annotation of 11 shared genes, not a mechanistic claim."
+      ],
+      "questions": [
+        "How many individuals are in the early- and late-pathology groups, and how robust are the late-versus-early DEGs to this group size?",
+        "How is 'strongest' defined: by DEG number, effect size or z-score?",
+        "Does the shared stress signature persist after adjusting for post-mortem interval and RNA quality?",
+        "What fraction of late-stage upregulated genes is shared by at least 5 cell types according to Fig. 2d, and how many individuals are in the late-pathology group?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A3",
+      "number": 3,
+      "statement": "Transcriptionally distinct subpopulations associated with AD pathology were identified in the major cell types, marked by regulators of myelination, inflammation and neuron survival.",
+      "kind": "descriptiva",
+      "role": "central",
+      "citation": {
+        "source": "A:1.5",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "Across six major brain cell types, we identified transcriptionally distinct subpopulations, including those associated with pathology and characterized by regulators of myelination, inflammation, and neuron survival.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 251.5267333984375,
+            "top": 256.33331298828125,
+            "x1": 544.26220703125,
+            "bottom": 268.85113525390625
+          },
+          {
+            "x0": 45.35429763793945,
+            "top": 266.833251953125,
+            "x1": 544.4717407226562,
+            "bottom": 279.35107421875
+          },
+          {
+            "x0": 45.35430145263672,
+            "top": 277.33331298828125,
+            "x1": 130.42031860351562,
+            "bottom": 289.85113525390625
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "Text and table evidence verified, with no recalculation from data.",
+      "rationale": "The paper identifies subpopulations significantly overrepresented in AD-pathology donors (Ex4, In0, Ast1, Oli0, Mic1) with markers tied to myelination, inflammation and survival, supported by hypergeometric tests, donor-robustness checks, IHC and overlap with mouse signatures. The claim is descriptive and consistent with the reported results; limitations are minor.",
+      "evidence": [
+        {
+          "source": "A:4.2",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "the cellular subpopulations Ex4, In0, Ast1, and Oli0 were asso-ciated with cells that were isolated from subjects with AD-pathology traits—that",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 58.114036560058594,
+              "top": 537.3250122070312,
+              "x1": 294.80322265625,
+              "bottom": 549.8707275390625
+            },
+            {
+              "x0": 42.52000045776367,
+              "top": 547.8250122070312,
+              "x1": 295.0089416503906,
+              "bottom": 560.3707275390625
+            },
+            {
+              "x0": 42.52000427246094,
+              "top": 558.3250122070312,
+              "x1": 84.69841003417969,
+              "bottom": 570.8707275390625
+            }
+          ]
+        },
+        {
+          "source": "A:4.4",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "AD-pathology-associated Ex4 neurons were marked by LINGO1, RASGEF1B, and SLC26A3,",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 306.14208984375,
+              "top": 55.03955078125,
+              "x1": 558.4223022460938,
+              "bottom": 67.7061767578125
+            },
+            {
+              "x0": 306.1420593261719,
+              "top": 65.53948974609375,
+              "x1": 405.2329406738281,
+              "bottom": 78.2060546875
+            }
+          ]
+        },
+        {
+          "source": "A:4.4",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "Immunohistochemistry confirmed that cell subsets of the oligodendrocyte lineage (oligodendrocytes and oligodendrocyte pre-cursor cells) express high levels of CRYAB or QDPR in the white mat-ter of AD-pathology individuals",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 348.82952880859375,
+              "top": 128.6605224609375,
+              "x1": 558.43408203125,
+              "bottom": 141.20623779296875
+            },
+            {
+              "x0": 306.1422119140625,
+              "top": 139.16046142578125,
+              "x1": 558.4254150390625,
+              "bottom": 151.7061767578125
+            },
+            {
+              "x0": 306.1422424316406,
+              "top": 149.660400390625,
+              "x1": 558.4254150390625,
+              "bottom": 162.2060546875
+            },
+            {
+              "x0": 306.1422119140625,
+              "top": 160.16046142578125,
+              "x1": 422.8390197753906,
+              "bottom": 172.7061767578125
+            }
+          ]
+        },
+        {
+          "source": "A:4.5",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "marker genes of the AD-pathology-associated Mic1 subpopulation, including the MHC-II genes CD74 and HLA-DRB1, significantly overlapped (P ≤ 0.01; one-sided Fisher’s exact test) with mouse disease-associated25",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 484.44744873046875,
+              "top": 317.6604309082031,
+              "x1": 558.4295654296875,
+              "bottom": 330.20611572265625
+            },
+            {
+              "x0": 306.1422119140625,
+              "top": 328.160400390625,
+              "x1": 558.4522094726562,
+              "bottom": 340.7060852050781
+            },
+            {
+              "x0": 306.1422119140625,
+              "top": 338.5395202636719,
+              "x1": 558.427978515625,
+              "bottom": 351.20611572265625
+            },
+            {
+              "x0": 306.1422119140625,
+              "top": 348.4787292480469,
+              "x1": 515.8301391601562,
+              "bottom": 361.70611572265625
+            }
+          ]
+        },
+        {
+          "source": "A:3.10",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "The identified subpopulations were not exclusively enriched with cells from any single individual",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 502.3231201171875,
+              "top": 716.6605377197266,
+              "x1": 552.70263671875,
+              "bottom": 729.2062339782715
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 727.1605262756348,
+              "x1": 552.7703247070312,
+              "bottom": 739.706226348877
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 737.6605262756348,
+              "x1": 338.00732421875,
+              "bottom": 750.206226348877
+            }
+          ]
+        },
+        {
+          "source": "A:4.4",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "The AD-pathology-associated subpopulations In0, Opc1, and Mic1 were marked by genes that have roles in protein folding and stability, neuronal and necrotic death, and T cell activation and immunity,",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 387.3960266113281,
+              "top": 202.16046142578125,
+              "x1": 558.3720092773438,
+              "bottom": 214.7061767578125
+            },
+            {
+              "x0": 306.1422119140625,
+              "top": 212.66046142578125,
+              "x1": 558.4493408203125,
+              "bottom": 225.2061767578125
+            },
+            {
+              "x0": 306.1422119140625,
+              "top": 223.16046142578125,
+              "x1": 558.4093017578125,
+              "bottom": 235.7061767578125
+            },
+            {
+              "x0": 306.1422119140625,
+              "top": 233.660400390625,
+              "x1": 360.03912353515625,
+              "bottom": 246.20611572265625
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "Subpopulation overrepresentation tests treat cells as units, with donors as the true replicates (24 vs 24). The paper reports donor-level checks and a randomization of 3 female and 3 male donors per category, but no explicit mixed-model test of subpopulation-pathology association is stated.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The phrase 'regulators of myelination, inflammation, and neuron survival' is a functional summary of marker genes across several subpopulations, not a claim that every subpopulation has all three functions.",
+        "Overrepresentation of cells from AD-pathology donors is an association with pathology status, not necessarily a disease-induced cell state."
+      ],
+      "questions": [
+        "Were subpopulation-pathology associations tested with donor as a random effect rather than cells as independent units?",
+        "Were the CRYAB, QDPR and MHC-II immunohistochemistry findings quantified or replicated across several donors?"
+      ],
+      "defense": null,
+      "dropped_citations": 1
+    },
+    {
+      "id": "A4",
+      "number": 4,
+      "statement": "Female cells were overrepresented in disease-associated subpopulations, and transcriptional responses differed substantially between sexes, notably in oligodendrocytes.",
+      "kind": "asociativa",
+      "role": "central",
+      "citation": {
+        "source": "A:1.5",
+        "location": "paper.pdf, page 1",
+        "file": "paper.pdf",
+        "text": "Notably, we found that female cells were overrepresented in disease-associated subpopulations, and that transcriptional responses were substantially different between sexes in several cell types, including oligodendrocytes.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 137.9871826171875,
+            "top": 298.3333435058594,
+            "x1": 544.0744018554688,
+            "bottom": 310.85113525390625
+          },
+          {
+            "x0": 45.35430145263672,
+            "top": 308.8333435058594,
+            "x1": 544.3408813476562,
+            "bottom": 321.35113525390625
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "A figure of this claim was recalculated from the folder's data and matches. Open questions remain.",
+      "rationale": "The paper reports female-enriched disease-associated subpopulations (Ex4, Ast1, Oli0, Mic1) and sex-split gene-trait correlations with contrasting oligodendrocyte shifts, so the claim matches what the authors show. The evidence is descriptive and rests on 12 individuals per sex, and the authors acknowledge this and propose both burden and resilience interpretations. I judge the claim verified as stated, with small-sample caveats.",
+      "evidence": [
+        {
+          "source": "A:4.7",
+          "location": "paper.pdf, page 4",
+          "file": "paper.pdf",
+          "text": "AD-pathology-associated cell subpopulations (Ex4, Ast1, Oli0, and Mic1) were enriched with female cells, whereas no-pathology subpop-ulations (Ex6, Ast0, and Oli1) were enriched with male cells.",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 4,
+          "boxes": [
+            {
+              "x0": 306.1422119140625,
+              "top": 580.1601257324219,
+              "x1": 558.4613647460938,
+              "bottom": 592.7058258056641
+            },
+            {
+              "x0": 306.1422424316406,
+              "top": 590.6604461669922,
+              "x1": 558.4254760742188,
+              "bottom": 603.2061462402344
+            },
+            {
+              "x0": 306.1422119140625,
+              "top": 601.1604309082031,
+              "x1": 520.1044921875,
+              "bottom": 613.7061309814453
+            }
+          ]
+        },
+        {
+          "source": "A:5.2",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "In males, increased pathology correlated with a global transcriptional activa-tion in oligodendrocytes, as reflected in positive correlation shifts (median correlations, 0.203 (neurofibrillary tangle burden (NFT)); 0.165 (tangles); 0.108 (amyloid); and 0.101 (plaques))",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 256.1968078613281,
+              "top": 295.98431396484375,
+              "x1": 289.2400817871094,
+              "bottom": 308.5299987792969
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 306.4843444824219,
+              "x1": 289.13360595703125,
+              "bottom": 319.030029296875
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 316.9843444824219,
+              "x1": 289.2045593261719,
+              "bottom": 329.530029296875
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 327.4840393066406,
+              "x1": 289.1544494628906,
+              "bottom": 340.02972412109375
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 337.9843444824219,
+              "x1": 231.15162658691406,
+              "bottom": 350.530029296875
+            }
+          ]
+        },
+        {
+          "source": "A:5.2",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "global shifts in transcription in oligodendrocytes were not observed in females; instead, correlations with pathological traits and with cognition remained centred around zero",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 71.53373718261719,
+              "top": 348.48431396484375,
+              "x1": 289.1431579589844,
+              "bottom": 361.0299987792969
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 358.9843444824219,
+              "x1": 289.13916015625,
+              "bottom": 371.530029296875
+            },
+            {
+              "x0": 36.85040283203125,
+              "top": 369.48431396484375,
+              "x1": 206.8577880859375,
+              "bottom": 382.0299987792969
+            }
+          ]
+        },
+        {
+          "source": "A:5.13",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "(n = 24 female individuals and n = 24 male individuals).",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 193.5992431640625,
+              "top": 224.45904541015625,
+              "x1": 283.0599365234375,
+              "bottom": 235.76361083984375
+            },
+            {
+              "x0": 36.83042907714844,
+              "top": 233.9625244140625,
+              "x1": 136.66534423828125,
+              "bottom": 245.26708984375
+            }
+          ]
+        },
+        {
+          "source": "A:6.2",
+          "location": "paper.pdf, page 6",
+          "file": "paper.pdf",
+          "text": "Alternatively, our findings may be viewed as indicating greater resilience in the female individuals in our study;",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 6,
+          "boxes": [
+            {
+              "x0": 61.687278747558594,
+              "top": 107.66046142578125,
+              "x1": 294.8095703125,
+              "bottom": 120.2061767578125
+            },
+            {
+              "x0": 42.52000045776367,
+              "top": 118.16046142578125,
+              "x1": 216.42076110839844,
+              "bottom": 130.7061767578125
+            }
+          ]
+        },
+        {
+          "source": "A:5.3",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "further single-cell-level analyses of larger sample size and additional experimental follow-up studies will be needed to fully understand the relationship between transcriptional and pathological differences between sexes.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 36.850399017333984,
+              "top": 673.9843292236328,
+              "x1": 289.02691650390625,
+              "bottom": 686.530029296875
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 684.4843292236328,
+              "x1": 289.08013916015625,
+              "bottom": 697.030029296875
+            },
+            {
+              "x0": 36.85039520263672,
+              "top": 694.9843292236328,
+              "x1": 289.1590881347656,
+              "bottom": 707.530029296875
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 705.4843215942383,
+              "x1": 90.34400177001953,
+              "bottom": 718.0300216674805
+            }
+          ]
+        },
+        {
+          "source": "A:7.3",
+          "location": "paper.pdf, page 7",
+          "file": "paper.pdf",
+          "text": "(medians 86.7 (AD-pathology) and 87.1 (no-pathology))",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 7,
+          "boxes": [
+            {
+              "x0": 86.62220001220703,
+              "top": 216.94610595703125,
+              "x1": 259.0879821777344,
+              "bottom": 227.73809814453125
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "The sex differences are described qualitatively as median correlation shifts across about 17,926 genes per cell type, computed from only 12 individuals per sex. The text does not report a formal test of the sex-by-pathology difference in the main body (bootstrap estimates are deferred to Supplementary Table 8). 'Substantially different' therefore rests on descriptive effect sizes with small n.",
+          "evidence": [
+            {
+              "source": "A:5.2",
+              "location": "paper.pdf, page 5",
+              "file": "paper.pdf",
+              "text": "Estimations of median sex differences (bootstrap-estimated) that support these observations are provided in Supplementary Table 8.",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 5,
+              "boxes": [
+                {
+                  "x0": 205.191650390625,
+                  "top": 537.4843139648438,
+                  "x1": 289.2138977050781,
+                  "bottom": 550.030029296875
+                },
+                {
+                  "x0": 36.850399017333984,
+                  "top": 547.9842987060547,
+                  "x1": 289.1214599609375,
+                  "bottom": 560.5299987792969
+                },
+                {
+                  "x0": 36.850399017333984,
+                  "top": 558.4839935302734,
+                  "x1": 179.56167602539062,
+                  "bottom": 571.0296936035156
+                }
+              ]
+            }
+          ],
+          "status": "incierto",
+          "defense": "The reviewer says there is no formal test, but the text states that bootstrap estimates support the sex differences and sit in Supplementary Table 8. These fragments do not show whether those estimates include intervals or exclude zero, so adequacy cannot be judged. The main text does give large descriptive contrasts (for example oligodendrocytes, 0.203 in males versus -0.04 in females). The n=12 per sex point is a reasonable concern, but it is acknowledged and the support is not shown to be inadequate."
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The paper does not state how the 24 pathology individuals divide by sex across early and late pathology. The article does not report whether the sex-split correlations are adjusted for the other covariates, such as age, in each sex. The WMH support comes from a separate MRI cohort rather than the snRNA-seq donors, so it only indirectly bears on the transcriptional claim.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The sex differences are descriptive contrasts of correlation distributions and subcluster enrichments in this sample, not necessarily claimed as formally tested interactions.",
+        "The authors state that the female overrepresentation was not due to dominance by individual donors or to more severe pathology in females, and that results were robust to a randomization of 3 females and 3 males per category.",
+        "The authors themselves flag the need for larger samples and follow-up, and offer both a burden and a resilience reading."
+      ],
+      "questions": [
+        "Can the authors provide formal tests (with P values or CIs) of the sex difference in median correlations per cell type, and state whether they survive multiple-testing correction?",
+        "How are early- and late-pathology individuals distributed across the sexes, and do the sex-split analyses control for this?",
+        "Do the oligodendrocyte sex differences persist after adjusting for age, post-mortem interval and education within each sex?",
+        "Do the bootstrap estimates in Supplementary Table 8 give confidence intervals for the sex differences, and do they exclude zero for oligodendrocytes and neurons, given about 12 individuals per sex?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A5",
+      "number": 5,
+      "statement": "Cell-type-specific DEGs identified by snRNA-seq (1,031 unique) show opposite directionality across cell types (e.g. APOE) that bulk RNA-seq cannot capture.",
+      "kind": "descriptiva",
+      "role": "secundaria",
+      "citation": {
+        "source": "A:2.6",
+        "location": "paper.pdf, page 2",
+        "file": "paper.pdf",
+        "text": "With snRNA-seq, we found that APOE was strongly upregulated in microglia but downregu-lated in astrocytes (FDR-corrected P < 0.01, two-sided Wilcoxon rank-sum test) (Fig. 1g),",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 2,
+        "boxes": [
+          {
+            "x0": 478.5577697753906,
+            "top": 380.6605224609375,
+            "x1": 558.404296875,
+            "bottom": 393.2062072753906
+          },
+          {
+            "x0": 306.14208984375,
+            "top": 391.0395812988281,
+            "x1": 558.4257202148438,
+            "bottom": 403.7061767578125
+          },
+          {
+            "x0": 306.14208984375,
+            "top": 401.53961181640625,
+            "x1": 558.4619140625,
+            "bottom": 414.2062072753906
+          },
+          {
+            "x0": 306.14208984375,
+            "top": 412.1605224609375,
+            "x1": 376.02459716796875,
+            "bottom": 424.7062072753906
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "A figure of this claim was recalculated from the folder's data and matches. Open questions remain.",
+      "rationale": "The paper reports 1,031 unique DEGs and APOE up in microglia and down in astrocytes, with significance from both Wilcoxon and mixed-model tests. The assertion that bulk RNA-seq cannot capture opposite directionality follows logically from tissue averaging. The astrocyte APOE effect is weaker (P=0.05) by the mixed model, which is a minor caveat.",
+      "evidence": [
+        {
+          "source": "A:2.6",
+          "location": "paper.pdf, page 2",
+          "file": "paper.pdf",
+          "text": "With snRNA-seq, we found that APOE was strongly upregulated in microglia but downregu-lated in astrocytes (FDR-corrected P < 0.01, two-sided Wilcoxon rank-sum test) (Fig. 1g),",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 2,
+          "boxes": [
+            {
+              "x0": 478.5577697753906,
+              "top": 380.6605224609375,
+              "x1": 558.404296875,
+              "bottom": 393.2062072753906
+            },
+            {
+              "x0": 306.14208984375,
+              "top": 391.0395812988281,
+              "x1": 558.4257202148438,
+              "bottom": 403.7061767578125
+            },
+            {
+              "x0": 306.14208984375,
+              "top": 401.53961181640625,
+              "x1": 558.4619140625,
+              "bottom": 414.2062072753906
+            },
+            {
+              "x0": 306.14208984375,
+              "top": 412.1605224609375,
+              "x1": 376.02459716796875,
+              "bottom": 424.7062072753906
+            }
+          ]
+        },
+        {
+          "source": "A:2.5",
+          "location": "paper.pdf, page 2",
+          "file": "paper.pdf",
+          "text": "identified 1,031 unique differentially expressed genes (DEGs) that implicated all major cell types (Fig. 1a, b, Supplementary Table 2).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 2,
+          "boxes": [
+            {
+              "x0": 322.797607421875,
+              "top": 118.1605224609375,
+              "x1": 558.4412841796875,
+              "bottom": 130.70623779296875
+            },
+            {
+              "x0": 306.1420593261719,
+              "top": 128.6605224609375,
+              "x1": 558.386962890625,
+              "bottom": 141.20623779296875
+            }
+          ]
+        },
+        {
+          "source": "A:2.6",
+          "location": "paper.pdf, page 2",
+          "file": "paper.pdf",
+          "text": "Bulk RNA-seq data also cannot capture DEGs with opposite directionality in different cell types.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 2,
+          "boxes": [
+            {
+              "x0": 374.75115966796875,
+              "top": 370.1604919433594,
+              "x1": 558.516357421875,
+              "bottom": 382.7061767578125
+            },
+            {
+              "x0": 306.14208984375,
+              "top": 380.6605224609375,
+              "x1": 476.3665466308594,
+              "bottom": 393.2062072753906
+            }
+          ]
+        },
+        {
+          "source": "A:2.40",
+          "location": "paper.pdf, page 2",
+          "file": "paper.pdf",
+          "text": "z-score, Poisson mixed model; ***P = 0.001, *P = 0.05, corresponding P value calculated from two-sided, standard normal distribution).",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 2,
+          "boxes": [
+            {
+              "x0": 42.52009963989258,
+              "top": 611.429443359375,
+              "x1": 282.32623291015625,
+              "bottom": 623.9624481201172
+            },
+            {
+              "x0": 42.52000045776367,
+              "top": 621.3693237304688,
+              "x1": 263.8462829589844,
+              "bottom": 632.6739349365234
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "The text attributes the APOE result to an FDR-corrected P<0.01 Wilcoxon test, while the Fig. 1g legend reports P=0.001 for one cell type and P=0.05 for the other from the Poisson mixed model. The astrocyte effect is therefore only modestly significant (P=0.05) by the model that accounts for individual of origin.",
+          "evidence": [
+            {
+              "source": "A:2.40",
+              "location": "paper.pdf, page 2",
+              "file": "paper.pdf",
+              "text": "z-score, Poisson mixed model; ***P = 0.001, *P = 0.05, corresponding P value calculated from two-sided, standard normal distribution).",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 2,
+              "boxes": [
+                {
+                  "x0": 42.52009963989258,
+                  "top": 611.429443359375,
+                  "x1": 282.32623291015625,
+                  "bottom": 623.9624481201172
+                },
+                {
+                  "x0": 42.52000045776367,
+                  "top": 621.3693237304688,
+                  "x1": 263.8462829589844,
+                  "bottom": 632.6739349365234
+                }
+              ]
+            }
+          ],
+          "status": "incierto",
+          "defense": "The Fig. 1g legend does report P=0.05 for one of the two cell types from the mixed model, so the astrocyte effect is modest. However, the finding assumes the text attributes the APOE result to the Wilcoxon test alone. The Fig. 1b legend shows DEGs must also pass the mixed-model FDR<0.05, so the two reports are not in conflict. The core claim, opposite directionality across cell types, is not weakened by this. What remains is that the modest significance for astrocytes is worth stating clearly. The fragments do not show the exact text sentence on APOE, so I cannot fully confirm how it is attributed."
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The bulk RNA-seq APOE result is not shown, so the claim that bulk data fail to capture the opposite directionality is not verified directly for APOE. The Supplementary Table 2 values needed to check the APOE statistics were not available for inspection here.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The statement that bulk RNA-seq cannot capture opposite directionality is a logical property of tissue-level averaging, not an empirical result, so it is not expected to be tested directly.",
+        "The Fig. 1g significance thresholds (P=0.001 and P=0.05) are Poisson mixed-model values, while the text cites FDR<0.01 for the Wilcoxon test; these are probably different tests reported together."
+      ],
+      "questions": [
+        "What are the exact FDR and mixed-model P values for APOE in astrocytes and microglia in Supplementary Table 2?",
+        "What is the APOE direction and significance in the bulk RNA-seq analysis (n=484)?",
+        "Is the APOE astrocyte result at P=0.05 in Fig. 1g also below the mixed-model FDR<0.05 threshold used to define DEGs, and which test does the main-text P<0.01 refer to?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A6",
+      "number": 6,
+      "statement": "Gene-trait correlation modules link microglial and neuronal responses to AD and cognition genetic risk.",
+      "kind": "asociativa",
+      "role": "secundaria",
+      "citation": {
+        "source": "A:3.8",
+        "location": "paper.pdf, page 3",
+        "file": "paper.pdf",
+        "text": "These observations provide a link between genetic risk factors and the microglial and neuronal transcriptional responses to pathology, which may partially explain some of the risk conferred by genetic variants.",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 3,
+        "boxes": [
+          {
+            "x0": 481.5418701171875,
+            "top": 622.1605224609375,
+            "x1": 552.8424682617188,
+            "bottom": 634.7062377929688
+          },
+          {
+            "x0": 300.4725036621094,
+            "top": 632.6605224609375,
+            "x1": 552.7033081054688,
+            "bottom": 645.2062377929688
+          },
+          {
+            "x0": 300.4725036621094,
+            "top": 643.1605224609375,
+            "x1": 552.970947265625,
+            "bottom": 655.7062225341797
+          },
+          {
+            "x0": 300.4725036621094,
+            "top": 653.6605224609375,
+            "x1": 496.0321044921875,
+            "bottom": 666.2062301635742
+          }
+        ]
+      },
+      "verdict": "verificada",
+      "verdict_label": "Verified",
+      "confidence": "baja",
+      "confidence_label": "Low",
+      "confidence_reason": "Text and table evidence verified, with no recalculation from data. Open questions remain.",
+      "rationale": "The text and Extended Data Fig. 6g support that M6/M7 (microglia, positively correlated with pathology) overlap AD GWAS genes and M3 (neuronal, negatively correlated) overlaps cognition genes. The claim is hedged and describes an enrichment, which the figure confirms; the evidence is modest, with few risk genes and manually curated modules.",
+      "evidence": [
+        {
+          "source": "A:3.8",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "M6 and M7 overlapped with genes that are AD risk factors, including APOE, TREM2, MEF2C, PICALM, and the major histocompatibility complex (MHC) class II genes HLA-DRB1 and HLA-DRB5;",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 463.5008850097656,
+              "top": 548.6605529785156,
+              "x1": 552.6578979492188,
+              "bottom": 561.2062530517578
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 559.0396270751953,
+              "x1": 552.7660522460938,
+              "bottom": 571.7062377929688
+            },
+            {
+              "x0": 300.47247314453125,
+              "top": 569.5396270751953,
+              "x1": 552.7154541015625,
+              "bottom": 582.2062377929688
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 580.0396423339844,
+              "x1": 425.6274719238281,
+              "bottom": 592.7062530517578
+            }
+          ]
+        },
+        {
+          "source": "A:3.8",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "M3 overlapped with genes that are associated with cognition39 and the expression of which is negatively correlated with pathology in neurons",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 300.4725036621094,
+              "top": 600.4788360595703,
+              "x1": 552.7535400390625,
+              "bottom": 613.7062377929688
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 611.6605224609375,
+              "x1": 552.8363647460938,
+              "bottom": 624.2062377929688
+            }
+          ]
+        },
+        {
+          "source": "A:15.19",
+          "location": "paper.pdf, page 15",
+          "file": "paper.pdf",
+          "text": "The P values have been adjusted for multiple hypothesis testing; −log10(Bonferroni-corrected P values) are shown.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 15,
+          "boxes": [
+            {
+              "x0": 354.9088439941406,
+              "top": 680.4950180053711,
+              "x1": 542.7379760742188,
+              "bottom": 691.7996139526367
+            },
+            {
+              "x0": 300.79034423828125,
+              "top": 689.9561309814453,
+              "x1": 495.6545715332031,
+              "bottom": 701.6093292236328
+            }
+          ]
+        },
+        {
+          "source": "A:15.19",
+          "location": "paper.pdf, page 15",
+          "file": "paper.pdf",
+          "text": "AD GWAS-risk genes (top; n = 28 genes), as well as genes associated with general cognitive function (bottom; n = 709 genes).",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 15,
+          "boxes": [
+            {
+              "x0": 428.8950500488281,
+              "top": 661.4880218505859,
+              "x1": 544.4285278320312,
+              "bottom": 672.7926177978516
+            },
+            {
+              "x0": 300.79034423828125,
+              "top": 671.0994186401367,
+              "x1": 552.7088623046875,
+              "bottom": 682.2961196899414
+            },
+            {
+              "x0": 300.79034423828125,
+              "top": 680.4950180053711,
+              "x1": 353.0496520996094,
+              "bottom": 691.7996139526367
+            }
+          ]
+        },
+        {
+          "source": "A:3.8",
+          "location": "paper.pdf, page 3",
+          "file": "paper.pdf",
+          "text": "which may partially explain some of the risk conferred by genetic variants.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 3,
+          "boxes": [
+            {
+              "x0": 479.82733154296875,
+              "top": 643.1605224609375,
+              "x1": 552.970947265625,
+              "bottom": 655.7062225341797
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 653.6605224609375,
+              "x1": 496.0321044921875,
+              "bottom": 666.2062301635742
+            }
+          ]
+        }
+      ],
+      "recalculations": [],
+      "findings": [
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "The evidence is a gene-set overlap with small numbers: the figure shows only M6 and M7 overlapping AD risk genes and only M3 overlapping cognition genes, with -log10(adjusted P) of roughly 2.0 to 2.4. This supports an enrichment, not a mechanistic link between genetic risk and cell-type responses. Wording is mostly hedged.",
+          "evidence": [
+            {
+              "source": "A:15.19",
+              "location": "paper.pdf, page 15",
+              "file": "paper.pdf",
+              "text": "AD GWAS-risk genes (top; n = 28 genes), as well as genes associated with general cognitive function (bottom; n = 709 genes).",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 15,
+              "boxes": [
+                {
+                  "x0": 428.8950500488281,
+                  "top": 661.4880218505859,
+                  "x1": 544.4285278320312,
+                  "bottom": 672.7926177978516
+                },
+                {
+                  "x0": 300.79034423828125,
+                  "top": 671.0994186401367,
+                  "x1": 552.7088623046875,
+                  "bottom": 682.2961196899414
+                },
+                {
+                  "x0": 300.79034423828125,
+                  "top": 680.4950180053711,
+                  "x1": 353.0496520996094,
+                  "bottom": 691.7996139526367
+                }
+              ]
+            }
+          ],
+          "status": "incierto",
+          "defense": "The legend describes an overlap test with Bonferroni-corrected P values, which matches the reviewer's description of an enrichment. The reviewer's point that this is enrichment, not mechanism, is a reasonable reading, but 'link' is not clearly a mechanistic claim. The fragments do not show the exact figure values or the full claim text, so the reviewer's wording concern cannot be settled. The enrichment itself appears to be supported as described."
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The number of overlapping genes per module and the exact adjusted P values are not stated in the main text. The genetic-risk module (M3) is large (1,472 genes), so overlap with 709 cognition genes is hard to judge without the expected overlap. The module definition (image segmentation plus manual curation) is subjective.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The claim is hedged ('provide a link', 'may partially explain'), so it can be read as a statement of enrichment overlap rather than mechanism.",
+        "Bonferroni-adjusted values are reported, so the modest -log10(P) values of about 2 to 2.4 may still be significant after correction."
+      ],
+      "questions": [
+        "How many genes overlap in each module-GWAS comparison, and what are the exact adjusted P values?",
+        "How sensitive are the overlaps to the manual curation of SOM territories?",
+        "Does the main text describe the module–risk gene overlap strictly as enrichment, or does it imply a mechanistic connection between genetic risk and cell-type responses?"
+      ],
+      "defense": null,
+      "dropped_citations": 0
+    },
+    {
+      "id": "A7",
+      "number": 7,
+      "statement": "White-matter hyperintensity volume is associated with lower cognition in females but not males, consistent with reduced oligodendrocyte transcriptional response in females.",
+      "kind": "asociativa",
+      "role": "secundaria",
+      "citation": {
+        "source": "A:5.3",
+        "location": "paper.pdf, page 5",
+        "file": "paper.pdf",
+        "text": "We found a significant association between the volume of white-matter lesions and lower cognition (cogn_global_lv) in female subjects, but not in males (Extended Data Fig. 10d, e).",
+        "role": "afirmacion",
+        "status": "exacta",
+        "page": 5,
+        "boxes": [
+          {
+            "x0": 119.79667663574219,
+            "top": 600.4843139648438,
+            "x1": 289.1306457519531,
+            "bottom": 613.030029296875
+          },
+          {
+            "x0": 36.84109878540039,
+            "top": 610.9843444824219,
+            "x1": 289.1363830566406,
+            "bottom": 623.5300445556641
+          },
+          {
+            "x0": 36.850399017333984,
+            "top": 621.4843139648438,
+            "x1": 265.5639343261719,
+            "bottom": 634.030029296875
+          }
+        ]
+      },
+      "verdict": "no_evaluable",
+      "verdict_label": "Cannot be assessed",
+      "confidence": "media",
+      "confidence_label": "Medium",
+      "confidence_reason": "The quoted figures agree with each other, but none was recalculated from data.",
+      "rationale": "The female association (Wilcoxon p = 1e-08, bootstrap CI excluding zero) is reported, but the male null (p = 0.11, small n) does not show a sex difference without an interaction test. The oligodendrocyte interpretation comes from different participants and is only suggestive, so the combined claim is not fully testable from the folder.",
+      "evidence": [
+        {
+          "source": "A:5.3",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "We found a significant association between the volume of white-matter lesions and lower cognition (cogn_global_lv) in female subjects, but not in males (Extended Data Fig. 10d, e).",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 119.79667663574219,
+              "top": 600.4843139648438,
+              "x1": 289.1306457519531,
+              "bottom": 613.030029296875
+            },
+            {
+              "x0": 36.84109878540039,
+              "top": 610.9843444824219,
+              "x1": 289.1363830566406,
+              "bottom": 623.5300445556641
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 621.4843139648438,
+              "x1": 265.5639343261719,
+              "bottom": 634.030029296875
+            }
+          ]
+        },
+        {
+          "source": "A:20.3",
+          "location": "paper.pdf, page 20",
+          "file": "paper.pdf",
+          "text": "high-cognition (n = 252 female and n = 63 male individuals) and low-cognition (n = 147 female and n = 43 male individuals) groups.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 20,
+          "boxes": [
+            {
+              "x0": 395.0069274902344,
+              "top": 497.6756591796875,
+              "x1": 540.6693725585938,
+              "bottom": 508.9802551269531
+            },
+            {
+              "x0": 306.45166015625,
+              "top": 507.1791687011719,
+              "x1": 542.2987060546875,
+              "bottom": 518.4837646484375
+            },
+            {
+              "x0": 306.4433288574219,
+              "top": 516.7905578613281,
+              "x1": 374.1132507324219,
+              "bottom": 527.9872741699219
+            }
+          ]
+        },
+        {
+          "source": "A:20.3",
+          "location": "paper.pdf, page 20",
+          "file": "paper.pdf",
+          "text": "The positive effect-size points and confidence interval estimates do not overlap the zero line in the female group, which provides statistical evidence of an increment in WMH (wmh.icv) in the low-cognition group",
+          "role": "apoya",
+          "status": "exacta",
+          "page": 20,
+          "boxes": [
+            {
+              "x0": 396.2196960449219,
+              "top": 611.7508392333984,
+              "x1": 550.3001708984375,
+              "bottom": 622.9475402832031
+            },
+            {
+              "x0": 306.4642639160156,
+              "top": 621.2543334960938,
+              "x1": 551.2471313476562,
+              "bottom": 632.4510345458984
+            },
+            {
+              "x0": 306.4642639160156,
+              "top": 630.7578582763672,
+              "x1": 546.3435668945312,
+              "bottom": 641.9545593261719
+            },
+            {
+              "x0": 306.4642639160156,
+              "top": 640.2613525390625,
+              "x1": 375.993408203125,
+              "bottom": 651.4580535888672
+            }
+          ]
+        },
+        {
+          "source": "A:9.7",
+          "location": "paper.pdf, page 9",
+          "file": "paper.pdf",
+          "text": "(resampling n = 40 observations per group 1,000 times)",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 9,
+          "boxes": [
+            {
+              "x0": 513.8695678710938,
+              "top": 283.4461364746094,
+              "x1": 552.837646484375,
+              "bottom": 294.2381286621094
+            },
+            {
+              "x0": 300.4725036621094,
+              "top": 292.8421325683594,
+              "x1": 436.090087890625,
+              "bottom": 303.7381286621094
+            }
+          ]
+        },
+        {
+          "source": "A:5.3",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "These observations are consistent with a scenario of reduced transcriptional response, particularly in oligodendrocytes, in females with AD pathol-ogy.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 267.2422180175781,
+              "top": 621.4843139648438,
+              "x1": 289.0188903808594,
+              "bottom": 634.030029296875
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 631.9843139648438,
+              "x1": 289.1595764160156,
+              "bottom": 644.530029296875
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 642.4843139648438,
+              "x1": 289.133544921875,
+              "bottom": 655.030029296875
+            },
+            {
+              "x0": 36.85040283203125,
+              "top": 652.9843139648438,
+              "x1": 51.662322998046875,
+              "bottom": 665.5300216674805
+            }
+          ]
+        },
+        {
+          "source": "A:5.3",
+          "location": "paper.pdf, page 5",
+          "file": "paper.pdf",
+          "text": "further single-cell-level analyses of larger sample size and additional experimental follow-up studies will be needed to fully understand the relationship between transcriptional and pathological differences between sexes.",
+          "role": "contexto",
+          "status": "exacta",
+          "page": 5,
+          "boxes": [
+            {
+              "x0": 36.850399017333984,
+              "top": 673.9843292236328,
+              "x1": 289.02691650390625,
+              "bottom": 686.530029296875
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 684.4843292236328,
+              "x1": 289.08013916015625,
+              "bottom": 697.030029296875
+            },
+            {
+              "x0": 36.85039520263672,
+              "top": 694.9843292236328,
+              "x1": 289.1590881347656,
+              "bottom": 707.530029296875
+            },
+            {
+              "x0": 36.850399017333984,
+              "top": 705.4843215942383,
+              "x1": 90.34400177001953,
+              "bottom": 718.0300216674805
+            }
+          ]
+        }
+      ],
+      "recalculations": [
+        {
+          "description": "Female sample: low- plus high-cognition groups equal reported total",
+          "expression": "252+147",
+          "computed": 399.0,
+          "reported": "399",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:20.2",
+              "location": "paper.pdf, page 20",
+              "file": "paper.pdf",
+              "text": "for female (n = 399) and male",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 20,
+              "boxes": [
+                {
+                  "x0": 177.15435791015625,
+                  "top": 658.6541595458984,
+                  "x1": 278.35040283203125,
+                  "bottom": 669.9587631225586
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        },
+        {
+          "description": "Male sample: low- plus high-cognition groups equal reported total",
+          "expression": "63+43",
+          "computed": 106.0,
+          "reported": "106",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:20.3",
+              "location": "paper.pdf, page 20",
+              "file": "paper.pdf",
+              "text": "(n = 106) individuals and high-cognition (n = 252 female and n = 63 male individuals)",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 20,
+              "boxes": [
+                {
+                  "x0": 306.4599914550781,
+                  "top": 497.6756591796875,
+                  "x1": 540.6693725585938,
+                  "bottom": 508.9802551269531
+                },
+                {
+                  "x0": 306.45166015625,
+                  "top": 507.28704833984375,
+                  "x1": 365.32275390625,
+                  "bottom": 518.4837646484375
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        },
+        {
+          "description": "Total WMH sample",
+          "expression": "399+106",
+          "computed": 505.0,
+          "reported": "505",
+          "matches": true,
+          "inputs": [
+            {
+              "source": "A:5.3",
+              "location": "paper.pdf, page 5",
+              "file": "paper.pdf",
+              "text": "MRI data from 505 individuals in the ROSMAP cohorts.",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 5,
+              "boxes": [
+                {
+                  "x0": 171.32135009765625,
+                  "top": 589.9843139648438,
+                  "x1": 289.1771545410156,
+                  "bottom": 602.530029296875
+                },
+                {
+                  "x0": 36.85040283203125,
+                  "top": 600.4843139648438,
+                  "x1": 118.11224365234375,
+                  "bottom": 613.030029296875
+                }
+              ]
+            }
+          ],
+          "review": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "findings": [
+        {
+          "category": "problema_documentado",
+          "severity": "menor",
+          "description": "The claim that WMH is associated with lower cognition in females 'but not in males' rests on separate within-sex tests, one significant and one not. No formal sex-by-cognition interaction test is shown, so the absence of an association in males and the sex difference are not demonstrated.",
+          "evidence": [
+            {
+              "source": "A:20.3",
+              "location": "paper.pdf, page 20",
+              "file": "paper.pdf",
+              "text": "(n = 106) individuals and high-cognition (n = 252 female and n = 63 male individuals) and low-cognition (n = 147 female and n = 43 male individuals) groups.",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 20,
+              "boxes": [
+                {
+                  "x0": 306.4599914550781,
+                  "top": 497.6756591796875,
+                  "x1": 540.6693725585938,
+                  "bottom": 508.9802551269531
+                },
+                {
+                  "x0": 306.45166015625,
+                  "top": 507.1791687011719,
+                  "x1": 542.2987060546875,
+                  "bottom": 518.4837646484375
+                },
+                {
+                  "x0": 306.4433288574219,
+                  "top": 516.7905578613281,
+                  "x1": 374.1132507324219,
+                  "bottom": 527.9872741699219
+                }
+              ]
+            },
+            {
+              "source": "A:20.3",
+              "location": "paper.pdf, page 20",
+              "file": "paper.pdf",
+              "text": "which provides statistical evidence of an increment in WMH (wmh.icv) in the low-cognition group relative to the high-cognition group in females but not in males.",
+              "role": "contexto",
+              "status": "exacta",
+              "page": 20,
+              "boxes": [
+                {
+                  "x0": 530.6217041015625,
+                  "top": 621.2543334960938,
+                  "x1": 551.2471313476562,
+                  "bottom": 632.4510345458984
+                },
+                {
+                  "x0": 306.4642639160156,
+                  "top": 630.7578582763672,
+                  "x1": 546.3435668945312,
+                  "bottom": 641.9545593261719
+                },
+                {
+                  "x0": 306.4642639160156,
+                  "top": 640.2613525390625,
+                  "x1": 547.4532470703125,
+                  "bottom": 651.4580535888672
+                },
+                {
+                  "x0": 306.4642639160156,
+                  "top": 649.7648620605469,
+                  "x1": 349.815185546875,
+                  "bottom": 660.9615631103516
+                }
+              ]
+            },
+            {
+              "source": "A:5.3",
+              "location": "paper.pdf, page 5",
+              "file": "paper.pdf",
+              "text": "further single-cell-level analyses of larger sample size and additional experimental follow-up studies will be needed to fully understand the relationship between transcriptional and pathological differences between sexes.",
+              "role": "contradice",
+              "status": "exacta",
+              "page": 5,
+              "boxes": [
+                {
+                  "x0": 36.850399017333984,
+                  "top": 673.9843292236328,
+                  "x1": 289.02691650390625,
+                  "bottom": 686.530029296875
+                },
+                {
+                  "x0": 36.850399017333984,
+                  "top": 684.4843292236328,
+                  "x1": 289.08013916015625,
+                  "bottom": 697.030029296875
+                },
+                {
+                  "x0": 36.85039520263672,
+                  "top": 694.9843292236328,
+                  "x1": 289.1590881347656,
+                  "bottom": 707.530029296875
+                },
+                {
+                  "x0": 36.850399017333984,
+                  "top": 705.4843215942383,
+                  "x1": 90.34400177001953,
+                  "bottom": 718.0300216674805
+                }
+              ]
+            }
+          ],
+          "status": "confirmado",
+          "defense": null
+        },
+        {
+          "category": "informacion_faltante",
+          "severity": "menor",
+          "description": "The bootstrap resamples only n = 40 observations per group, not the full groups, so the CIs reflect that choice. No adjustment for age, intracranial volume beyond normalization, or dementia status is reported, and the WMH-cognition sex difference is not tested formally. Cognition is dichotomized at z = 0.",
+          "evidence": [],
+          "status": "sin_revisar",
+          "defense": null
+        }
+      ],
+      "alternative_readings": [
+        "The females-versus-males contrast may reflect the much smaller male group (106 vs 399) and lower power, not absence of an association; the authors word it as significant in one sex and not in the other.",
+        "The WMH link to oligodendrocyte response is presented only as 'consistent with', which is a hedged interpretation, not a claim of demonstrated mechanism."
+      ],
+      "questions": [
+        "Was a sex-by-cognition interaction on WMH tested, and what was the result?",
+        "Were the Wilcoxon and bootstrap analyses adjusted for age, education or dementia status?",
+        "Why were 40 observations per group resampled in the bootstrap, and how do CIs change with full group sizes?",
+        "Do any of the 48 snRNA-seq donors have MRI data, allowing a direct link between WMH and oligodendrocyte response?"
+      ],
+      "defense": "The equal-n bootstrap (40 per group) partly offsets the power argument, and the oligodendrocyte link is already hedged as 'consistent with', so those parts of the finding are weaker than stated. The specific p-values cited (1e-08 vs 0.11) do not appear in these fragments. The core point still stands: the 'not in males' conclusion rests on separate within-sex tests, a significant one and a non-significant one, with no sex-by-cognition interaction test shown. That is a wording and reporting overreach in a secondary analysis.",
+      "dropped_citations": 0
+    }
+  ],
+  "data_checks": [
+    {
+      "claim": 5,
+      "goal": "Recount the unique DEGs across cell types that pass both models (reported 1,031).",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "1,031",
+      "reported_citation": {
+        "source": "A:2.5",
+        "location": "paper.pdf, page 2",
+        "file": "paper.pdf",
+        "text": "identified 1,031 unique differentially expressed genes (DEGs)",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 2,
+        "boxes": [
+          {
+            "x0": 322.797607421875,
+            "top": 118.1605224609375,
+            "x1": 558.4412841796875,
+            "bottom": 130.70623779296875
+          }
+        ]
+      },
+      "computed": "1031",
+      "code": "import json\nimport pandas as pd\ns=set()\nfor h in ['Ex','In','Ast','Oli','Opc','Mic']:\n    d=tabla('data/supplementary_table_02.xlsx!'+h)\n    m=d['DEGs.Ind.Mix.models'].astype(str).str.lower().isin(['true','1','1.0'])\n    s|=set(d.loc[m,'col_1'])\nprint(json.dumps({'valor':len(s)}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    },
+    {
+      "claim": 5,
+      "goal": "Recompute the fraction of excitatory-neuron DEGs that are downregulated (reported 75%).",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "75%",
+      "reported_citation": {
+        "source": "A:2.5",
+        "location": "paper.pdf, page 2",
+        "file": "paper.pdf",
+        "text": "repression—75% of DEGs in excitatory and 95% in inhibitory neurons were downregulated—",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 2,
+        "boxes": [
+          {
+            "x0": 450.3852844238281,
+            "top": 139.1605224609375,
+            "x1": 558.4639892578125,
+            "bottom": 151.70623779296875
+          },
+          {
+            "x0": 306.14208984375,
+            "top": 149.6602783203125,
+            "x1": 558.35498046875,
+            "bottom": 162.20599365234375
+          }
+        ]
+      },
+      "computed": "74.7",
+      "code": "import json\nimport pandas as pd\nd=tabla('data/supplementary_table_02.xlsx!Ex')\nm=d['DEGs.Ind.Mix.models'].astype(str).str.lower().isin(['true','1','1.0'])\nx=d[m]\nprint(json.dumps({'valor':round(100*float((x['MixedModel.z']<0).mean()),1)}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    },
+    {
+      "claim": 5,
+      "goal": "Recompute the fraction of inhibitory-neuron DEGs that are downregulated (reported 95%).",
+      "status": "discrepancia",
+      "status_label": "Does not match",
+      "reported": "95%",
+      "reported_citation": {
+        "source": "A:2.5",
+        "location": "paper.pdf, page 2",
+        "file": "paper.pdf",
+        "text": "repression—75% of DEGs in excitatory and 95% in inhibitory neurons were downregulated—",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 2,
+        "boxes": [
+          {
+            "x0": 450.3852844238281,
+            "top": 139.1605224609375,
+            "x1": 558.4639892578125,
+            "bottom": 151.70623779296875
+          },
+          {
+            "x0": 306.14208984375,
+            "top": 149.6602783203125,
+            "x1": 558.35498046875,
+            "bottom": 162.20599365234375
+          }
+        ]
+      },
+      "computed": "94.4",
+      "code": "import json\nimport pandas as pd\nd=tabla('data/supplementary_table_02.xlsx!In')\nm=d['DEGs.Ind.Mix.models'].astype(str).str.lower().isin(['true','1','1.0'])\nx=d[m]\nprint(json.dumps({'valor':round(100*float((x['MixedModel.z']<0).mean()),1)}))",
+      "error": null,
+      "note": "The difference is smaller than one unit of the last published digit: it may come from rounding or from a slightly different version of the data.",
+      "review": "descartado",
+      "defense": "The recalculated 94.4% versus the reported 95% is a sub-one-point discrepancy. It is plausibly explained by rounding conventions or a slightly different DEG definition or direction metric. Nothing in it weakens the qualitative claim that inhibitory-neuron DEGs are overwhelmingly downregulated. The finding does not bear on the core of claim 5, which concerns opposite directionality of APOE across cell types, so the claim stands as verified with respect to this finding.",
+      "severity": null
+    },
+    {
+      "claim": 4,
+      "goal": "Check the balance of sexes among the 48 individuals (reported 12 each).",
+      "status": "discrepancia",
+      "status_label": "Does not match",
+      "reported": "12",
+      "reported_citation": {
+        "source": "A:7.3",
+        "location": "paper.pdf, page 7",
+        "file": "paper.pdf",
+        "text": "Individuals were balanced between sexes (12 each),",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 7,
+        "boxes": [
+          {
+            "x0": 115.3406982421875,
+            "top": 207.4461669921875,
+            "x1": 275.6351623535156,
+            "bottom": 218.2381591796875
+          }
+        ]
+      },
+      "computed": "24",
+      "code": "import json\nd=tabla('data/supplementary_table_03.xlsx!TableT3_Toupdate')\nprint(json.dumps({'valor':int((d['msex']=='female').sum())}))",
+      "error": null,
+      "note": null,
+      "review": "descartado",
+      "defense": "The paper describes two groups of 24 individuals (24 + 24 = 48) and says they are balanced by sex at '12 each'. Read in context, that means 12 males and 12 females per group, so the cohort has 2 × 12 = 24 females, which matches the reviewer's count exactly. The recalculation confirms the reported design rather than revealing a discrepancy. It also has no bearing on the claim about female overrepresentation among disease-associated cells.",
+      "severity": null
+    },
+    {
+      "claim": 2,
+      "goal": "Check the number of late-pathology individuals (the DEG table reports 9 late-pathology).",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "9",
+      "reported_citation": {
+        "source": "data/supplementary_table_02.xlsx!Summary_table#fila=1",
+        "location": "data/supplementary_table_02.xlsx!Summary_table, row 1",
+        "file": "data/supplementary_table_02.xlsx",
+        "text": "Table tabs: Ex | Explanation: differential expression analysis for excitatory neurons. | Sample info: Ex cells pooled from 48 individuals (24 no pathology, 15 early, 9 late) (cells total n=34976, pathology n=17878, no-pathology n=17098, early-pathology n=11920, late-pathology n=5958)",
+        "role": "contexto",
+        "status": "exacta",
+        "page": null,
+        "boxes": []
+      },
+      "computed": "9",
+      "code": "import json\nd=tabla('data/supplementary_table_03.xlsx!TableT3_Toupdate')\nprint(json.dumps({'valor':int((d['pathology.group']=='late-pathology').sum())}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    },
+    {
+      "claim": 4,
+      "goal": "Check the median age at death of the AD-pathology group (reported 86.7), treating '90+' as 90.",
+      "status": "verificado",
+      "status_label": "Verified",
+      "reported": "86.7",
+      "reported_citation": {
+        "source": "A:7.3",
+        "location": "paper.pdf, page 7",
+        "file": "paper.pdf",
+        "text": "(medians 86.7 (AD-pathology) and 87.1 (no-pathology))",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 7,
+        "boxes": [
+          {
+            "x0": 86.62220001220703,
+            "top": 216.94610595703125,
+            "x1": 259.0879821777344,
+            "bottom": 227.73809814453125
+          }
+        ]
+      },
+      "computed": "86.7",
+      "code": "import json\nimport pandas as pd\nd=tabla('data/supplementary_table_01.xlsx!S1')\na=pd.to_numeric(d['age_death'].astype(str).str.replace('90+','90',regex=False),errors='coerce')\nm=d['pathologic diagnosis of AD']=='YES'\nprint(json.dumps({'valor':round(float(a[m].median()),1)}))",
+      "error": null,
+      "note": null,
+      "review": "sin_revisar",
+      "defense": null,
+      "severity": null
+    }
+  ],
+  "not_checkable": [
+    "Raw snRNA-seq counts are restricted (Synapse) and no code is provided, so clustering, subpopulation enrichment (claim 3), sex-split correlation shifts (claim 4) and the 80,660/75,060/70,634 cell counts cannot be recomputed.",
+    "The white-matter hyperintensity MRI data (claim 7) are not in the folder, so the association with cognition cannot be checked.",
+    "The SOM gene-trait modules (claim 6) need the per-cell correlation matrices, which are not available; only module gene lists are provided.",
+    "Myelination perturbation across cell types (claim 1) rests on literature interpretation, so it cannot be verified numerically."
+  ],
+  "stat_checks": [],
+  "reporting": [
+    {
+      "category": "informacion_faltante",
+      "topic": "Cell counts",
+      "description": "The text gives 80,660 nuclei initially, 75,060 after QC and 70,634 after doublet and low-quality removal. The 20 pre-clusters exclude two low-quality ones (360 and 791 cells). The step-by-step accounting of which nuclei enter each analysis is incomplete.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Sample size and power",
+      "description": "There was no power calculation; n=24 per group (12 per sex per group) gives modest power for sex-stratified and stage-stratified analyses. The early and late pathology subgroup sizes are not given in the text.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Replication and validation",
+      "description": "IHC experiments for CRYAB, QDPR and MHC-II were each performed once. RNAscope used 4 vs 4 individuals and RT-qPCR 8 vs 8; one of six qPCR genes was not significant. No independent replication cohort is described.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Data and code availability",
+      "description": "Raw snRNA-seq data are under controlled access (Synapse/RADC, data use agreement) and could not be accessed here. Code is available only on reasonable request, and no code is in the folder, so the analyses cannot be rerun.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Randomization and blinding",
+      "description": "Participants were allocated by amyloid level; blinding is stated only for RNAscope quantification. Batch design for library preparation across groups is not described, which matters for confounding of group with processing.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    },
+    {
+      "category": "informacion_faltante",
+      "topic": "Confounding and analysis level",
+      "description": "Cell-level Wilcoxon tests are used for filtering alongside a Poisson mixed model; sub-cluster overrepresentation uses cells as units. The sex-stratified correlations use 12 individuals per sex, and the WMH data come from a different, in vivo imaged sample.",
+      "evidence": [],
+      "status": "sin_revisar",
+      "defense": null
+    }
+  ],
+  "unconfirmed": [],
+  "corrections": [
+    {
+      "citation": {
+        "source": "C1:1.6",
+        "location": "supplements/author_correction.pdf, page 1",
+        "file": "supplements/author_correction.pdf",
+        "text": "the column labels ‘early.pathology.mean’ and ‘late. pathology.mean’ were inadvertently reversed under the ‘early-pathology vs late-pathology differential expression’ heading",
+        "role": "contexto",
+        "status": "exacta",
+        "page": 1,
+        "boxes": [
+          {
+            "x0": 116.22836303710938,
+            "top": 307.6221618652344,
+            "x1": 294.8717346191406,
+            "bottom": 320.1678466796875
+          },
+          {
+            "x0": 42.52000045776367,
+            "top": 318.1221008300781,
+            "x1": 294.8871154785156,
+            "bottom": 330.66778564453125
+          },
+          {
+            "x0": 42.51051330566406,
+            "top": 328.62213134765625,
+            "x1": 229.0602264404297,
+            "bottom": 341.1678161621094
+          }
+        ]
+      },
+      "effect": "Affects only the column labels in Supplementary Table 2 (worksheets Ex, In, Ast, Oli, Opc, Mic; columns Y and Z). It matters when reading the direction of late vs early changes in claims about stage-specific and shared late upregulation, but the main text is unchanged. The other corrections concern funding (Cure Alzheimer's Fund, grant U01MH119509) and affect no claim."
+    }
+  ],
+  "integrity": [],
+  "questions": [
+    "Was a formal enrichment of myelination-related GO terms tested in the DEG lists of each cell type, and with what FDR?",
+    "How many of the myelination-related DEGs are shared across cell types, beyond LINGO1?",
+    "Does the M9 enrichment survive adjustment for sex, age and post-mortem interval at the individual level?",
+    "What functional or orthogonal evidence supports a causal role of myelination, as opposed to a secondary response?",
+    "Did you test myelination-related GO terms for enrichment among the DEGs of each cell type (including astrocytes, microglia and OPCs), and how were the six highlighted top DEGs selected?",
+    "Was the CRYAB/QDPR immunohistochemistry replicated and quantified across individuals, and which test supports the multi-cell-type myelination claim, the mixed model or the cell-level Wilcoxon test?",
+    "How many individuals are in the early- and late-pathology groups, and how robust are the late-versus-early DEGs to this group size?",
+    "How is 'strongest' defined: by DEG number, effect size or z-score?",
+    "Does the shared stress signature persist after adjusting for post-mortem interval and RNA quality?",
+    "What fraction of late-stage upregulated genes is shared by at least 5 cell types according to Fig. 2d, and how many individuals are in the late-pathology group?",
+    "Were subpopulation-pathology associations tested with donor as a random effect rather than cells as independent units?",
+    "Were the CRYAB, QDPR and MHC-II immunohistochemistry findings quantified or replicated across several donors?",
+    "Can the authors provide formal tests (with P values or CIs) of the sex difference in median correlations per cell type, and state whether they survive multiple-testing correction?",
+    "How are early- and late-pathology individuals distributed across the sexes, and do the sex-split analyses control for this?",
+    "Do the oligodendrocyte sex differences persist after adjusting for age, post-mortem interval and education within each sex?",
+    "Do the bootstrap estimates in Supplementary Table 8 give confidence intervals for the sex differences, and do they exclude zero for oligodendrocytes and neurons, given about 12 individuals per sex?",
+    "What are the exact FDR and mixed-model P values for APOE in astrocytes and microglia in Supplementary Table 2?",
+    "What is the APOE direction and significance in the bulk RNA-seq analysis (n=484)?",
+    "Is the APOE astrocyte result at P=0.05 in Fig. 1g also below the mixed-model FDR<0.05 threshold used to define DEGs, and which test does the main-text P<0.01 refer to?",
+    "How many genes overlap in each module-GWAS comparison, and what are the exact adjusted P values?",
+    "How sensitive are the overlaps to the manual curation of SOM territories?",
+    "Does the main text describe the module–risk gene overlap strictly as enrichment, or does it imply a mechanistic connection between genetic risk and cell-type responses?",
+    "Was a sex-by-cognition interaction on WMH tested, and what was the result?",
+    "Were the Wilcoxon and bootstrap analyses adjusted for age, education or dementia status?",
+    "Why were 40 observations per group resampled in the bootstrap, and how do CIs change with full group sizes?",
+    "Do any of the 48 snRNA-seq donors have MRI data, allowing a direct link between WMH and oligodendrocyte response?"
+  ],
+  "recommendation": "revision_menor",
+  "recommendation_label": "Minor revision",
+  "recommendation_basis": [
+    "A1",
+    "A4"
+  ],
+  "confidence": "media",
+  "confidence_label": "Medium",
+  "rationale": "The core results, namely early cell-type-specific changes, late shared stress genes, AD-associated subpopulations and overrepresentation of female cells, are verified and the numeric checks largely agree. The main concern is that the myelination conclusion in the abstract is stronger than a handful of selected genes supports, and the sex-difference claim lacks a formal test in the main text. These are interpretive and reporting limits that need hedging, not demonstrated errors. Because A1 is not evaluable from the available materials, it does not by itself justify a major revision, and so minor revision fits.",
+  "strengths": [
+    "Most central claims (A2, A3, A4) are verified: early-stage changes are cell-type specific, late-stage upregulated genes are shared, AD-associated subpopulations exist, and female cells are overrepresented in them.",
+    "Several data checks agree with the reported figures: 1,031 unique DEGs, 75% of excitatory DEGs downregulated, 9 late-pathology individuals, and a median age of 86.7 in the AD-pathology group.",
+    "Differential expression combines a cell-level Wilcoxon test with a Poisson mixed model that accounts for individual of origin. Several orthogonal validations are included (RT-qPCR, RNAscope, IHC, bulk RNA-seq), along with a donor-level randomization check for subpopulations.",
+    "The authors openly state the limits of the work: cause versus response is unresolved, the sample is small, and further studies are needed."
+  ],
+  "weaknesses": [
+    "The headline claim that myelination is recurrently perturbed across cell types and plays a key role (A1) rests on six hand-picked top DEGs. Only LINGO1 is shared across two cell types, and 95% of DEGs are cell-type specific. No formal enrichment test is reported, and the mechanism is untested. It is not evaluable from the folder, so this is a doubt, not a demonstrated defect.",
+    "Sex-specific transcriptional differences (A4) rest on descriptive median-correlation shifts from 12 individuals per sex. The main text does not report a formal sex-by-pathology test, and it is unclear whether the sex-split correlations were adjusted for covariates such as age.",
+    "The WMH sex difference (A7) comes from a separate MRI cohort and rests on within-sex tests. No sex interaction test is shown.",
+    "Two data checks (inhibitory-neuron downregulated fraction and sex balance) showed discrepancies that were dismissed on review, so they are not counted against the paper. The 'global stress response' interpretation rests on only 11 shared genes.",
+    "Validation is thin: CRYAB, QDPR and MHC-II IHC were each done once, RNAscope used 4 vs 4 individuals with P = 0.047, and one of six qPCR genes was not significant. Raw data are controlled-access and no code is provided, so full reproducibility cannot be checked."
+  ],
+  "resources": [
+    "Religious Orders Study and Rush Memory and Aging Project (ROSMAP)",
+    "Synapse syn18485175 (snRNA-seq dataset)",
+    "Synapse syn3157322 (ROSMAP metadata)",
+    "RADC Research Resource Sharing Hub",
+    "ROSMAP bulk RNA-seq (n=484)",
+    "ROSMAP MRI white-matter hyperintensity data (n=505)",
+    "Supplementary Tables 1-8"
+  ],
+  "files": [
+    {
+      "path": "paper.pdf",
+      "sha256": "4090871ab3e76cfb9bb284f97b78e1d1089bfc3d32a3fb6c1731913504090740"
+    },
+    {
+      "path": "supplements/author_correction.pdf",
+      "sha256": "5e89d638e77055f50a689f81363f275859b3504ce3a5152069af06084ca85011"
+    },
+    {
+      "path": "supplements/reporting_summary.pdf",
+      "sha256": "f8cdc904c393930c1d5197505200e370749281e378f69ea98ef094994c9fad68"
+    },
+    {
+      "path": "supplements/supplementary_information.pdf",
+      "sha256": "af536de5b0e2c211529be052d2262085927e423bc5d306f498b8e1d5f3d7adba"
+    },
+    {
+      "path": "data/supplementary_table_01.xlsx",
+      "sha256": "43df2c7e50fcdf4e3935da51fb7a119e413bff6b8ed8cc9f420398e861813f0e"
+    },
+    {
+      "path": "data/supplementary_table_02.xlsx",
+      "sha256": "1c29bcbd09acabe4f7960379d75b1f94f39d8599f2ca0d700be954fc4c3e35b5"
+    },
+    {
+      "path": "data/supplementary_table_03.xlsx",
+      "sha256": "96462c75dbd00458e688446a5ad4e0f40df0598de222ab765b35f9e660e5e861"
+    },
+    {
+      "path": "data/supplementary_table_04.xlsx",
+      "sha256": "39b588cad62aea4fd5b810e5544eeed19214e6f787b3dbc8aabbb49c6870f8a0"
+    },
+    {
+      "path": "data/supplementary_table_05.xlsx",
+      "sha256": "334645e1dd4a7862e9329072bba366140b1609699d0cab615d00405da2256af5"
+    },
+    {
+      "path": "data/supplementary_table_06.xlsx",
+      "sha256": "0ba77d8f51279e21c721fb39b975f964cc8e6fe607b1707053f2dde92fe8d95a"
+    },
+    {
+      "path": "data/supplementary_table_07.xlsx",
+      "sha256": "7e17f88295e2e8ef2a6f1d3ef1eb118cf5e6696abf2ec550e75f99d4ff2ed67d"
+    },
+    {
+      "path": "data/supplementary_table_08.xls",
+      "sha256": "c8c0092c54b5a130535ec710fe3b88928b01e4ead533928c413ab8dad705e875"
+    }
+  ],
+  "dropped_citations": 3,
+  "errors": [],
+  "run": {
+    "provider": "anthropic",
+    "models": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "calls": 19,
+    "input_tokens": 207961,
+    "cached_tokens": 492758,
+    "output_tokens": 23337,
+    "cost_usd": 0.8405,
+    "seconds": 54.1,
+    "notes": []
+  },
+  "cited": [
+    {
+      "source": "Europe PMC",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6865822/",
+      "cited_at": "README",
+      "status": "no_disponible",
+      "note": "Europe PMC does not offer the supplements of this paper for download.",
+      "files": []
+    },
+    {
+      "source": "Synapse",
+      "reference": "https://doi.org/10.7303/syn18485175",
+      "cited_at": "README",
+      "status": "acceso_restringido",
+      "note": "Synapse requires an account and acceptance of its terms of use.",
+      "files": []
+    },
+    {
+      "source": "Synapse",
+      "reference": "https://doi.org/10.7303/syn3157322",
+      "cited_at": "README",
+      "status": "acceso_restringido",
+      "note": "Synapse requires an account and acceptance of its terms of use.",
+      "files": []
+    }
+  ],
+  "language": "en"
+}

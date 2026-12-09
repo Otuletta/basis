@@ -1,0 +1,64 @@
+[project]
+name = "basis"
+version = "0.1.0"
+description = "Revisión automática de artículos científicos con cada hallazgo anclado a su fuente. / Automatic review of scientific papers, with every finding anchored to its source."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = "MIT"
+dependencies = [
+    "anthropic>=1.0",
+    "openai>=3.60",
+    "google-genai>=3.5",
+    "pydantic>=2.11",
+    "typer>=0.16",
+    "rich>=14.0",
+    "pypdfium2>=4.30",
+    "rapidfuzz>=3.13",
+    "pandas>=2.3",
+    "python-calamine>=0.4",
+    "openpyxl>=3.1",
+    "numpy>=2.2",
+    "scipy>=1.15",
+    "statsmodels>=0.14",
+    "scikit-learn>=1.6",
+    "rdata>=0.11",
+    "pillow>=11.0",
+    "httpx2>=2.18",
+    "pyreadstat>=1.2",
+]
+
+[project.scripts]
+basis = "basis.cli:app"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.12",
+    "pyright>=1.1.400",
+]
+
+[build-system]
+requires = ["uv_build>=0.8,<0.14"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = ["revisiones"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/basis/review/prompts.py" = ["E501"]
+"src/basis/render/markdown.py" = ["E501"]
+
+[tool.pyright]
+include = ["src"]
+venvPath = "."
+venv = ".venv"
+pythonVersion = "3.12"
+typeCheckingMode = "strict"
+reportMissingTypeStubs = false
+reportUnknownMemberType = false
+reportUnknownVariableType = false
+reportUnknownArgumentType = false
