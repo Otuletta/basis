@@ -1,12 +1,12 @@
 # basis
 
-*[English version](README.en.md)*
+*[English version](README.en.md) · [Vídeo](https://youtu.be/b943oNOoVTk)*
 
 basis revisa artículos científicos. Lee el artículo junto con sus datos, su código y sus suplementos, extrae sus afirmaciones principales y comprueba cada una con la evidencia de la carpeta. Cuando hay datos, rehace los cálculos. Al final escribe un informe por artículo, al que llamamos *dossier*, con una recomendación: aceptar, revisión menor, revisión mayor o rechazar.
 
 Todo lo que dice basis va acompañado de la frase exacta del artículo o del archivo que lo respalda, con su página. Además, un comando aparte vuelve a comprobar todas esas citas sin llamar a ningún modelo de IA.
 
-Hay una regla que ha guiado el diseño: acusar a unos autores de un error que no existe es peor que decir «no se puede saber». Por eso, antes de que una sospecha llegue al dossier, un segundo modelo intenta defender a los autores. Lo que no resiste esa defensa se retira, y lo que queda en duda se convierte en una pregunta para los autores, no en una acusación.
+Hay una regla que ha guiado el diseño: acusar a unos autores de un error que no existe es peor que decir «no se puede saber». Por eso, antes de que una sospecha llegue al dossier, basis le pide a un modelo, en una consulta aparte, que defienda a los autores. Lo que no resiste esa defensa se retira, y lo que queda en duda se convierte en una pregunta para los autores, no en una acusación.
 
 ## Lo que necesitas
 
@@ -14,7 +14,7 @@ Hay una regla que ha guiado el diseño: acusar a unos autores de un error que no
 - **Una clave de API** de Anthropic, OpenAI o Google (Gemini), con saldo. Revisar un artículo cuesta alrededor de 0,50 USD. Más abajo se explica cómo conseguirla.
 - **Si no tienes clave**, puedes repetir gratis nuestra revisión de las cinco carpetas del concurso (sección [Repetir nuestra revisión sin clave](#repetir-nuestra-revisión-sin-clave)) o usar un modelo que funcione en tu propio equipo (sección [Sin clave: un modelo en tu equipo](#sin-clave-un-modelo-en-tu-equipo)).
 
-No hace falta tener Python instalado: el paso 2 lo instala todo.
+No hace falta tener Python instalado: los pasos 2 y 5 lo instalan todo.
 
 ## Instalación (una sola vez)
 
@@ -45,7 +45,7 @@ Cuando termine, **cierra la terminal y abre una nueva**; si no, la terminal toda
 
 ### 3. Descarga basis
 
-En la página de este repositorio en GitHub, pulsa el botón verde **Code** y luego **Download ZIP**. Descomprime el archivo donde quieras, por ejemplo en tu carpeta de Documentos. Obtendrás una carpeta llamada `basis-main`.
+En la página de este repositorio en GitHub, pulsa el botón verde **Code** y luego **Download ZIP**. Descomprime el archivo donde quieras, por ejemplo en tu carpeta de Documentos. Obtendrás una carpeta llamada `basis-main`. En Windows puede quedar una carpeta `basis-main` dentro de otra: usa la interior, la que contiene `pyproject.toml`.
 
 Si usas Git, también puedes clonarlo:
 
@@ -111,7 +111,7 @@ Para cerrar basis, vuelve a la terminal y pulsa Ctrl + C.
 Si prefieres no usar el navegador, basis también funciona solo desde la terminal. En ese caso, la clave se le da en el archivo `.env`:
 
 1. Haz una copia del archivo `.env.example` y llámala `.env` (en macOS: `cp .env.example .env`; en Windows: `copy .env.example .env`).
-2. Abre `.env` con un editor de texto y pega tu clave justo después del signo `=` de su línea, sin espacios. Por ejemplo: `ANTHROPIC_API_KEY=sk-ant-...`
+2. Abre `.env` con un editor de texto (en macOS: `open -e .env`; en Windows: `notepad .env`) y pega tu clave justo después del signo `=` de su línea, sin espacios. Por ejemplo: `ANTHROPIC_API_KEY=sk-ant-...`
 3. Guarda el archivo.
 
 Si ya guardaste la clave desde la página, este paso está hecho.
@@ -129,12 +129,13 @@ Al terminar, en `revisiones/` encontrarás:
 - una carpeta por artículo, con su `dossier.md` (el informe, que se puede leer con cualquier editor de texto) y su `dossier.json` (los mismos datos para un programa);
 - `coleccion.md` y `coleccion.json`, con un resumen de todos los artículos juntos;
 - `ejecucion.json`, con cada llamada a un modelo: cuál fue, cuánto costó y cuánto tardó;
-- `respuestas.json`, la grabación de todas las respuestas de los modelos, que permite repetir la revisión idéntica.
+- `respuestas.json`, la grabación de todas las respuestas de los modelos, que permite repetir la revisión idéntica;
+- `entrada/`, una copia de los PDF para que el navegador muestre sus páginas.
 
 Algunas opciones útiles:
 
 - `--idioma en` escribe la revisión en inglés (`es` para español). Por defecto se usa el idioma del sistema.
-- `--proveedor openai` elige el proveedor si tienes varias claves. Sin esta opción se usa el que elegiste en la página o, si no elegiste ninguno, el primero con clave en este orden: Anthropic, OpenAI y Google.
+- `--proveedor openai` elige el proveedor si tienes varias claves. Sin esta opción se usa el que elegiste en la página o, si no elegiste ninguno, el primero con clave en este orden: Anthropic, OpenAI y Google. Sus valores son `anthropic`, `openai`, `gemini` y `local`.
 - `-o otra/carpeta` guarda la revisión en otra carpeta en lugar de `revisiones/`.
 
 Para ver todas las opciones: `uv run basis revisar --help`.
@@ -149,13 +150,13 @@ Esta comprobación no llama a ningún modelo y no cuesta nada.
 
 ## Repetir nuestra revisión sin clave
 
-La carpeta `ejemplo` contiene la grabación de nuestra revisión de las cinco carpetas del concurso (`AI_Robotix_Hackathon_Papers`). Con ella, basis rehace esa revisión completa sin llamar a ningún modelo: no necesita clave ni cuesta nada.
+La carpeta `ejemplo` contiene la grabación de nuestra revisión de las cinco carpetas del concurso (`AI_Robotix_Hackathon_Papers`). Con ella, basis rehace esa revisión completa sin llamar a ningún modelo: no necesita clave ni cuesta nada. Los dossiers de esa revisión también se pueden leer directamente en GitHub, por ejemplo `ejemplo/02_Cohen_2018_CancerSEEK/dossier.md`, y `ejemplo/ejecucion.json` detalla las 79 llamadas con su modelo, su coste y su tiempo.
 
 ```bash
 uv run basis revisar ruta/a/AI_Robotix_Hackathon_Papers --repetir ejemplo -o revisiones/ejemplo
 ```
 
-Tarda unos segundos, más lo que tarde la descarga de la primera vez (ver abajo). Las respuestas de los modelos salen de la grabación, pero todo lo demás se vuelve a ejecutar de verdad: la búsqueda de cada cita en sus archivos, el código de los recálculos, las comprobaciones estadísticas, la aplicación de la defensa de los autores y la recomendación final. El resultado son los mismos dossiers que obtuvimos nosotros.
+Tarda unos segundos (hasta un minuto en un ordenador lento), más lo que tarde la descarga de la primera vez (ver abajo). Las respuestas de los modelos salen de la grabación, pero todo lo demás se vuelve a ejecutar de verdad: la búsqueda de cada cita en sus archivos, el código de los recálculos, las comprobaciones estadísticas, la aplicación de la defensa de los autores y la recomendación final. El resultado son los mismos dossiers que obtuvimos nosotros.
 
 Dos cosas que conviene saber:
 
@@ -180,7 +181,7 @@ uv run basis auditar ruta/a/AI_Robotix_Hackathon_Papers -o revisiones/ejemplo
 
 La confianza de cada veredicto depende del tipo de evidencia: es más alta si basis rehízo el cálculo con los datos, y más baja si solo pudo leer el texto. Nunca depende de lo seguro que se declare el modelo.
 
-**Los hallazgos** son los problemas concretos. Los que la defensa confirmó aparecen como problemas; los que dejó en duda, como dudas sin confirmar, y generan preguntas para los autores. Las sospechas que la defensa desmontó no desaparecen sin más: se listan aparte, como sospechas retiradas, junto con el motivo.
+**Los hallazgos** son los problemas concretos. Los que la defensa confirmó aparecen como problemas; los que dejó en duda, como dudas sin confirmar, y generan preguntas para los autores. Las sospechas que la defensa desmontó no desaparecen sin más: se listan aparte, como sospechas retiradas, junto con el motivo. La información que falta no pasa por la defensa, porque no acusa a nadie de un error.
 
 **Datos y código** muestra cada cálculo que basis rehízo con los datos de la carpeta, el código que usó, la cifra del artículo y la que obtuvo.
 
@@ -188,9 +189,9 @@ La confianza de cada veredicto depende del tipo de evidencia: es más alta si ba
 
 1. **Lectura.** basis lee el PDF y también Word, LaTeX, HTML, Markdown y texto; tablas en CSV, Excel, OpenDocument, SPSS, Stata y R; código y archivos comprimidos. Distingue el artículo de sus suplementos y de las correcciones publicadas. Además descarga lo que el propio artículo cita y es público (repositorios de GitHub, Zenodo, Figshare, OSF, Dataverse, GEO o los suplementos del artículo en Europe PMC), con límites de tamaño y de tiempo. Nunca busca opiniones de otros sobre el artículo.
 2. **Mapa.** Un modelo lee la carpeta completa y extrae entre tres y siete afirmaciones, las centrales primero, cada una con su frase literal. También describe el diseño del estudio, escribe un resumen de menos de 150 palabras y anota lo que el artículo no informa.
-3. **Comprobación de cada afirmación.** Para cada afirmación, un modelo busca la evidencia a favor y en contra. Cada cita que devuelve se busca en los archivos y, si no aparece palabra por palabra, se descarta. Un veredicto «contradicha» sin una cita comprobada que lo contradiga pasa a «no evaluable».
+3. **Comprobación de cada afirmación.** Para cada afirmación, un modelo busca la evidencia a favor y en contra. Cada cita que devuelve se busca en los archivos. Si aparece palabra por palabra, o casi (con sus números y negaciones intactos, y entonces marcada como cita casi literal), basis guarda las palabras del propio archivo; si no, se descarta. Un veredicto «contradicha» sin una cita comprobada que lo contradiga pasa a «no evaluable».
 4. **Números.** Lo que se puede comprobar sin un modelo se comprueba sin modelo: intervalos de confianza descentrados, valores P que no encajan con su intervalo, porcentajes que no salen de sus recuentos. Si la carpeta trae datos, un modelo escribe código para recalcular cifras concretas del artículo, y basis lo ejecuta en un entorno aislado y compara el resultado con la cifra publicada, teniendo en cuenta el redondeo.
-5. **Defensa.** Cada sospecha seria pasa por el modelo más potente con la instrucción contraria: buscar la explicación benigna (unidades, redondeo, subgrupos, una errata ya corregida). Si la sospecha cae, se retira; si queda en duda, se convierte en pregunta; si solo se sostiene en parte, se conserva únicamente esa parte.
+5. **Defensa.** Cada sospecha que acusa a los autores pasa por una consulta aparte con la instrucción contraria: buscar la explicación benigna (unidades, redondeo, subgrupos, una errata ya corregida). Si la sospecha cae, se retira; si queda en duda, se convierte en pregunta; si solo se sostiene en parte, se conserva únicamente esa parte. La hace el modelo más potente, salvo los problemas menores dentro de una afirmación, que van al modelo medio.
 6. **Recomendación.** Un modelo la redacta a partir de todo lo anterior, dentro de unas reglas fijas: no se recomienda rechazar sin un problema mayor confirmado en una afirmación central, y un problema así impide recomendar solo una revisión menor.
 7. **Colección.** Si se revisan varios artículos a la vez, basis escribe además un resumen conjunto: tensiones entre artículos, datos o recursos que comparten y qué evidencia adicional haría falta.
 
@@ -198,7 +199,7 @@ Los artículos se revisan en paralelo, y cada etapa empieza en cuanto tiene lo q
 
 ## Modelos, tiempo y coste
 
-basis usa tres modelos de cada proveedor: uno rápido para tareas pequeñas, uno medio para la mayor parte del trabajo y uno alto para la defensa.
+basis usa tres modelos de cada proveedor: uno rápido para tareas pequeñas, uno medio para la mayor parte del trabajo y uno alto para la mayor parte de la defensa.
 
 | Proveedor | Rápido | Medio | Alto |
 |---|---|---|---|
@@ -206,12 +207,16 @@ basis usa tres modelos de cada proveedor: uno rápido para tareas pequeñas, uno
 | OpenAI | GPT-6 Luna | GPT-6.2 Sol | GPT-6.2 Astra |
 | Google | Gemini 3.5 Flash-Lite | Gemini 4 Hydrogen | Gemini 4 Carbon |
 
+Los identificadores exactos de los modelos son `claude-haiku-5-5`, `claude-sonnet-5-5` y `claude-opus-5-5`; `gpt-6-luna`, `gpt-6.2-sol` y `gpt-6.2-astra`; y `gemini-3.5-flash-lite`, `gemini-4-hydrogen` y `gemini-4-carbon`. El esfuerzo de razonamiento es bajo en los modelos rápido y medio, y medio en el alto.
+
 Nuestra revisión de las cinco carpetas del concurso con Anthropic, partiendo de cero (sin respuestas guardadas de ejecuciones anteriores):
 
 | | Tiempo | Coste |
 |---|---|---|
 | Las cinco carpetas | 1 min 31 s | 2,66 USD |
 | Cada artículo | entre 33 y 54 s | entre 0,38 y 0,84 USD |
+
+El tiempo de cada artículo cuenta desde que basis empieza a consultar al modelo. Antes hay una parte que se hace en tu ordenador (leer los PDF y las tablas, y descargar y comprobar lo que el artículo cita), y esa parte depende de lo rápido que sea el equipo: en nuestro Mac llevó unos 34 s para las cinco carpetas a la vez. En un PC con Windows bastante más lento, revisar solo Cohen et al. (2018) tardó 1 min 35 s: 67 s preparando sus archivos y 28 s con el modelo. Costó 0,40 USD y salió revisión menor, igual que en el Mac.
 
 El artículo más caro es el de Mathys et al. (2019), porque su carpeta es la más grande, con unos 137 000 caracteres de texto. Ese mismo día, otras revisiones completas partiendo de cero, con esta versión o con otras muy parecidas, costaron entre 2,28 y 2,87 USD. Antes de empezar, basis estima el coste y el tiempo de cada carpeta según su tamaño, y ajusta la estimación con tus propias revisiones.
 
@@ -227,7 +232,7 @@ Los tres terminaron sin errores. OpenAI fue más severo: recomendó revisión ma
 
 ## Sin clave: un modelo en tu equipo
 
-Si tienes [Ollama](https://ollama.com) instalado, basis puede usar uno de sus modelos sin clave y sin coste:
+Si tienes [Ollama](https://ollama.com) instalado, basis puede usar uno de sus modelos sin clave y sin coste. Descarga antes el modelo con `ollama pull qwen3:14b`, y luego:
 
 ```bash
 uv run basis revisar ruta/a/la/carpeta --local qwen3:14b
@@ -237,7 +242,7 @@ En la página, el mismo modelo se elige en **APIs**, pestaña **Local**. Es bast
 
 ## Seguridad
 
-El código que escriben los modelos para recalcular cifras se ejecuta en tu equipo, así que basis lo aísla. En macOS, el propio sistema le impide escribir en el disco, conectarse a internet, lanzar otros programas y leer tus carpetas personales; además, un vigilante dentro de Python y unos límites de recursos lo frenan. En Windows solo funcionan el vigilante y los límites, así que ahí recomendamos ejecutar basis dentro de una máquina virtual sin tus datos personales ni tus claves.
+El código que escriben los modelos para recalcular cifras se ejecuta en tu equipo, así que basis lo aísla. En macOS, el propio sistema le impide escribir en el disco, conectarse a internet, lanzar otros programas y leer tus carpetas personales; además, un vigilante dentro de Python y unos límites de recursos lo frenan. En Windows solo funciona el vigilante, más un límite de 90 s por cálculo, así que ahí recomendamos ejecutar basis dentro de una máquina virtual sin tus datos personales ni tus claves.
 
 ## Si algo falla
 
@@ -257,7 +262,7 @@ El código que escriben los modelos para recalcular cifras se ejecuta en tu equi
 
 ## Créditos y licencia
 
-basis usa, entre otras, estas bibliotecas de código abierto: pypdfium2 (lectura de PDF); pandas, NumPy, SciPy, statsmodels y scikit-learn (cálculos); python-calamine y openpyxl (Excel); rdata y pyreadstat (R, SPSS y Stata); rapidfuzz (búsqueda de citas); Pillow (imágenes); pydantic, Typer y Rich; httpx2, y los SDK oficiales de Anthropic, OpenAI y Google. Todas tienen licencias permisivas (MIT, BSD o Apache 2.0) que permiten el uso comercial.
+basis usa, entre otras, estas bibliotecas de código abierto: pypdfium2 (lectura de PDF); pandas, NumPy, SciPy, statsmodels y scikit-learn (cálculos); python-calamine y openpyxl (Excel); rdata y pyreadstat (R, SPSS y Stata); rapidfuzz (búsqueda de citas); Pillow (imágenes); pydantic, Typer y Rich; httpx2; y los SDK oficiales de Anthropic, OpenAI y Google. Todas tienen licencias permisivas (MIT, MIT-CMU, BSD o Apache 2.0) que permiten el uso comercial. Las fuentes Funnel Sans y STIX Two Text de la página del navegador se distribuyen con la licencia SIL Open Font License 1.1.
 
 Los artículos de la colección del concurso no están en este repositorio y no deben redistribuirse.
 

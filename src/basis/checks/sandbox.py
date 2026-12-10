@@ -335,6 +335,8 @@ class Workspace:
             sys.executable,
             "-I",
             "-B",
+            "-X",
+            "utf8",
             str(script),
             cwd=self.path,
             env=env,

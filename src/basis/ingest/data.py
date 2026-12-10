@@ -1,3 +1,4 @@
+import codecs
 import csv
 import io
 import math
@@ -111,9 +112,18 @@ def _sniff(sample: str, suffix: str) -> str:
 
 
 def _encoding(path: Path) -> str:
+    """UTF-8 unless a BOM says otherwise or the start of the file is not UTF-8, as in an Excel CSV saved on
+    Windows, which is then read as cp1252."""
     with path.open("rb") as handle:
-        start = handle.read(3)
-    return next((name for bom, name in _BOMS if start.startswith(bom)), "utf-8")
+        start = handle.read(1 << 20)
+    marked = next((name for bom, name in _BOMS if start.startswith(bom)), None)
+    if marked:
+        return marked
+    try:
+        codecs.getincrementaldecoder("utf-8")().decode(start, final=False)
+    except UnicodeDecodeError:
+        return "cp1252"
+    return "utf-8"
 
 
 def _sample(path: Path) -> str:

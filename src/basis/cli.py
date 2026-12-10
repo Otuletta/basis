@@ -26,7 +26,7 @@ from basis.llm.client import LLM, detect_provider, load_env_file
 from basis.llm.types import LLMError, ProviderName, Tier, step_name
 from basis.render.common import Recorded, duration, money
 from basis.review.dossier import Dossier
-from basis.runner import COLLECTION, RECORDING, discover, load_all, review, write
+from basis.runner import COLLECTION, RECORDING, discover, left_at_root, load_all, review, write
 from basis.sources import CitedResource
 from basis.web.view import INPUT
 
@@ -290,6 +290,14 @@ def revisar(
     _writable(salida)
     try:
         folders = discover(carpeta)
+        if left := left_at_root(carpeta, folders):
+            names = ", ".join(p.name for p in left)
+            console.print(
+                t(
+                    f"[yellow]Cada artículo está en su carpeta; no reviso lo suelto en la raíz:[/] {names}",
+                    f"[yellow]Each paper has its own folder; loose files at the root are skipped:[/] {names}",
+                )
+            )
         if recording is not None:
             llm = LLM.replaying(recording)
             fetcher = Fetcher(_DOWNLOADS, recorded=recorded_resources(recording))

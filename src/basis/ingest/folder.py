@@ -38,9 +38,10 @@ from basis.text import normalize
 _PAPER_NAME = re.compile(r"paper|article|manuscript|main|preprint", re.I)
 _CORRECTION = re.compile(r"correct|errat|corrigend|retract|addend|amend|expression.of.concern", re.I)
 _NOT_PAPER = re.compile(
-    r"\b(?:supp|suppl|supplement|supplements|supplementary|si|esm|moesm|appendix|appendices|fig|figs|figure"
+    r"\b(?:supp|suppl|supplement|supplements|supplemental|supplementary|sapp|sm|si|esm|moesm|appendix|appendices"
+    r"|fig|figs|figure|additional file|extended data"
     r"|figures|table|tables|response to|reply to|rebuttal|reviewer|reviewers|peer review|cover letter|cover"
-    r"|checklist|reporting|poster|slides|highlights|graphical abstract|source data|mmc|media|s \d{1,2})\b"
+    r"|checklist|reporting|poster|slides|highlights|graphical abstract|source data|mmc|media|s \d{1,3})\b"
 )
 _SKIP_NAME = re.compile(r"^(license|licence|copying|notice)(\.\w+)?$", re.I)
 _PEER_REVIEW = re.compile(
@@ -208,7 +209,8 @@ Entry = tuple[Path, str]
 
 
 def _tokens(name: str) -> str:
-    spaced = re.sub(r"(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])", " ", name.lower())
+    camel = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", name)
+    spaced = re.sub(r"(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])", " ", camel.lower())
     return " ".join(re.split(r"[^a-z0-9]+", spaced))
 
 

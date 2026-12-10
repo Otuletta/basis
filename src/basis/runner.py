@@ -87,6 +87,18 @@ def _material(folder: Path, files: list[Path]) -> bool:
     )
 
 
+def left_at_root(target: Path, folders: list[Path]) -> list[Path]:
+    """Documents at the root of a collection whose papers are in subfolders: no review takes them in."""
+    target = target.resolve()
+    if not target.is_dir() or not folders or any(f.parent != target for f in folders):
+        return []
+    return sorted(
+        p
+        for p in target.iterdir()
+        if p.is_file() and _reviewable(p) and not hidden([p.name]) and not written_by_basis(p)
+    )
+
+
 def _inputs(folder: Path, target: Path) -> list[Path]:
     return [
         f
@@ -127,10 +139,13 @@ def discover(target: Path) -> list[Path]:
         if p.is_dir() and not hidden([p.name])
     }
     holding = [p for p, files in folders.items() if any(_reviewable(f) for f in files)]
+    papers = [p for p in holding if not _material(p, folders[p])]
     if any(_reviewable(p) for p in top):
+        readmes = [p for p in papers if any(f.parent == p and f.stem.lower() == "readme" for f in folders[p])]
+        if len(readmes) >= 2:
+            return papers
         separate = [] if holding else loose_papers(top)
         return [_alone(p) for p in separate] if separate else [target]
-    papers = [p for p in holding if not _material(p, folders[p])]
     rest = [p for p, files in folders.items() if files and p not in papers]
     if (
         len(papers) == 1

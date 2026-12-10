@@ -7,6 +7,7 @@ import os
 import re
 import secrets
 import shutil
+import sys
 import threading
 import time
 import traceback
@@ -31,7 +32,7 @@ from basis.ingest.folder import MAIN_SUFFIXES
 from basis.ingest.pdf import PDFIUM_LOCK
 from basis.lang import Lang, configured, current, default, from_header, parse, speaking, t
 from basis.llm.catalog import ENV_KEYS, LOCAL_MODEL_ENV, local_url, provider_of, ready
-from basis.llm.client import LLM, PROVIDER_ENV, detect_provider, remember_key
+from basis.llm.client import LLM, PROVIDER_ENV, detect_provider, env_text, remember_key
 from basis.llm.providers import check_key, local_models
 from basis.llm.types import LLMError, ProviderName
 from basis.review.collection import Collection
@@ -355,7 +356,7 @@ class App:
         """Whether .env holds what this provider needs, so choosing it there survives a restart."""
         name = LOCAL_MODEL_ENV if provider is ProviderName.LOCAL else ENV_KEYS[provider]
         try:
-            lines = self.settings.env_file.read_text(encoding="utf-8").splitlines()
+            lines = env_text(self.settings.env_file).splitlines()
         except OSError:
             return False
         return any(
@@ -1065,6 +1066,7 @@ _CSP = (
 
 class Server(ThreadingHTTPServer):
     daemon_threads = True
+    allow_reuse_address = sys.platform != "win32"
 
     def __init__(self, app: App, port: int) -> None:
         self.app = app

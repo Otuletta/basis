@@ -4,6 +4,7 @@ import heapq
 import itertools
 import json
 import os
+import re
 import sqlite3
 import threading
 import time
@@ -35,18 +36,27 @@ _MAX_OUTPUT = 64_000
 _ATTEMPTS = 3
 
 
+def env_text(path: Path) -> str:
+    """The .env text, also when an editor or PowerShell saved it with a BOM or as UTF-16."""
+    data = path.read_bytes()
+    if data.startswith((b"\xff\xfe", b"\xfe\xff")):
+        return data.decode("utf-16", "replace")
+    return data.decode("utf-8-sig", "replace")
+
+
 def load_env_file(path: Path = Path(".env")) -> None:
     if not path.is_file():
         return
-    for line in path.read_text(encoding="utf-8").splitlines():
+    for line in env_text(path).splitlines():
         name, sep, value = line.strip().partition("=")
-        if sep and name and not name.startswith("#") and not os.environ.get(name.strip()):
-            os.environ[name.strip()] = value.strip().strip('"').strip("'")
+        name = name.removeprefix("export ").strip()
+        if sep and name and not name.startswith("#") and not os.environ.get(name):
+            os.environ[name] = re.split(r"\s#", value.strip(), maxsplit=1)[0].strip().strip('"').strip("'")
 
 
 def remember_key(path: Path, name: str, value: str) -> None:
     """Writes or replaces one variable in the .env file, readable only by this user."""
-    lines = path.read_text(encoding="utf-8").splitlines() if path.is_file() else []
+    lines = env_text(path).splitlines() if path.is_file() else []
     kept = [line for line in lines if line.partition("=")[0].strip() != name]
     at = next((i for i, line in enumerate(lines) if line.partition("=")[0].strip() == name), len(kept))
     kept.insert(min(at, len(kept)), f"{name}={value}")
