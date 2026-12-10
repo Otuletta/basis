@@ -218,7 +218,7 @@ Our review of the five competition folders with Anthropic, starting from scratch
 
 The time for each paper counts from when basis starts asking the model. Before that comes a part done on your own computer (reading the PDFs and tables, and downloading and checking what the paper cites), and that part depends on how fast the computer is: on our Mac it took about 34 s for the five folders at once. On a much slower Windows PC, reviewing Cohen et al. (2018) alone took 1 min 35 s: 67 s preparing its files and 28 s with the model. It cost $0.40 and came out as minor revision, the same as on the Mac.
 
-The most expensive paper is Mathys et al. (2019), because its folder is the largest, with about 137,000 characters of text. That same day, other full reviews starting from scratch, with this version or very similar ones, cost between $2.28 and $2.87. Before starting, basis estimates the cost and time of each folder from its size, and adjusts the estimate with your own reviews.
+The most expensive paper is Mathys et al. (2019), because its folder is the largest, with about 137,000 characters of text. That same day, other full reviews starting from scratch, with this version or very similar ones, cost between $2.28 and $2.87. Before starting, basis estimates the cost and time of each folder from its size, and adjusts the estimate with your own reviews. It is a guide, not a cap: what makes a review expensive is how many suspicions reach the defense, and that cannot be known in advance. In one test with Gemini, a paper estimated at $0.30 cost $0.77.
 
 The same five folders with each provider, also starting from scratch, with a version of basis from a few hours earlier:
 
@@ -247,6 +247,7 @@ The code the models write to recalculate figures runs on your computer, so basis
 ## If something goes wrong
 
 - **The terminal says it cannot find `uv`.** Close the terminal, open a new one and try again. If it still cannot find it, repeat step 2.
+- **On Windows, `uv sync` fails while installing Python** (for example, with the message "Missing expected target directory for Python minor version link"). This is a known uv bug. Run `uv sync` again. If it still fails and you already have Python 3.12 or 3.13 installed, use `uv sync --python 3.13 --no-python-downloads` (or `3.12`) and add those same two options right after `uv run` in every command, for example `uv run --python 3.13 --no-python-downloads basis open`.
 - **basis says it cannot find any API key.** Add it from the page (**APIs** button) or in the `.env` file, as explained above.
 - **The browser does not open by itself.** Copy the address shown in the terminal into your browser.
 - **A paper shows issues.** The review details them: for example, a file that could not be read or a calculation that could not run. The rest of the review is still valid.

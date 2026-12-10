@@ -218,7 +218,7 @@ Nuestra revisión de las cinco carpetas del concurso con Anthropic, partiendo de
 
 El tiempo de cada artículo cuenta desde que basis empieza a consultar al modelo. Antes hay una parte que se hace en tu ordenador (leer los PDF y las tablas, y descargar y comprobar lo que el artículo cita), y esa parte depende de lo rápido que sea el equipo: en nuestro Mac llevó unos 34 s para las cinco carpetas a la vez. En un PC con Windows bastante más lento, revisar solo Cohen et al. (2018) tardó 1 min 35 s: 67 s preparando sus archivos y 28 s con el modelo. Costó 0,40 USD y salió revisión menor, igual que en el Mac.
 
-El artículo más caro es el de Mathys et al. (2019), porque su carpeta es la más grande, con unos 137 000 caracteres de texto. Ese mismo día, otras revisiones completas partiendo de cero, con esta versión o con otras muy parecidas, costaron entre 2,28 y 2,87 USD. Antes de empezar, basis estima el coste y el tiempo de cada carpeta según su tamaño, y ajusta la estimación con tus propias revisiones.
+El artículo más caro es el de Mathys et al. (2019), porque su carpeta es la más grande, con unos 137 000 caracteres de texto. Ese mismo día, otras revisiones completas partiendo de cero, con esta versión o con otras muy parecidas, costaron entre 2,28 y 2,87 USD. Antes de empezar, basis estima el coste y el tiempo de cada carpeta según su tamaño, y ajusta la estimación con tus propias revisiones. Es una orientación, no un tope: lo que más encarece una revisión es cuántas sospechas llegan a la defensa, y eso no se sabe de antemano. En una prueba con Gemini, un artículo estimado en 0,30 USD costó 0,77 USD.
 
 Las mismas cinco carpetas con cada proveedor, también partiendo de cero, con una versión de basis de unas horas antes:
 
@@ -247,6 +247,7 @@ El código que escriben los modelos para recalcular cifras se ejecuta en tu equi
 ## Si algo falla
 
 - **La terminal dice que no encuentra `uv`.** Cierra la terminal, abre una nueva y vuelve a intentarlo. Si sigue sin encontrarlo, repite el paso 2.
+- **En Windows, `uv sync` falla al instalar Python** (por ejemplo, con el mensaje «Missing expected target directory for Python minor version link»). Es un fallo conocido de uv. Vuelve a ejecutar `uv sync`. Si sigue fallando y ya tienes instalado Python 3.12 o 3.13, usa `uv sync --python 3.13 --no-python-downloads` (o `3.12`) y añade esas dos mismas opciones justo después de `uv run` en cada orden, por ejemplo `uv run --python 3.13 --no-python-downloads basis abrir`.
 - **basis dice que no encuentra ninguna clave de API.** Ponla desde la página (botón **APIs**) o en el archivo `.env`, como se explica más arriba.
 - **El navegador no se abre solo.** Copia en el navegador la dirección que aparece en la terminal.
 - **Un artículo muestra incidencias.** La revisión las detalla: por ejemplo, un archivo que no se pudo leer o un cálculo que no se pudo ejecutar. El resto de la revisión sigue siendo válido.
