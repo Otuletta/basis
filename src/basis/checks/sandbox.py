@@ -1,5 +1,6 @@
 import ast
 import asyncio
+import contextlib
 import functools
 import json
 import os
@@ -33,7 +34,6 @@ ALLOWED = {
     "sklearn",
     "rdata",
     "openpyxl",
-    "python_calamine",
     "warnings",
     "typing",
     "dataclasses",
@@ -63,7 +63,7 @@ _BLOCKED_NAMES = {
     "type",
     "memoryview",
 }
-_ROOTED = re.compile(r"~[/\w]|[/\\][\w.~-]")
+_ROOTED = re.compile(r"~[/\w]|[/\\][\w.~-]|\b[A-Za-z]:[/\\]")
 # The audit hook keeps Python's own file access inside the workspace and the interpreter's folders, and
 # refuses writes, processes, sockets, subinterpreters and the modules known to reach files or the network
 # from native code. Native code raises no audit events, so the hook is not a hard boundary: on macOS the
@@ -84,6 +84,8 @@ _warnings.filterwarnings("ignore")
 
 def tabla(fuente):
     ruta, _, hoja = fuente.partition("!")
+    if not _Path(ruta).resolve().is_relative_to(_Path.cwd().resolve()):
+        raise PermissionError("lectura fuera de la carpeta del artículo no permitida")
     tablas = _load_tables(_Path(ruta), ruta)
     for t in tablas:
         if not hoja or t.source.endswith("!" + hoja):
@@ -354,6 +356,11 @@ class Workspace:
             return RunResult(
                 False, None, t(f"Se agotó el tiempo ({timeout:.0f} s)", f"Timed out ({timeout:.0f} s)")
             )
+        except asyncio.CancelledError:
+            with contextlib.suppress(ProcessLookupError):
+                process.kill()
+            await process.wait()
+            raise
         finally:
             script.unlink(missing_ok=True)
         stdout = out[-4000:]

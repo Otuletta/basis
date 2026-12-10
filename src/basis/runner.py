@@ -138,11 +138,26 @@ def discover(target: Path) -> list[Path]:
         for p in sorted(target.iterdir(), key=lambda p: p.name)
         if p.is_dir() and not hidden([p.name])
     }
+    inner = [p for p, files in folders.items() if files]
+    if (
+        not top
+        and len(inner) == 1
+        and not any(f.parent == inner[0] and _reviewable(f) for f in folders[inner[0]])
+    ):
+        with contextlib.suppress(FileNotFoundError):
+            found = discover(inner[0])
+            if len(found) > 1:
+                return found
     holding = [p for p, files in folders.items() if any(_reviewable(f) for f in files)]
     papers = [p for p in holding if not _material(p, folders[p])]
     if any(_reviewable(p) for p in top):
-        readmes = [p for p in papers if any(f.parent == p and f.stem.lower() == "readme" for f in folders[p])]
-        if len(readmes) >= 2:
+        described = [
+            p
+            for p in papers
+            if any(f.parent == p and f.stem.lower() == "readme" for f in folders[p])
+            and any(f.parent == p and _reviewable(f) for f in folders[p])
+        ]
+        if len(described) >= 2:
             return papers
         separate = [] if holding else loose_papers(top)
         return [_alone(p) for p in separate] if separate else [target]

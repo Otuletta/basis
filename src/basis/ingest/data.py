@@ -82,26 +82,34 @@ def _columns(values: list[Any]) -> list[str]:
     return names
 
 
-def _shape(raw: pd.DataFrame, source: str) -> Table:
+def _shape(raw: pd.DataFrame, source: str, comma: bool = False) -> Table:
     raw = raw.dropna(how="all").dropna(axis=1, how="all")
     header = _header(raw)
     notes = [" ".join(cell(v) for v in raw.iloc[r].tolist() if cell(v)) for r in range(max(header, 0))]
     if header < 0:
         frame = raw.reset_index(drop=True)
         frame.columns = [f"col_{i + 1}" for i in range(frame.shape[1])]
+        for i in range(frame.shape[1]):
+            frame.isetitem(i, _numeric(frame.iloc[:, i], comma))
         return Table(source=source, frame=frame, notes=notes)
     frame = raw.iloc[header + 1 :].reset_index(drop=True)
     frame.columns = _columns(raw.iloc[header].tolist())
     for i in range(frame.shape[1]):
-        frame.isetitem(i, _numeric(frame.iloc[:, i]))
+        frame.isetitem(i, _numeric(frame.iloc[:, i], comma))
     return Table(source=source, frame=frame, notes=notes)
 
 
-def _numeric(column: Any) -> Any:
+def _numeric(column: Any, comma: bool = False) -> Any:
     try:
         return pd.to_numeric(column)
     except (ValueError, TypeError):
-        return column
+        pass
+    if comma:
+        try:
+            return pd.to_numeric(column.str.replace(",", ".", regex=False))
+        except (ValueError, TypeError, AttributeError):
+            pass
+    return column
 
 
 def _sniff(sample: str, suffix: str) -> str:
@@ -202,7 +210,7 @@ def load_tables(path: Path, rel: str) -> list[Table]:
             raw = pd.read_csv(io.StringIO(body), sep=sep, header=None, dtype=object)
         except pd.errors.ParserError:
             raw = _ragged(body, sep)
-        return [_shape(raw, rel)]
+        return [_shape(raw, rel, sep == ";")]
     if suffix in {".csv", ".tsv", ".tab"}:
         sep, encoding = _delimiter(path), _encoding(path)
         try:
@@ -211,7 +219,7 @@ def load_tables(path: Path, rel: str) -> list[Table]:
             )
         except pd.errors.ParserError:
             raw = _ragged(path.read_text(encoding=encoding, errors="replace"), sep)
-        return [_shape(raw, rel)]
+        return [_shape(raw, rel, sep == ";")]
     if suffix in SPREADSHEETS:
         sheets = pd.read_excel(path, sheet_name=None, header=None, engine="calamine")
         return [_shape(raw, f"{rel}!{name}") for name, raw in sheets.items()]

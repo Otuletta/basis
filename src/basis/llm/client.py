@@ -44,12 +44,16 @@ def env_text(path: Path) -> str:
     return data.decode("utf-8-sig", "replace")
 
 
+def env_name(line: str) -> str:
+    return line.partition("=")[0].strip().removeprefix("export ").strip()
+
+
 def load_env_file(path: Path = Path(".env")) -> None:
     if not path.is_file():
         return
     for line in env_text(path).splitlines():
-        name, sep, value = line.strip().partition("=")
-        name = name.removeprefix("export ").strip()
+        _, sep, value = line.strip().partition("=")
+        name = env_name(line)
         if sep and name and not name.startswith("#") and not os.environ.get(name):
             os.environ[name] = re.split(r"\s#", value.strip(), maxsplit=1)[0].strip().strip('"').strip("'")
 
@@ -57,14 +61,18 @@ def load_env_file(path: Path = Path(".env")) -> None:
 def remember_key(path: Path, name: str, value: str) -> None:
     """Writes or replaces one variable in the .env file, readable only by this user."""
     lines = env_text(path).splitlines() if path.is_file() else []
-    kept = [line for line in lines if line.partition("=")[0].strip() != name]
-    at = next((i for i, line in enumerate(lines) if line.partition("=")[0].strip() == name), len(kept))
+    kept = [line for line in lines if env_name(line) != name]
+    at = next((i for i, line in enumerate(lines) if env_name(line) == name), len(kept))
     kept.insert(min(at, len(kept)), f"{name}={value}")
     temporary = path.with_name(f".{path.name}.{os.getpid()}.tmp")
     descriptor = os.open(temporary, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
-    with os.fdopen(descriptor, "w", encoding="utf-8") as sink:
-        sink.write("\n".join(kept) + "\n")
-    os.replace(temporary, path)
+    try:
+        with os.fdopen(descriptor, "w", encoding="utf-8") as sink:
+            sink.write("\n".join(kept) + "\n")
+        os.replace(temporary, path)
+    except OSError:
+        temporary.unlink(missing_ok=True)
+        raise
 
 
 def price(spec: ModelSpec, usage: Usage) -> float:

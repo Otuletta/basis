@@ -13,6 +13,7 @@ from typing import Annotated, Any
 import typer
 from rich.console import Console
 from rich.live import Live
+from rich.markup import escape
 from rich.table import Table
 
 from basis.audit import audit
@@ -312,8 +313,10 @@ def revisar(
             spanish, english = _LANGUAGES[llm.recorded_language]
             console.print(
                 t(
-                    f"[yellow]Una repetición conserva el idioma de su grabación:[/] {spanish}.",
-                    f"[yellow]A replay keeps the language of its recording:[/] {english}.",
+                    f"[yellow]Una repetición conserva el idioma de su grabación:[/] los dossiers y los "
+                    f"mensajes que siguen salen en {spanish}.",
+                    f"[yellow]A replay keeps the language of its recording:[/] the dossiers and the "
+                    f"messages below come out in {english}.",
                 )
             )
         os.environ[LANG_ENV] = llm.recorded_language.value
@@ -362,7 +365,8 @@ def revisar(
 
     command = t("revisar", "review")
     replay = (
-        f"basis {command} {shlex.quote(str(carpeta))} --{t('repetir', 'replay')} {shlex.quote(str(salida))} "
+        f"uv run basis {command} {shlex.quote(str(carpeta))} "
+        f"--{t('repetir', 'replay')} {shlex.quote(str(salida))} "
         f"--{t('salida', 'out')} {shlex.quote(str(_replay_folder(salida)))}"
         if llm.recorded is None and llm.replies
         else None
@@ -376,7 +380,7 @@ def revisar(
                 f"[yellow]No pude guardar los PDF junto a la revisión:[/] {error}. "
                 "basis abrir no podrá mostrar sus páginas.",
                 f"[yellow]Could not keep the PDFs with the review:[/] {error}. "
-                "basis abrir will not be able to show their pages.",
+                "basis open will not be able to show their pages.",
             )
         )
     cost = sum(c.cost for c in llm.calls)
@@ -452,18 +456,21 @@ def revisar(
             f"Dossiers in [bold]{salida}[/]: dossier.md and dossier.json per paper, plus coleccion.md.",
         )
     )
+    check = f"{shlex.quote(str(carpeta))} -o {shlex.quote(str(salida))}"
     console.print(
         t(
-            f"[dim]Para comprobar cada cita en sus archivos: basis auditar {carpeta} -o {salida}[/]",
-            f"[dim]To check every quote against its files: basis audit {carpeta} -o {salida}[/]",
-        )
+            f"[dim]Para comprobar cada cita en sus archivos: {escape(f'uv run basis auditar {check}')}[/]",
+            f"[dim]To check every quote against its files: {escape(f'uv run basis audit {check}')}[/]",
+        ),
+        soft_wrap=True,
     )
     if replay:
         console.print(
             t(
-                f"[dim]Para repetirla exacta, sin clave ni coste: {replay}[/]",
-                f"[dim]To repeat it exactly, with no key and no cost: {replay}[/]",
-            )
+                f"[dim]Para repetirla exacta, sin clave ni coste: {escape(replay)}[/]",
+                f"[dim]To repeat it exactly, with no key and no cost: {escape(replay)}[/]",
+            ),
+            soft_wrap=True,
         )
     if failed or outcome.lost:
         raise typer.Exit(1)

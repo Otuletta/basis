@@ -36,12 +36,21 @@ from basis.sources import (
 from basis.text import normalize
 
 _PAPER_NAME = re.compile(r"paper|article|manuscript|main|preprint", re.I)
-_CORRECTION = re.compile(r"correct|errat|corrigend|retract|addend|amend|expression.of.concern", re.I)
+_CORRECTION_WORDS = re.compile(
+    r"\b(?:corrections?|corrigend(?:um|a)|errat(?:um|a)|retractions?|retracted|addend(?:um|a)|amendments?"
+    r"|expression of concern)\b"
+)
+_ELSEVIER = re.compile(r"^\d+-s2\.0-", re.I)
 _NOT_PAPER = re.compile(
-    r"\b(?:supp|suppl|supplement|supplements|supplemental|supplementary|sapp|sm|si|esm|moesm|appendix|appendices"
-    r"|fig|figs|figure|additional file|extended data"
-    r"|figures|table|tables|response to|reply to|rebuttal|reviewer|reviewers|peer review|cover letter|cover"
-    r"|checklist|reporting|poster|slides|highlights|graphical abstract|source data|mmc|media|s \d{1,3})\b"
+    r"\b(?:supp|suppl|supplement|supplements|supplemental|supplementary|sapp|sm$|si|esm|moesm|appendix|appendices"
+    r"|additional file|extended data|response to|reply to|rebuttal|reviewer|reviewers|peer review"
+    r"|cover letter|graphical abstract|source data|mmc|s \d{1,2}|s 0\d{2})\b"
+    r"|^(?:fig|figs|figure|figures|table|tables|cover|checklist|reporting|poster|slides|highlights|media)\b"
+    r"|\b(?:fig|figs|figure|figures|table|tables|checklist|poster|slides|highlights|media)$"
+)
+_CAMEL_SUPPLEMENT = re.compile(
+    r"\b(?:supp|suppl|supplements?|supplemental|supplementary|appendix|appendices|extended data"
+    r"|additional files?|s \d{1,2}|s 0\d{2})\b"
 )
 _SKIP_NAME = re.compile(r"^(license|licence|copying|notice)(\.\w+)?$", re.I)
 _PEER_REVIEW = re.compile(
@@ -174,9 +183,15 @@ def written_by_basis(path: Path, root: Path | None = None) -> bool:
     return False
 
 
+def correction_name(stem: str) -> bool:
+    return bool(_CORRECTION_WORDS.search(_tokens(re.sub(r"(?<=[a-z])(?=[A-Z])", " ", stem))))
+
+
 def supporting_name(stem: str) -> bool:
     """A file named like a supplement, a figure, a reply to reviewers or a correction, not like a paper."""
-    return bool(_CORRECTION.search(stem) or _NOT_PAPER.search(_tokens(stem)))
+    stem = _ELSEVIER.sub("", stem)
+    camel = _tokens(re.sub(r"(?<=[a-z])(?=[A-Z])", " ", stem))
+    return bool(correction_name(stem) or _NOT_PAPER.search(_tokens(stem)) or _CAMEL_SUPPLEMENT.search(camel))
 
 
 def loose_papers(files: list[Path]) -> list[Path]:
@@ -209,8 +224,7 @@ Entry = tuple[Path, str]
 
 
 def _tokens(name: str) -> str:
-    camel = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", name)
-    spaced = re.sub(r"(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])", " ", camel.lower())
+    spaced = re.sub(r"(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])", " ", name.lower())
     return " ".join(re.split(r"[^a-z0-9]+", spaced))
 
 
@@ -283,7 +297,7 @@ def paper_text(path: Path) -> bool:
     return (
         path.suffix.lower() in _MAIN_KINDS[-1]
         and bool(_PAPER_NAME.search(path.stem))
-        and not _CORRECTION.search(path.stem)
+        and not correction_name(path.stem)
         and not looks_tabular(path)
     )
 
@@ -543,7 +557,7 @@ class _Reader:
 
     def read(self, path: Path, rel: str) -> None:
         suffix = path.suffix.lower()
-        role = DocRole.CORRECTION if _CORRECTION.search(path.stem) else DocRole.SUPPLEMENT
+        role = DocRole.CORRECTION if correction_name(path.stem) else DocRole.SUPPLEMENT
         as_table = False
         try:
             as_table = suffix in TABULAR or (suffix in DELIMITED_TEXT and looks_tabular(path))

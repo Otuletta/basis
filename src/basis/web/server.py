@@ -32,12 +32,12 @@ from basis.ingest.folder import MAIN_SUFFIXES
 from basis.ingest.pdf import PDFIUM_LOCK
 from basis.lang import Lang, configured, current, default, from_header, parse, speaking, t
 from basis.llm.catalog import ENV_KEYS, LOCAL_MODEL_ENV, local_url, provider_of, ready
-from basis.llm.client import LLM, PROVIDER_ENV, detect_provider, env_text, remember_key
+from basis.llm.client import LLM, PROVIDER_ENV, detect_provider, env_name, env_text, remember_key
 from basis.llm.providers import check_key, local_models
 from basis.llm.types import LLMError, ProviderName
 from basis.review.collection import Collection
 from basis.review.dossier import Dossier
-from basis.runner import Outcome, discover, load_all, review, write
+from basis.runner import Outcome, discover, left_at_root, load_all, review, write
 from basis.web.library import entry, from_trash, mark, open_file, reveal, to_trash
 from basis.web.screens import screens
 from basis.web.view import is_review, paper_view, read_receipt, short_name
@@ -192,12 +192,22 @@ def arrange(staging: Path, target: Path) -> tuple[list[Path], list[str]]:
             )
         for folder in (p for p in entries if p.is_dir()):
             try:
-                groups += [(p.name, [p]) for p in discover(folder)]
+                found = discover(folder)
             except FileNotFoundError:
                 notes.append(
                     t(
                         f"La carpeta {folder.name} no tiene ningún artículo (PDF, Word, LaTeX o HTML).",
                         f"The folder {folder.name} holds no paper (PDF, Word, LaTeX or HTML).",
+                    )
+                )
+                continue
+            groups += [(p.name, [p]) for p in found]
+            if left := left_at_root(folder, found):
+                skipped = ", ".join(p.name for p in left[:3]) + ("…" if len(left) > 3 else "")
+                notes.append(
+                    t(
+                        f"No usé {skipped}: cada artículo de {folder.name} está en su carpeta.",
+                        f"{skipped} not used: each paper in {folder.name} has its own folder.",
                     )
                 )
     roots: list[Path] = []
@@ -359,9 +369,7 @@ class App:
             lines = env_text(self.settings.env_file).splitlines()
         except OSError:
             return False
-        return any(
-            line.partition("=")[0].strip() == name and line.partition("=")[2].strip() for line in lines
-        )
+        return any(env_name(line) == name and line.partition("=")[2].strip() for line in lines)
 
     def provider(self) -> tuple[str | None, str | None]:
         try:
@@ -915,7 +923,10 @@ class Handler(BaseHTTPRequestHandler):
         if self.headers.get("X-Basis") != self.app.token:
             raise Refused(
                 HTTPStatus.FORBIDDEN,
-                t("Falta el permiso de esta sesión.", "This session's permission is missing."),
+                t(
+                    "Esta página es de una sesión anterior de basis. Recárgala.",
+                    "This page belongs to an earlier basis session. Reload it.",
+                ),
             )
         length = self.headers.get("Content-Length") or "0"
         if not length.isdigit():
@@ -1030,7 +1041,11 @@ class Handler(BaseHTTPRequestHandler):
         path = STATIC.joinpath(*parts).resolve()
         if not parts or not path.is_relative_to(STATIC.resolve()) or not path.is_file():
             raise Refused(HTTPStatus.NOT_FOUND, t("No existe.", "Not found."))
-        kind = mimetypes.guess_type(path.name)[0] or "application/octet-stream"
+        kind = (
+            _TYPES.get(path.suffix.lower())
+            or mimetypes.guess_type(path.name)[0]
+            or "application/octet-stream"
+        )
         if kind.startswith("text/") or kind == "application/javascript":
             kind += "; charset=utf-8"
         self._send(200, path.read_bytes(), kind)
@@ -1062,6 +1077,16 @@ _CSP = (
     "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; "
     "script-src 'self'; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'none'"
 )
+
+
+_TYPES = {
+    ".js": "text/javascript",
+    ".css": "text/css",
+    ".html": "text/html",
+    ".woff2": "font/woff2",
+    ".svg": "image/svg+xml",
+    ".png": "image/png",
+}
 
 
 class Server(ThreadingHTTPServer):

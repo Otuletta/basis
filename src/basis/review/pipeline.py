@@ -58,6 +58,10 @@ from basis.sources import BlockKind, CodeFile, DataFile
 from basis.text import normalize
 
 
+def _answer_key(value: str) -> str:
+    return re.sub(r"\W", "", value).upper()
+
+
 @dataclass
 class _Charge:
     key: str
@@ -922,8 +926,17 @@ class PaperReview:
         except Exception as error:
             self.errors.append(t(f"Defensa: {reason(error)}", f"Defence: {reason(error)}"))
             return []
-        answers = {item.id.strip(): item for item in batch.items}
-        return [(charge, answers[charge.key]) for charge in charges if charge.key in answers]
+        answers = {_answer_key(item.id): item for item in batch.items}
+        pairs = [(c, answers[_answer_key(c.key)]) for c in charges if _answer_key(c.key) in answers]
+        if len(pairs) < len(charges):
+            missing = len(charges) - len(pairs)
+            self.errors.append(
+                t(
+                    f"Defensa: el modelo no respondió a {missing} de {len(charges)} hallazgos",
+                    f"Defence: the model did not answer {missing} of {len(charges)} findings",
+                )
+            )
+        return pairs
 
     async def _defend_split(
         self, charges: list[_Charge], task: str, size: int
